@@ -1,24 +1,24 @@
 {
  "schema_version": "1.0.0",
  "build": {
-  "id": "20261204T171005Z-3de9865",
-  "built_at": "2026-12-04T17:10:05Z",
-  "official_odds_at": "2026-12-04T17:10:06Z",
-  "league_date": "2026-12-04",
+  "id": "20261205T105701Z-a022191",
+  "built_at": "2026-12-05T10:57:01Z",
+  "official_odds_at": "2026-12-05T10:57:02Z",
+  "league_date": "2026-12-05",
   "next_league_date": "2026-12-06",
   "odds_source": "odds_api",
   "data": {
    "source_url": "https://github.com/nflverse/nflverse-data/releases/download/schedules/games.csv",
-   "nflverse_sha256": "3de9865409ac4252fd412b7f37a718039b71e86dd999117257a72f12da234d5e",
+   "nflverse_sha256": "a022191c9a5da7d622cbf9e4f1a4f76fb35993b75915b649470d51914311c18e",
    "rows": 7548,
    "max_result_date": "2026-12-03",
    "fetched": true
   },
   "injuries": {
    "available": true,
-   "injuries_rows": 4153,
-   "depth_chart_as_of": "2026-12-04T07:01:00Z",
-   "teams_with_report_for_next_slate": 27
+   "injuries_rows": 4182,
+   "depth_chart_as_of": "2026-12-05T07:00:59Z",
+   "teams_with_report_for_next_slate": 28
   }
  },
  "params": {
@@ -154,7 +154,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.5996387718242023,
      "consensus_total": 44.5,
      "consensus_home_spread": -3.0,
@@ -371,7 +371,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.6574752261956054,
      "consensus_total": 47.5,
      "consensus_home_spread": -3.5,
@@ -568,7 +568,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.7179705215419501,
      "consensus_total": 40.5,
      "consensus_home_spread": -6.5,
@@ -793,7 +793,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.4066302458405761,
      "consensus_total": 48.5,
      "consensus_home_spread": 3.0,
@@ -1002,7 +1002,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.4956702459300312,
      "consensus_total": 44.5,
      "consensus_home_spread": 1.5,
@@ -1192,7 +1192,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.4003612281757977,
      "consensus_total": 47.5,
      "consensus_home_spread": 3.0,
@@ -1405,7 +1405,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.7913616398243045,
      "consensus_total": 40.5,
      "consensus_home_spread": -8.5,
@@ -1598,7 +1598,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.7335423197492164,
      "consensus_total": 49.5,
      "consensus_home_spread": -7.0,
@@ -1811,7 +1811,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.5173641257162701,
      "consensus_total": 39.5,
      "consensus_home_spread": -1.5,
@@ -2024,7 +2024,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.644729178800233,
      "consensus_total": 50.5,
      "consensus_home_spread": -3.5,
@@ -2235,7 +2235,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.7867435158501441,
      "consensus_total": 47.5,
      "consensus_home_spread": -8.5,
@@ -2456,7 +2456,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.5324675324675325,
      "consensus_total": 46.5,
      "consensus_home_spread": -1.5,
@@ -2656,7 +2656,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.6037569709421778,
      "consensus_total": 40.5,
      "consensus_home_spread": -3.0,
@@ -2836,7 +2836,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.6805555555555556,
      "consensus_total": 43.5,
      "consensus_home_spread": -6.0,
@@ -3022,7 +3022,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.4003612281757977,
      "consensus_total": 47.5,
      "consensus_home_spread": 3.0,
@@ -3209,7 +3209,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.5427435387673957,
      "consensus_total": 42.5,
      "consensus_home_spread": -2.5,
@@ -3395,7 +3395,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.6750312469954812,
      "consensus_total": 54.5,
      "consensus_home_spread": -5.5,
@@ -3614,7 +3614,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.4170073589533933,
      "consensus_total": 43.5,
      "consensus_home_spread": 2.5,
@@ -3855,7 +3855,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.5720596355604638,
      "consensus_total": 45.5,
      "consensus_home_spread": -3.0,
@@ -4076,7 +4076,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.7768331562167907,
      "consensus_total": 41.5,
      "consensus_home_spread": -8.5,
@@ -4307,7 +4307,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.3775334481388264,
      "consensus_total": 44.5,
      "consensus_home_spread": 3.5,
@@ -4580,7 +4580,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.6574752261956054,
      "consensus_total": 46.5,
      "consensus_home_spread": -4.5,
@@ -4776,7 +4776,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.7571884984025559,
      "consensus_total": 45.5,
      "consensus_home_spread": -8.5,
@@ -5061,7 +5061,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.26645768025078376,
      "consensus_total": 39.5,
      "consensus_home_spread": 7.0,
@@ -5274,7 +5274,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.6636481241914618,
      "consensus_total": 41.5,
      "consensus_home_spread": -4.5,
@@ -5509,7 +5509,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.5720596355604638,
      "consensus_total": 45.5,
      "consensus_home_spread": -2.5,
@@ -5689,7 +5689,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.7335423197492164,
      "consensus_total": 43.5,
      "consensus_home_spread": -6.5,
@@ -5926,7 +5926,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.863013698630137,
      "consensus_total": 44.5,
      "consensus_home_spread": -12.5,
@@ -6153,7 +6153,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.34252477380439467,
      "consensus_total": 40.5,
      "consensus_home_spread": 3.5,
@@ -6428,7 +6428,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.6574752261956054,
      "consensus_total": 51.5,
      "consensus_home_spread": -3.5,
@@ -6647,7 +6647,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.6957699520733487,
      "consensus_total": 46.5,
      "consensus_home_spread": -6.0,
@@ -6870,7 +6870,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.7179705215419501,
      "consensus_total": 47.5,
      "consensus_home_spread": -6.5,
@@ -7085,7 +7085,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.6690070210631895,
      "consensus_total": 43.5,
      "consensus_home_spread": -4.5,
@@ -7330,7 +7330,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.448558885283451,
      "consensus_total": 41.5,
      "consensus_home_spread": 2.5,
@@ -7579,7 +7579,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.3835616438356164,
      "consensus_total": 42.5,
      "consensus_home_spread": 3.5,
@@ -7824,7 +7824,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.4675324675324675,
      "consensus_total": 41.5,
      "consensus_home_spread": 1.5,
@@ -8075,7 +8075,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.17766497461928932,
      "consensus_total": 45.5,
      "consensus_home_spread": 10.0,
@@ -8316,7 +8316,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.7335423197492164,
      "consensus_total": 50.5,
      "consensus_home_spread": -7.0,
@@ -8627,7 +8627,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.593369754159424,
      "consensus_total": 46.5,
      "consensus_home_spread": -3.0,
@@ -8852,7 +8852,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.7335423197492164,
      "consensus_total": 49.5,
      "consensus_home_spread": -7.0,
@@ -9101,7 +9101,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.22849462365591394,
      "consensus_total": 40.5,
      "consensus_home_spread": 8.5,
@@ -9346,7 +9346,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.5427435387673957,
      "consensus_total": 37.5,
      "consensus_home_spread": -2.5,
@@ -9563,7 +9563,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.7659021045164341,
      "consensus_total": 48.5,
      "consensus_home_spread": -7.5,
@@ -9808,7 +9808,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.4956702459300312,
      "consensus_total": 42.5,
      "consensus_home_spread": 1.5,
@@ -10017,7 +10017,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.3962430290578221,
      "consensus_total": 53.5,
      "consensus_home_spread": 3.0,
@@ -10240,7 +10240,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.6309403437815976,
      "consensus_total": 43.5,
      "consensus_home_spread": -3.5,
@@ -10473,7 +10473,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.5043297540699688,
      "consensus_total": 43.5,
      "consensus_home_spread": -1.5,
@@ -10690,7 +10690,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.3630958183058778,
      "consensus_total": 42.5,
      "consensus_home_spread": 3.5,
@@ -10939,7 +10939,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.42794036443953615,
      "consensus_total": 38.5,
      "consensus_home_spread": 2.5,
@@ -11172,7 +11172,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.33099297893681046,
      "consensus_total": 46.5,
      "consensus_home_spread": 4.5,
@@ -11421,7 +11421,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.448558885283451,
      "consensus_total": 44.5,
      "consensus_home_spread": 2.5,
@@ -11607,7 +11607,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.5829926410466066,
      "consensus_total": 48.5,
      "consensus_home_spread": -3.0,
@@ -11850,7 +11850,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.4170073589533933,
      "consensus_total": 38.5,
      "consensus_home_spread": 3.0,
@@ -12147,7 +12147,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.5720596355604638,
      "consensus_total": 51.5,
      "consensus_home_spread": -2.5,
@@ -12402,7 +12402,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.3630958183058778,
      "consensus_total": 42.5,
      "consensus_home_spread": 3.5,
@@ -12675,7 +12675,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.7440690150970525,
      "consensus_total": 49.5,
      "consensus_home_spread": -7.0,
@@ -12970,7 +12970,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.6309403437815976,
      "consensus_total": 43.5,
      "consensus_home_spread": -3.5,
@@ -13271,7 +13271,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.8524590163934427,
      "consensus_total": 42.5,
      "consensus_home_spread": -11.5,
@@ -13514,7 +13514,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.8081570996978852,
      "consensus_total": 38.5,
      "consensus_home_spread": -10.0,
@@ -13739,7 +13739,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.5996387718242023,
      "consensus_total": 48.5,
      "consensus_home_spread": -3.0,
@@ -13982,7 +13982,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.33635187580853815,
      "consensus_total": 47.5,
      "consensus_home_spread": 4.5,
@@ -14179,7 +14179,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.7440690150970525,
      "consensus_total": 42.5,
      "consensus_home_spread": -7.0,
@@ -14474,7 +14474,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.33635187580853815,
      "consensus_total": 52.5,
      "consensus_home_spread": 4.5,
@@ -14719,7 +14719,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.5173641257162701,
      "consensus_total": 47.5,
      "consensus_home_spread": -1.5,
@@ -14964,7 +14964,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.8081570996978852,
      "consensus_total": 49.5,
      "consensus_home_spread": -9.5,
@@ -15225,7 +15225,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.7600000000000001,
      "consensus_total": 41.5,
      "consensus_home_spread": -7.5,
@@ -15466,7 +15466,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.4675324675324675,
      "consensus_total": 46.5,
      "consensus_home_spread": 1.5,
@@ -15759,7 +15759,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.2522172949002217,
      "consensus_total": 44.5,
      "consensus_home_spread": 7.0,
@@ -16064,7 +16064,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.5634920634920635,
      "consensus_total": 38.5,
      "consensus_home_spread": -2.5,
@@ -16375,7 +16375,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.27424749163879597,
      "consensus_total": 37.5,
      "consensus_home_spread": 6.5,
@@ -16648,7 +16648,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.593369754159424,
      "consensus_total": 41.5,
      "consensus_home_spread": -3.0,
@@ -16931,7 +16931,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.6164383561643836,
      "consensus_total": 45.5,
      "consensus_home_spread": -3.5,
@@ -17270,7 +17270,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.43650793650793646,
      "consensus_total": 41.5,
      "consensus_home_spread": 2.5,
@@ -17599,7 +17599,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.6164383561643836,
      "consensus_total": 41.5,
      "consensus_home_spread": -3.5,
@@ -17890,7 +17890,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.3690596562184025,
      "consensus_total": 42.5,
      "consensus_home_spread": 3.5,
@@ -18201,7 +18201,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.30423004792665137,
      "consensus_total": 55.5,
      "consensus_home_spread": 5.5,
@@ -18454,7 +18454,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.5996387718242023,
      "consensus_total": 46.5,
      "consensus_home_spread": -3.0,
@@ -18731,7 +18731,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.6092362344582594,
      "consensus_total": 44.5,
      "consensus_home_spread": -3.5,
@@ -19010,7 +19010,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.6224665518611737,
      "consensus_total": 55.5,
      "consensus_home_spread": -3.5,
@@ -19237,7 +19237,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.4170073589533933,
      "consensus_total": 40.5,
      "consensus_home_spread": 2.5,
@@ -19466,7 +19466,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.5634920634920635,
      "consensus_total": 42.5,
      "consensus_home_spread": -2.5,
@@ -19711,7 +19711,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.3962430290578221,
      "consensus_total": 39.5,
      "consensus_home_spread": 3.0,
@@ -20036,7 +20036,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.4066302458405761,
      "consensus_total": 39.5,
      "consensus_home_spread": 3.0,
@@ -20389,7 +20389,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.4826358742837298,
      "consensus_total": 51.5,
      "consensus_home_spread": 1.5,
@@ -20642,7 +20642,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.5043297540699688,
      "consensus_total": 46.5,
      "consensus_home_spread": 1.5,
@@ -20941,7 +20941,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.7440690150970525,
      "consensus_total": 43.5,
      "consensus_home_spread": -7.5,
@@ -21272,7 +21272,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.43650793650793646,
      "consensus_total": 38.5,
      "consensus_home_spread": 2.5,
@@ -21601,7 +21601,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.7179705215419501,
      "consensus_total": 43.5,
      "consensus_home_spread": -6.5,
@@ -21834,7 +21834,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.84,
      "consensus_total": 51.5,
      "consensus_home_spread": -12.5,
@@ -22087,7 +22087,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.3249687530045188,
      "consensus_total": 53.5,
      "consensus_home_spread": 5.5,
@@ -22338,7 +22338,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.7867435158501441,
      "consensus_total": 41.5,
      "consensus_home_spread": -7.5,
@@ -22653,7 +22653,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.4891657638136511,
      "consensus_total": 53.5,
      "consensus_home_spread": 1.5,
@@ -22980,7 +22980,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.7659021045164341,
      "consensus_total": 51.5,
      "consensus_home_spread": -7.5,
@@ -23377,7 +23377,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.5829926410466066,
      "consensus_total": 50.5,
      "consensus_home_spread": -3.0,
@@ -23686,7 +23686,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.4066302458405761,
      "consensus_total": 43.5,
      "consensus_home_spread": 3.0,
@@ -23907,7 +23907,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.4066302458405761,
      "consensus_total": 46.5,
      "consensus_home_spread": 3.0,
@@ -24127,7 +24127,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.4572564612326044,
      "consensus_total": 36.5,
      "consensus_home_spread": 1.5,
@@ -24402,7 +24402,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.7335423197492164,
      "consensus_total": 41.5,
      "consensus_home_spread": -6.5,
@@ -24643,7 +24643,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.6574752261956054,
      "consensus_total": 39.5,
      "consensus_home_spread": -3.5,
@@ -24910,7 +24910,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.8042929292929294,
      "consensus_total": 42.5,
      "consensus_home_spread": -10.0,
@@ -25207,7 +25207,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.4170073589533933,
      "consensus_total": 49.5,
      "consensus_home_spread": 2.5,
@@ -25608,7 +25608,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.5996387718242023,
      "consensus_total": 44.5,
      "consensus_home_spread": -3.0,
@@ -25857,7 +25857,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.33099297893681046,
      "consensus_total": 44.5,
      "consensus_home_spread": 4.5,
@@ -26158,7 +26158,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.6309403437815976,
      "consensus_total": 55.5,
      "consensus_home_spread": -3.5,
@@ -26391,7 +26391,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.3835616438356164,
      "consensus_total": 49.5,
      "consensus_home_spread": 3.5,
@@ -26624,7 +26624,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.593369754159424,
      "consensus_total": 43.5,
      "consensus_home_spread": -3.0,
@@ -26919,7 +26919,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.33635187580853815,
      "consensus_total": 43.5,
      "consensus_home_spread": 4.5,
@@ -27248,7 +27248,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.6309403437815976,
      "consensus_total": 47.5,
      "consensus_home_spread": -3.5,
@@ -27531,7 +27531,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.740871613663133,
      "consensus_total": 54.5,
      "consensus_home_spread": -7.0,
@@ -27826,7 +27826,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.5427435387673957,
      "consensus_total": 42.5,
      "consensus_home_spread": -2.5,
@@ -28109,7 +28109,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.593369754159424,
      "consensus_total": 54.5,
      "consensus_home_spread": -3.0,
@@ -28390,7 +28390,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.6369041816941223,
      "consensus_total": 38.5,
      "consensus_home_spread": -3.5,
@@ -28613,7 +28613,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.7957758771164253,
      "consensus_total": 45.5,
      "consensus_home_spread": -10.0,
@@ -28838,7 +28838,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.5324675324675325,
      "consensus_total": 46.5,
      "consensus_home_spread": -1.5,
@@ -29109,7 +29109,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.6037569709421778,
      "consensus_total": 46.5,
      "consensus_home_spread": -3.0,
@@ -29304,7 +29304,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.863013698630137,
      "consensus_total": 45.5,
      "consensus_home_spread": -13.5,
@@ -29557,7 +29557,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.7095435684647302,
      "consensus_total": 46.5,
      "consensus_home_spread": -6.5,
@@ -29834,7 +29834,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.5043297540699688,
      "consensus_total": 41.5,
      "consensus_home_spread": -1.5,
@@ -30103,7 +30103,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.2559309849029475,
      "consensus_total": 41.5,
      "consensus_home_spread": 7.0,
@@ -30338,7 +30338,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.705033164260632,
      "consensus_total": 40.5,
      "consensus_home_spread": -6.0,
@@ -30617,7 +30617,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.5996387718242023,
      "consensus_total": 46.5,
      "consensus_home_spread": -3.0,
@@ -30892,7 +30892,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.2132564841498559,
      "consensus_total": 40.5,
      "consensus_home_spread": 8.5,
@@ -31131,7 +31131,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.3835616438356164,
      "consensus_total": 52.5,
      "consensus_home_spread": 3.0,
@@ -31388,7 +31388,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.6636481241914618,
      "consensus_total": 43.5,
      "consensus_home_spread": -4.5,
@@ -31629,7 +31629,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.34252477380439467,
      "consensus_total": 51.5,
      "consensus_home_spread": 4.5,
@@ -31926,7 +31926,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.4170073589533933,
      "consensus_total": 44.5,
      "consensus_home_spread": 3.0,
@@ -32229,7 +32229,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.27792074112197634,
      "consensus_total": 49.5,
      "consensus_home_spread": 6.5,
@@ -32504,7 +32504,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.33635187580853815,
      "consensus_total": 48.5,
      "consensus_home_spread": 4.5,
@@ -32777,7 +32777,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.4066302458405761,
      "consensus_total": 38.5,
      "consensus_home_spread": 3.0,
@@ -33032,7 +33032,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.8042929292929294,
      "consensus_total": 47.5,
      "consensus_home_spread": -9.5,
@@ -33299,7 +33299,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.33099297893681046,
      "consensus_total": 40.5,
      "consensus_home_spread": 5.5,
@@ -33542,7 +33542,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.7867435158501441,
      "consensus_total": 39.5,
      "consensus_home_spread": -8.5,
@@ -33845,7 +33845,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.6224665518611737,
      "consensus_total": 44.5,
      "consensus_home_spread": -3.0,
@@ -34182,7 +34182,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.771505376344086,
      "consensus_total": 51.5,
      "consensus_home_spread": -8.5,
@@ -34437,7 +34437,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.7135512302607419,
      "consensus_total": 47.5,
      "consensus_home_spread": -6.5,
@@ -34652,7 +34652,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.3775334481388264,
      "consensus_total": 45.5,
      "consensus_home_spread": 3.0,
@@ -34929,7 +34929,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.5260865852617197,
      "consensus_total": 40.5,
      "consensus_home_spread": -1.5,
@@ -35126,7 +35126,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.5720596355604638,
      "consensus_total": 50.5,
      "consensus_home_spread": -2.5,
@@ -35459,7 +35459,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.2042241228835748,
      "consensus_total": 50.5,
      "consensus_home_spread": 8.5,
@@ -35770,7 +35770,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.5,
      "consensus_total": 48.5,
      "consensus_home_spread": -1.5,
@@ -36069,7 +36069,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.3630958183058778,
      "consensus_total": 40.5,
      "consensus_home_spread": 4.5,
@@ -36374,7 +36374,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.16835016835016833,
      "consensus_total": 45.5,
      "consensus_home_spread": 10.5,
@@ -36641,7 +36641,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.39076376554174075,
      "consensus_total": 47.5,
      "consensus_home_spread": 3.0,
@@ -36918,7 +36918,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.6636481241914618,
      "consensus_total": 37.5,
      "consensus_home_spread": -4.5,
@@ -37191,7 +37191,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.5720596355604638,
      "consensus_total": 42.5,
      "consensus_home_spread": -2.5,
@@ -37560,7 +37560,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.18813314037626627,
      "consensus_total": 38.5,
      "consensus_home_spread": 10.0,
@@ -37883,7 +37883,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.2820294784580499,
      "consensus_total": 40.5,
      "consensus_home_spread": 6.5,
@@ -38108,7 +38108,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.35527082119976705,
      "consensus_total": 55.5,
      "consensus_home_spread": 3.5,
@@ -38463,7 +38463,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.6574752261956054,
      "consensus_total": 49.5,
      "consensus_home_spread": -4.5,
@@ -38676,7 +38676,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.6636481241914618,
      "consensus_total": 39.5,
      "consensus_home_spread": -4.5,
@@ -38959,7 +38959,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.8481464939705226,
      "consensus_total": 44.5,
      "consensus_home_spread": -12.5,
@@ -39276,7 +39276,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.898898250162022,
      "consensus_total": 40.5,
      "consensus_home_spread": -15.5,
@@ -39521,7 +39521,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.5616508121282673,
      "consensus_total": 44.5,
      "consensus_home_spread": -2.5,
@@ -39786,7 +39786,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.9110122358175751,
      "consensus_total": 45.5,
      "consensus_home_spread": -16.5,
@@ -40081,7 +40081,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.8365041617122474,
      "consensus_total": 47.5,
      "consensus_home_spread": -11.5,
@@ -40336,7 +40336,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.36388670338316287,
      "consensus_total": 37.5,
      "consensus_home_spread": 3.5,
@@ -40601,7 +40601,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.6616208466857818,
      "consensus_total": 48.5,
      "consensus_home_spread": -3.5,
@@ -40880,7 +40880,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.7521491209123504,
      "consensus_total": 55.5,
      "consensus_home_spread": -7.5,
@@ -41193,7 +41193,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.618786629042761,
      "consensus_total": 43.5,
      "consensus_home_spread": -3.0,
@@ -41516,7 +41516,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.30511769429066476,
      "consensus_total": 45.5,
      "consensus_home_spread": 6.0,
@@ -41720,7 +41720,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.8326266458379826,
      "consensus_total": 41.5,
      "consensus_home_spread": -11.5,
@@ -41945,7 +41945,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.6439901304194573,
      "consensus_total": 44.5,
      "consensus_home_spread": -4.5,
@@ -42242,7 +42242,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.2842722051401056,
      "consensus_total": 54.5,
      "consensus_home_spread": 6.0,
@@ -42539,7 +42539,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.5552803422652556,
      "consensus_total": 43.5,
      "consensus_home_spread": -2.5,
@@ -42818,7 +42818,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.48338207923424614,
      "consensus_total": 56.5,
      "consensus_home_spread": 1.5,
@@ -43073,7 +43073,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.7868480199302904,
      "consensus_total": 49.5,
      "consensus_home_spread": -8.5,
@@ -43322,7 +43322,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.5846583165682393,
      "consensus_total": 46.5,
      "consensus_home_spread": -3.0,
@@ -43589,7 +43589,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.3224824489640608,
      "consensus_total": 36.5,
      "consensus_home_spread": 4.5,
@@ -43834,7 +43834,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.7300384176098017,
      "consensus_total": 41.5,
      "consensus_home_spread": -6.5,
@@ -44093,7 +44093,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.7221684681945097,
      "consensus_total": 47.5,
      "consensus_home_spread": -6.5,
@@ -44340,7 +44340,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.7987858945501671,
      "consensus_total": 47.5,
      "consensus_home_spread": -9.5,
@@ -44583,7 +44583,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.3288952290378824,
      "consensus_total": 41.5,
      "consensus_home_spread": 4.5,
@@ -44838,7 +44838,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.277503022310144,
      "consensus_total": 39.5,
      "consensus_home_spread": 6.5,
@@ -45089,7 +45089,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.8753825972890249,
      "consensus_total": 47.5,
      "consensus_home_spread": -13.5,
@@ -45342,7 +45342,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.38450899031811897,
      "consensus_total": 36.5,
      "consensus_home_spread": 3.0,
@@ -45695,7 +45695,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.48560673162090345,
      "consensus_total": 40.5,
      "consensus_home_spread": 1.5,
@@ -45962,7 +45962,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.2731148414601652,
      "consensus_total": 41.5,
      "consensus_home_spread": 6.0,
@@ -46199,7 +46199,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.7071368961147343,
      "consensus_total": 37.5,
      "consensus_home_spread": -6.5,
@@ -46474,7 +46474,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.6292034266717812,
      "consensus_total": 43.5,
      "consensus_home_spread": -3.5,
@@ -46759,7 +46759,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "consensus_p_home": 0.5198237885462554,
      "consensus_total": 43.5,
      "consensus_home_spread": -1.5,
@@ -46981,54 +46981,54 @@
    },
    "official": {
     "pick": "CIN",
-    "p_home_model": 0.29582950774126915,
-    "p_home_market": 0.2494572459360505,
-    "p_home_blend": 0.26568753756787705,
-    "p_pick_blend": 0.7343124624321229,
+    "p_home_model": 0.29284045656101604,
+    "p_home_market": 0.2523514428833893,
+    "p_home_blend": 0.26652259767055864,
+    "p_pick_blend": 0.7334774023294414,
     "tier": "Strong",
-    "model_spread": -6.026181303520699,
-    "blend_spread": -7.064155443324207,
-    "expected_home": 17.717922278337895,
-    "expected_away": 24.782077721662105,
-    "display_home": 18,
-    "display_away": 25,
-    "total_used": 42.5,
+    "model_spread": -6.126181303520699,
+    "blend_spread": -7.034443211940051,
+    "expected_home": 16.732778394029975,
+    "expected_away": 23.767221605970025,
+    "display_home": 17,
+    "display_away": 24,
+    "total_used": 40.5,
     "total_source": "odds_api",
     "market": {
      "source": "odds_api",
-     "as_of": "2026-12-04T17:10:06Z",
-     "consensus_p_home": 0.2494572459360505,
-     "consensus_total": 42.5,
+     "as_of": "2026-12-05T10:57:02Z",
+     "consensus_p_home": 0.2523514428833893,
+     "consensus_total": 40.5,
      "consensus_home_spread": 7.0,
      "n_books": 4,
      "books": [
       {
        "key": "draftkings",
-       "home_ml": 280,
-       "away_ml": -349,
+       "home_ml": 285,
+       "away_ml": -356,
        "home_spread": 7.0,
-       "total": 42.5
+       "total": 40.5
       },
       {
        "key": "fanduel",
-       "home_ml": 310,
-       "away_ml": -390,
+       "home_ml": 280,
+       "away_ml": -350,
        "home_spread": 7.0,
-       "total": 42.5
+       "total": 40.5
       },
       {
        "key": "betrivers",
-       "home_ml": 265,
-       "away_ml": -335,
+       "home_ml": 275,
+       "away_ml": -360,
        "home_spread": 7.0,
-       "total": 42.5
+       "total": 41.0
       },
       {
        "key": "betmgm",
-       "home_ml": 290,
+       "home_ml": 280,
        "away_ml": -350,
        "home_spread": 7.0,
-       "total": 42.0
+       "total": 40.5
       }
      ]
     },
@@ -47036,12 +47036,12 @@
      "draftkings": {
       "book": "draftkings",
       "side": "CIN",
-      "american": -349
+      "american": -356
      },
      "fanduel": {
       "book": "fanduel",
       "side": "CIN",
-      "american": -390
+      "american": -350
      },
      "betmgm": {
       "book": "betmgm",
@@ -47051,15 +47051,15 @@
      "betrivers": {
       "book": "betrivers",
       "side": "CIN",
-      "american": -335
+      "american": -360
      }
     },
     "best_price": {
-     "book": "betrivers",
+     "book": "fanduel",
      "side": "CIN",
-     "american": -335
+     "american": -350
     },
-    "estimated_ev_per_dollar": -0.04648978758813896,
+    "estimated_ev_per_dollar": -0.05695762557643255,
     "factors": {
      "team_elo_home": 1459.0149081519464,
      "team_elo_away": 1578.264899914396,
@@ -47100,36 +47100,108 @@
      "form_home_3": -11.343846755780305,
      "form_away_3": 17.451489568995385,
      "frozen_adjust": 0.0,
-     "d_total": -150.65453258801747,
-     "model_market_gap_home": 0.04637226180521864,
-     "model_market_gap_pick": -0.04637226180521864
+     "d_total": -153.15453258801747,
+     "model_market_gap_home": 0.04048901367762675,
+     "model_market_gap_pick": -0.04048901367762675
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "home": {
       "available": true,
       "report_filed": true,
-      "players": [],
+      "players": [
+       {
+        "gsis_id": "00-0041037",
+        "name": "Denzel Boston",
+        "position": "WR",
+        "pos_group": "WR_TE",
+        "status": "Questionable",
+        "injury": "Quadricep",
+        "starter": true,
+        "covered_by_qb_term": false
+       },
+       {
+        "gsis_id": "00-0040663",
+        "name": "Harold Fannin Jr.",
+        "position": "TE",
+        "pos_group": "WR_TE",
+        "status": "Questionable",
+        "injury": "Concussion",
+        "starter": true,
+        "covered_by_qb_term": false
+       },
+       {
+        "gsis_id": "00-0033876",
+        "name": "Derek Barnett",
+        "position": "DE",
+        "pos_group": "DL_EDGE",
+        "status": "Out",
+        "injury": "Hamstring",
+        "starter": false,
+        "covered_by_qb_term": false
+       },
+       {
+        "gsis_id": "00-0039920",
+        "name": "Malachi Corley",
+        "position": "WR",
+        "pos_group": "WR_TE",
+        "status": "Out",
+        "injury": "Quadricep",
+        "starter": false,
+        "covered_by_qb_term": false
+       }
+      ],
       "starters_out": 0,
       "starters_doubtful": 0,
-      "starters_questionable": 0,
-      "total_listed": 0,
+      "starters_questionable": 2,
+      "total_listed": 4,
       "qb_listed": null
      },
      "away": {
       "available": true,
       "report_filed": true,
-      "players": [],
+      "players": [
+       {
+        "gsis_id": "00-0040738",
+        "name": "Demetrius Knight Jr.",
+        "position": "LB",
+        "pos_group": "LB",
+        "status": "Questionable",
+        "injury": "Knee",
+        "starter": true,
+        "covered_by_qb_term": false
+       },
+       {
+        "gsis_id": "00-0036442",
+        "name": "Joe Burrow",
+        "position": "QB",
+        "pos_group": "QB",
+        "status": "Questionable",
+        "injury": "Ankle",
+        "starter": true,
+        "covered_by_qb_term": true
+       },
+       {
+        "gsis_id": "00-0036410",
+        "name": "Tee Higgins",
+        "position": "WR",
+        "pos_group": "WR_TE",
+        "status": "Questionable",
+        "injury": "Hamstring",
+        "starter": false,
+        "covered_by_qb_term": false
+       }
+      ],
       "starters_out": 0,
       "starters_doubtful": 0,
-      "starters_questionable": 0,
-      "total_listed": 0,
-      "qb_listed": null
+      "starters_questionable": 1,
+      "total_listed": 3,
+      "qb_listed": "Questionable"
      },
-     "elo_home": 0.0,
-     "elo_away": 0.0,
-     "elo": 0.0
+     "elo_home": -10.0,
+     "elo_away": -7.5,
+     "elo": -2.5
     },
     "rationale": [
      "rating",
@@ -47141,7 +47213,7 @@
      "Cincinnati rates 119 Elo points above Cleveland, 9th in the league against 19th.",
      "Home field is worth about 40 points, or 1.6 points on the spread.",
      "Cleveland's listed starter, Shedeur Sanders, rates 5 points above their usual starter, Deshaun Watson.",
-     "Blended, that comes to Cincinnati at 73%: a Strong pick, predicted 25 to 18."
+     "Blended, that comes to Cincinnati at 73%: a Strong pick, predicted 24 to 17."
     ],
     "edge": null,
     "parlay_eligible": true
@@ -47170,53 +47242,53 @@
    "official": {
     "pick": "DET",
     "p_home_model": 0.2508372283479668,
-    "p_home_market": 0.3128314782265714,
-    "p_home_blend": 0.2911334907690598,
-    "p_pick_blend": 0.7088665092309402,
+    "p_home_market": 0.26774371686662785,
+    "p_home_blend": 0.26182644588509646,
+    "p_pick_blend": 0.7381735541149035,
     "tier": "Strong",
     "model_spread": -7.60294711005791,
-    "blend_spread": -6.183556650373941,
-    "expected_home": 24.158221674813028,
-    "expected_away": 30.341778325186972,
-    "display_home": 24,
+    "blend_spread": -7.2023195446258566,
+    "expected_home": 23.14884022768707,
+    "expected_away": 30.35115977231293,
+    "display_home": 23,
     "display_away": 30,
-    "total_used": 54.5,
+    "total_used": 53.5,
     "total_source": "odds_api",
     "market": {
      "source": "odds_api",
-     "as_of": "2026-12-04T17:10:06Z",
-     "consensus_p_home": 0.3128314782265714,
-     "consensus_total": 54.5,
-     "consensus_home_spread": 5.5,
+     "as_of": "2026-12-05T10:57:02Z",
+     "consensus_p_home": 0.26774371686662785,
+     "consensus_total": 53.5,
+     "consensus_home_spread": 6.5,
      "n_books": 4,
      "books": [
       {
        "key": "draftkings",
-       "home_ml": 203,
-       "away_ml": -246,
-       "home_spread": 4.5,
-       "total": 54.5
+       "home_ml": 254,
+       "away_ml": -317,
+       "home_spread": 6.5,
+       "total": 53.5
       },
       {
        "key": "fanduel",
-       "home_ml": 205,
-       "away_ml": -250,
-       "home_spread": 5.5,
-       "total": 54.5
+       "home_ml": 265,
+       "away_ml": -330,
+       "home_spread": 6.5,
+       "total": 53.5
       },
       {
        "key": "betrivers",
-       "home_ml": 215,
-       "away_ml": -278,
-       "home_spread": 5.5,
-       "total": 54.5
+       "home_ml": 265,
+       "away_ml": -345,
+       "home_spread": 6.5,
+       "total": 53.5
       },
       {
        "key": "betmgm",
-       "home_ml": 200,
-       "away_ml": -250,
-       "home_spread": 5.5,
-       "total": 55.0
+       "home_ml": 250,
+       "away_ml": -300,
+       "home_spread": 6.5,
+       "total": 53.5
       }
      ]
     },
@@ -47224,30 +47296,30 @@
      "draftkings": {
       "book": "draftkings",
       "side": "DET",
-      "american": -246
+      "american": -317
      },
      "fanduel": {
       "book": "fanduel",
       "side": "DET",
-      "american": -250
+      "american": -330
      },
      "betmgm": {
       "book": "betmgm",
       "side": "DET",
-      "american": -250
+      "american": -300
      },
      "betrivers": {
       "book": "betrivers",
       "side": "DET",
-      "american": -278
+      "american": -345
      }
     },
     "best_price": {
-     "book": "draftkings",
+     "book": "betmgm",
      "side": "DET",
-     "american": -246
+     "american": -300
     },
-    "estimated_ev_per_dollar": -0.0029763731955069206,
+    "estimated_ev_per_dollar": -0.01576859451346202,
     "factors": {
      "team_elo_home": 1417.2065150122119,
      "team_elo_away": 1579.2536600183698,
@@ -47289,34 +47361,186 @@
      "form_away_3": 25.010434361062607,
      "frozen_adjust": 0.0,
      "d_total": -190.07367775144775,
-     "model_market_gap_home": -0.061994249878604635,
-     "model_market_gap_pick": 0.061994249878604635
+     "model_market_gap_home": -0.016906488518661056,
+     "model_market_gap_pick": 0.016906488518661056
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "home": {
       "available": true,
       "report_filed": true,
-      "players": [],
+      "players": [
+       {
+        "gsis_id": "00-0036990",
+        "name": "Divine Deablo",
+        "position": "LB",
+        "pos_group": "LB",
+        "status": "Doubtful",
+        "injury": "Hamstring",
+        "starter": true,
+        "covered_by_qb_term": false
+       },
+       {
+        "gsis_id": "00-0037815",
+        "name": "Cameron Thomas",
+        "position": "DE",
+        "pos_group": "LB",
+        "status": "Questionable",
+        "injury": "Groin",
+        "starter": true,
+        "covered_by_qb_term": false
+       },
+       {
+        "gsis_id": "00-0038628",
+        "name": "DeMarcco Hellams",
+        "position": "S",
+        "pos_group": "DB",
+        "status": "Questionable",
+        "injury": "Foot",
+        "starter": true,
+        "covered_by_qb_term": false
+       },
+       {
+        "gsis_id": "00-0039048",
+        "name": "Matthew Bergeron",
+        "position": "G",
+        "pos_group": "OL",
+        "status": "Questionable",
+        "injury": "Back",
+        "starter": true,
+        "covered_by_qb_term": false
+       },
+       {
+        "gsis_id": "00-0039917",
+        "name": "Michael Penix Jr.",
+        "position": "QB",
+        "pos_group": "QB",
+        "status": "Questionable",
+        "injury": "Back",
+        "starter": true,
+        "covered_by_qb_term": true
+       },
+       {
+        "gsis_id": "00-0040156",
+        "name": "Billy Bowman Jr.",
+        "position": "CB",
+        "pos_group": "DB",
+        "status": "Out",
+        "injury": "Hamstring",
+        "starter": false,
+        "covered_by_qb_term": false
+       },
+       {
+        "gsis_id": "00-0037741",
+        "name": "Jahan Dotson",
+        "position": "WR",
+        "pos_group": "WR_TE",
+        "status": "Out",
+        "injury": "Hamstring",
+        "starter": false,
+        "covered_by_qb_term": false
+       },
+       {
+        "gsis_id": "00-0041044",
+        "name": "Zachariah Branch",
+        "position": "WR",
+        "pos_group": "WR_TE",
+        "status": "Questionable",
+        "injury": "Hamstring",
+        "starter": false,
+        "covered_by_qb_term": false
+       }
+      ],
       "starters_out": 0,
-      "starters_doubtful": 0,
-      "starters_questionable": 0,
-      "total_listed": 0,
-      "qb_listed": null
+      "starters_doubtful": 1,
+      "starters_questionable": 3,
+      "total_listed": 8,
+      "qb_listed": "Questionable"
      },
      "away": {
       "available": true,
       "report_filed": true,
-      "players": [],
-      "starters_out": 0,
+      "players": [
+       {
+        "gsis_id": "00-0037289",
+        "name": "Malcolm Rodriguez",
+        "position": "LB",
+        "pos_group": "LB",
+        "status": "Out",
+        "injury": "Ankle",
+        "starter": true,
+        "covered_by_qb_term": false
+       },
+       {
+        "gsis_id": "00-0039141",
+        "name": "Brian Branch",
+        "position": "S",
+        "pos_group": "DB",
+        "status": "Questionable",
+        "injury": "Shoulder",
+        "starter": true,
+        "covered_by_qb_term": false
+       },
+       {
+        "gsis_id": "00-0036335",
+        "name": "DJ Wonnum",
+        "position": "DE",
+        "pos_group": "DL_EDGE",
+        "status": "Questionable",
+        "injury": "Back",
+        "starter": true,
+        "covered_by_qb_term": false
+       },
+       {
+        "gsis_id": "00-0041441",
+        "name": "Derrick Moore",
+        "position": "DE",
+        "pos_group": "DL_EDGE",
+        "status": "Questionable",
+        "injury": "Ankle",
+        "starter": true,
+        "covered_by_qb_term": false
+       },
+       {
+        "gsis_id": "00-0040728",
+        "name": "Tate Ratledge",
+        "position": "G",
+        "pos_group": "OL",
+        "status": "Questionable",
+        "injury": "Knee",
+        "starter": true,
+        "covered_by_qb_term": false
+       },
+       {
+        "gsis_id": "00-0039862",
+        "name": "Ennis Rakestraw Jr.",
+        "position": "CB",
+        "pos_group": "DB",
+        "status": "Out",
+        "injury": "Shoulder",
+        "starter": false,
+        "covered_by_qb_term": false
+       },
+       {
+        "gsis_id": "00-0037197",
+        "name": "Isiah Pacheco",
+        "position": "RB",
+        "pos_group": "RB",
+        "status": "Questionable",
+        "injury": "Back",
+        "starter": false,
+        "covered_by_qb_term": false
+       }
+      ],
+      "starters_out": 1,
       "starters_doubtful": 0,
-      "starters_questionable": 0,
-      "total_listed": 0,
+      "starters_questionable": 4,
+      "total_listed": 7,
       "qb_listed": null
      },
-     "elo_home": 0.0,
-     "elo_away": 0.0,
+     "elo_home": -35.0,
+     "elo_away": -35.0,
      "elo": 0.0
     },
     "rationale": [
@@ -47324,8 +47548,8 @@
      "home_field",
      "quarterback",
      "rest",
+     "injuries",
      "form",
-     "market",
      "verdict"
     ],
     "rationale_sentences": [
@@ -47333,9 +47557,9 @@
      "Home field is worth about 40 points, or 1.6 points on the spread.",
      "Detroit's listed starter, Jared Goff, rates 62 points above the other listed starter.",
      "Detroit has 10 days of rest to Atlanta's 7, worth 6 Elo points to Detroit.",
+     "Atlanta lists 1 starter doubtful (LB) and 3 questionable (DE, S, G); Detroit lists 1 starter out (LB) and 4 questionable (S, DE, DE and 1 more); the two reports cancel out in the number.",
      "Atlanta has lost 49 points of rating over its last three games.",
-     "The books have Detroit at 69%, closer than the model's 75%; the gap may reflect information this model lacks.",
-     "Blended, that comes to Detroit at 71%: a Strong pick, predicted 30 to 24."
+     "Blended, that comes to Detroit at 74%: a Strong pick, predicted 30 to 23."
     ],
     "edge": null,
     "parlay_eligible": true
@@ -47363,46 +47587,46 @@
    },
    "official": {
     "pick": "GB",
-    "p_home_model": 0.30151628023433946,
-    "p_home_market": 0.29579404708194745,
-    "p_home_blend": 0.2977968286852847,
-    "p_pick_blend": 0.7022031713147153,
+    "p_home_model": 0.3423131780900211,
+    "p_home_market": 0.2991681220665121,
+    "p_home_blend": 0.31426889167474026,
+    "p_pick_blend": 0.6857311083252597,
     "tier": "Strong",
-    "model_spread": -5.837528342483977,
-    "blend_spread": -5.960683487715483,
-    "expected_home": 18.769658256142257,
-    "expected_away": 24.730341743857743,
+    "model_spread": -4.537528342483977,
+    "blend_spread": -5.421639325427929,
+    "expected_home": 19.039180337286034,
+    "expected_away": 24.460819662713966,
     "display_home": 19,
-    "display_away": 25,
+    "display_away": 24,
     "total_used": 43.5,
     "total_source": "odds_api",
     "market": {
      "source": "odds_api",
-     "as_of": "2026-12-04T17:10:06Z",
-     "consensus_p_home": 0.29579404708194745,
+     "as_of": "2026-12-05T10:57:02Z",
+     "consensus_p_home": 0.2991681220665121,
      "consensus_total": 43.5,
-     "consensus_home_spread": 6.25,
+     "consensus_home_spread": 6.0,
      "n_books": 4,
      "books": [
       {
        "key": "draftkings",
-       "home_ml": 220,
-       "away_ml": -268,
+       "home_ml": 225,
+       "away_ml": -274,
        "home_spread": 5.5,
        "total": 43.5
       },
       {
        "key": "fanduel",
-       "home_ml": 225,
-       "away_ml": -275,
+       "home_ml": 220,
+       "away_ml": -270,
        "home_spread": 6.5,
        "total": 43.5
       },
       {
        "key": "betrivers",
-       "home_ml": 225,
-       "away_ml": -295,
-       "home_spread": 6.5,
+       "home_ml": 210,
+       "away_ml": -275,
+       "home_spread": 6.0,
        "total": 43.5
       },
       {
@@ -47418,12 +47642,12 @@
      "draftkings": {
       "book": "draftkings",
       "side": "GB",
-      "american": -268
+      "american": -274
      },
      "fanduel": {
       "book": "fanduel",
       "side": "GB",
-      "american": -275
+      "american": -270
      },
      "betmgm": {
       "book": "betmgm",
@@ -47433,15 +47657,15 @@
      "betrivers": {
       "book": "betrivers",
       "side": "GB",
-      "american": -295
+      "american": -275
      }
     },
     "best_price": {
-     "book": "draftkings",
+     "book": "fanduel",
      "side": "GB",
-     "american": -268
+     "american": -270
     },
-    "estimated_ev_per_dollar": -0.03578071998576404,
+    "estimated_ev_per_dollar": -0.06029440710982925,
     "factors": {
      "team_elo_home": 1410.8745857648212,
      "team_elo_away": 1521.8492349357525,
@@ -47482,36 +47706,168 @@
      "form_home_3": -29.65495494456036,
      "form_away_3": -7.939716303188106,
      "frozen_adjust": 0.0,
-     "d_total": -145.93820856209942,
-     "model_market_gap_home": 0.005722233152392009,
-     "model_market_gap_pick": -0.005722233152392009
+     "d_total": -113.43820856209942,
+     "model_market_gap_home": 0.04314505602350899,
+     "model_market_gap_pick": -0.04314505602350899
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "home": {
       "available": true,
       "report_filed": true,
-      "players": [],
+      "players": [
+       {
+        "gsis_id": "00-0040743",
+        "name": "Tyler Shough",
+        "position": "QB",
+        "pos_group": "QB",
+        "status": "Out",
+        "injury": "Shoulder",
+        "starter": true,
+        "covered_by_qb_term": true
+       },
+       {
+        "gsis_id": "00-0037250",
+        "name": "Martin Emerson",
+        "position": "CB",
+        "pos_group": "DB",
+        "status": "Questionable",
+        "injury": "Shin",
+        "starter": true,
+        "covered_by_qb_term": false
+       },
+       {
+        "gsis_id": "00-0040166",
+        "name": "Quincy Riley",
+        "position": "CB",
+        "pos_group": "DB",
+        "status": "Questionable",
+        "injury": "Back",
+        "starter": false,
+        "covered_by_qb_term": false
+       }
+      ],
       "starters_out": 0,
       "starters_doubtful": 0,
-      "starters_questionable": 0,
-      "total_listed": 0,
+      "starters_questionable": 1,
+      "total_listed": 3,
       "qb_listed": null
      },
      "away": {
       "available": true,
       "report_filed": true,
-      "players": [],
+      "players": [
+       {
+        "gsis_id": "00-0038124",
+        "name": "Christian Watson",
+        "position": "WR",
+        "pos_group": "WR_TE",
+        "status": "Questionable",
+        "injury": "Concussion",
+        "starter": true,
+        "covered_by_qb_term": false
+       },
+       {
+        "gsis_id": "00-0039867",
+        "name": "Javon Bullard",
+        "position": "S",
+        "pos_group": "DB",
+        "status": "Questionable",
+        "injury": "Neck",
+        "starter": true,
+        "covered_by_qb_term": false
+       },
+       {
+        "gsis_id": "00-0035700",
+        "name": "Josh Jacobs",
+        "position": "RB",
+        "pos_group": "RB",
+        "status": "Questionable",
+        "injury": "Finger",
+        "starter": true,
+        "covered_by_qb_term": false
+       },
+       {
+        "gsis_id": "00-0035133",
+        "name": "Keisean Nixon",
+        "position": "CB",
+        "pos_group": "DB",
+        "status": "Questionable",
+        "injury": "Foot",
+        "starter": true,
+        "covered_by_qb_term": false
+       },
+       {
+        "gsis_id": "00-0029592",
+        "name": "Kevin Zeitler",
+        "position": "G",
+        "pos_group": "OL",
+        "status": "Questionable",
+        "injury": "Back",
+        "starter": true,
+        "covered_by_qb_term": false
+       },
+       {
+        "gsis_id": "00-0039112",
+        "name": "Lukas Van Ness",
+        "position": "LB",
+        "pos_group": "LB",
+        "status": "Questionable",
+        "injury": "Toe",
+        "starter": true,
+        "covered_by_qb_term": false
+       },
+       {
+        "gsis_id": "00-0034431",
+        "name": "Zaire Franklin",
+        "position": "LB",
+        "pos_group": "LB",
+        "status": "Questionable",
+        "injury": "Shin",
+        "starter": true,
+        "covered_by_qb_term": false
+       },
+       {
+        "gsis_id": "00-0037094",
+        "name": "Jonathan Ford",
+        "position": "DT",
+        "pos_group": "DL_EDGE",
+        "status": "Questionable",
+        "injury": "Calf",
+        "starter": false,
+        "covered_by_qb_term": false
+       },
+       {
+        "gsis_id": "00-0033858",
+        "name": "Jonnu Smith",
+        "position": "TE",
+        "pos_group": "WR_TE",
+        "status": "Questionable",
+        "injury": "Glute",
+        "starter": false,
+        "covered_by_qb_term": false
+       },
+       {
+        "gsis_id": "00-0040667",
+        "name": "Matthew Golden",
+        "position": "WR",
+        "pos_group": "WR_TE",
+        "status": "Questionable",
+        "injury": "Ankle",
+        "starter": false,
+        "covered_by_qb_term": false
+       }
+      ],
       "starters_out": 0,
       "starters_doubtful": 0,
-      "starters_questionable": 0,
-      "total_listed": 0,
+      "starters_questionable": 7,
+      "total_listed": 10,
       "qb_listed": null
      },
-     "elo_home": 0.0,
-     "elo_away": 0.0,
-     "elo": 0.0
+     "elo_home": -2.5,
+     "elo_away": -35.0,
+     "elo": 32.5
     },
     "rationale": [
      "rating",
@@ -47525,7 +47881,7 @@
      "Home field is worth about 40 points, or 1.6 points on the spread.",
      "New Orleans's listed starter, Spencer Rattler, rates 41 points below their usual starter, Tyler Shough.",
      "Green Bay has 11 days of rest to New Orleans's 7, worth 8 Elo points to Green Bay.",
-     "Blended, that comes to Green Bay at 70%: a Strong pick, predicted 25 to 19."
+     "Blended, that comes to Green Bay at 69%: a Strong pick, predicted 24 to 19."
     ],
     "edge": null,
     "parlay_eligible": true
@@ -47553,54 +47909,54 @@
    },
    "official": {
     "pick": "CHI",
-    "p_home_model": 0.6303586223073601,
-    "p_home_market": 0.5902901709356827,
-    "p_home_blend": 0.6043141289157697,
-    "p_pick_blend": 0.6043141289157697,
+    "p_home_model": 0.7006428782641718,
+    "p_home_market": 0.5949957995015284,
+    "p_home_blend": 0.6319722770684535,
+    "p_pick_blend": 0.6319722770684535,
     "tier": "Lean",
-    "model_spread": 3.708913878946159,
-    "blend_spread": 2.9425952831248794,
-    "expected_home": 23.47129764156244,
-    "expected_away": 20.52870235843756,
-    "display_home": 23,
-    "display_away": 21,
-    "total_used": 44.0,
+    "model_spread": 5.9089138789461595,
+    "blend_spread": 3.757079884151201,
+    "expected_home": 23.6285399420756,
+    "expected_away": 19.8714600579244,
+    "display_home": 24,
+    "display_away": 20,
+    "total_used": 43.5,
     "total_source": "odds_api",
     "market": {
      "source": "odds_api",
-     "as_of": "2026-12-04T17:10:06Z",
-     "consensus_p_home": 0.5902901709356827,
-     "consensus_total": 44.0,
+     "as_of": "2026-12-05T10:57:02Z",
+     "consensus_p_home": 0.5949957995015284,
+     "consensus_total": 43.5,
      "consensus_home_spread": -3.0,
      "n_books": 4,
      "books": [
       {
        "key": "draftkings",
-       "home_ml": -160,
-       "away_ml": 135,
+       "home_ml": -167,
+       "away_ml": 141,
        "home_spread": -3.0,
-       "total": 44.5
+       "total": 43.5
       },
       {
        "key": "fanduel",
-       "home_ml": -162,
-       "away_ml": 136,
+       "home_ml": -166,
+       "away_ml": 140,
        "home_spread": -3.0,
        "total": 43.5
       },
       {
        "key": "betrivers",
-       "home_ml": -159,
-       "away_ml": 130,
+       "home_ml": -157,
+       "away_ml": 128,
        "home_spread": -3.0,
        "total": 44.0
       },
       {
        "key": "betmgm",
-       "home_ml": -160,
-       "away_ml": 135,
+       "home_ml": -165,
+       "away_ml": 138,
        "home_spread": -3.0,
-       "total": 44.0
+       "total": 43.5
       }
      ]
     },
@@ -47608,30 +47964,30 @@
      "draftkings": {
       "book": "draftkings",
       "side": "CHI",
-      "american": -160
+      "american": -167
      },
      "fanduel": {
       "book": "fanduel",
       "side": "CHI",
-      "american": -162
+      "american": -166
      },
      "betmgm": {
       "book": "betmgm",
       "side": "CHI",
-      "american": -160
+      "american": -165
      },
      "betrivers": {
       "book": "betrivers",
       "side": "CHI",
-      "american": -159
+      "american": -157
      }
     },
     "best_price": {
      "book": "betrivers",
      "side": "CHI",
-     "american": -159
+     "american": -157
     },
-    "estimated_ev_per_dollar": -0.015614091891922255,
+    "estimated_ev_per_dollar": 0.03450238985090792,
     "factors": {
      "team_elo_home": 1666.0425462454787,
      "team_elo_away": 1606.068379383169,
@@ -47672,50 +48028,190 @@
      "form_home_3": 29.932334426675425,
      "form_away_3": -15.4886045959297,
      "frozen_adjust": 0.0,
-     "d_total": 92.72284697365397,
-     "model_market_gap_home": 0.04006845137167736,
-     "model_market_gap_pick": 0.04006845137167736
+     "d_total": 147.722846973654,
+     "model_market_gap_home": 0.10564707876264345,
+     "model_market_gap_pick": 0.10564707876264345
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "home": {
       "available": true,
       "report_filed": true,
-      "players": [],
-      "starters_out": 0,
+      "players": [
+       {
+        "gsis_id": "00-0040126",
+        "name": "Colston Loveland",
+        "position": "TE",
+        "pos_group": "WR_TE",
+        "status": "Out",
+        "injury": "Knee",
+        "starter": true,
+        "covered_by_qb_term": false
+       },
+       {
+        "gsis_id": "00-0038932",
+        "name": "Darnell Wright",
+        "position": "T",
+        "pos_group": "OL",
+        "status": "Questionable",
+        "injury": "Calf",
+        "starter": true,
+        "covered_by_qb_term": false
+       },
+       {
+        "gsis_id": "00-0038111",
+        "name": "Kyler Gordon",
+        "position": "CB",
+        "pos_group": "DB",
+        "status": "Questionable",
+        "injury": "Shoulder",
+        "starter": true,
+        "covered_by_qb_term": false
+       },
+       {
+        "gsis_id": "00-0041170",
+        "name": "Hayden Large",
+        "position": "TE",
+        "pos_group": "WR_TE",
+        "status": "Questionable",
+        "injury": "Abdomen",
+        "starter": false,
+        "covered_by_qb_term": false
+       }
+      ],
+      "starters_out": 1,
       "starters_doubtful": 0,
-      "starters_questionable": 0,
-      "total_listed": 0,
+      "starters_questionable": 2,
+      "total_listed": 4,
       "qb_listed": null
      },
      "away": {
       "available": true,
       "report_filed": true,
-      "players": [],
-      "starters_out": 0,
+      "players": [
+       {
+        "gsis_id": "00-0040719",
+        "name": "Bhayshul Tuten",
+        "position": "RB",
+        "pos_group": "RB",
+        "status": "Out",
+        "injury": "Ankle",
+        "starter": true,
+        "covered_by_qb_term": false
+       },
+       {
+        "gsis_id": "00-0038935",
+        "name": "Brenton Strange",
+        "position": "TE",
+        "pos_group": "WR_TE",
+        "status": "Out",
+        "injury": "Concussion",
+        "starter": true,
+        "covered_by_qb_term": false
+       },
+       {
+        "gsis_id": "00-0038606",
+        "name": "Parker Washington",
+        "position": "WR",
+        "pos_group": "WR_TE",
+        "status": "Out",
+        "injury": "Shoulder",
+        "starter": true,
+        "covered_by_qb_term": false
+       },
+       {
+        "gsis_id": "00-0040146",
+        "name": "Wyatt Milum",
+        "position": "G",
+        "pos_group": "OL",
+        "status": "Out",
+        "injury": "Concussion",
+        "starter": true,
+        "covered_by_qb_term": false
+       },
+       {
+        "gsis_id": "00-0039353",
+        "name": "Jarrian Jones",
+        "position": "CB",
+        "pos_group": "DB",
+        "status": "Out",
+        "injury": "Knee",
+        "starter": false,
+        "covered_by_qb_term": false
+       },
+       {
+        "gsis_id": "00-0036975",
+        "name": "Walker Little",
+        "position": "T",
+        "pos_group": "OL",
+        "status": "Out",
+        "injury": "Knee",
+        "starter": false,
+        "covered_by_qb_term": false
+       },
+       {
+        "gsis_id": "00-0040145",
+        "name": "Caleb Ransaw",
+        "position": "S",
+        "pos_group": "DB",
+        "status": "Questionable",
+        "injury": "Hamstring",
+        "starter": false,
+        "covered_by_qb_term": false
+       },
+       {
+        "gsis_id": "00-0038823",
+        "name": "Kaevon Merriweather",
+        "position": "S",
+        "pos_group": "DB",
+        "status": "Questionable",
+        "injury": "Foot",
+        "starter": false,
+        "covered_by_qb_term": false
+       },
+       {
+        "gsis_id": "00-0035112",
+        "name": "Patrick Mekari",
+        "position": "G",
+        "pos_group": "OL",
+        "status": "Questionable",
+        "injury": "Back",
+        "starter": false,
+        "covered_by_qb_term": false
+       }
+      ],
+      "starters_out": 4,
       "starters_doubtful": 0,
       "starters_questionable": 0,
-      "total_listed": 0,
+      "total_listed": 9,
       "qb_listed": null
      },
-     "elo_home": 0.0,
-     "elo_away": 0.0,
-     "elo": 0.0
+     "elo_home": -25.0,
+     "elo_away": -80.0,
+     "elo": 55.0
     },
     "rationale": [
      "rating",
      "home_field",
      "rest",
+     "injuries",
+     "market",
      "verdict"
     ],
     "rationale_sentences": [
      "Chicago rates 60 Elo points above Jacksonville, 3rd in the league against 5th.",
      "Home field is worth about 40 points, or 1.6 points on the spread.",
      "Chicago has 10 days of rest to Jacksonville's 7, worth 6 Elo points to Chicago.",
-     "Blended, that comes to Chicago at 60%: a Lean pick, predicted 23 to 21."
+     "Jacksonville lists 4 starters out (RB, TE, WR and 1 more); Chicago lists 1 starter out (TE) and 2 questionable (T, CB); worth about 55 Elo points to Chicago, or 2.2 points on the spread.",
+     "The books have Chicago at 59%, closer than the model's 70%; the gap may reflect information this model lacks.",
+     "Blended, that comes to Chicago at 63%: a Lean pick, predicted 24 to 20."
     ],
-    "edge": null,
+    "edge": {
+     "flag": true,
+     "reason_key": "injuries",
+     "reason_text": "Chicago lists 1 starter Out (TE)"
+    },
     "parlay_eligible": true
    },
    "result": null
@@ -47741,31 +48237,31 @@
    },
    "official": {
     "pick": "TB",
-    "p_home_model": 0.7176915351292172,
-    "p_home_market": 0.7196032644016666,
-    "p_home_blend": 0.7189341591563093,
-    "p_pick_blend": 0.7189341591563093,
+    "p_home_model": 0.7459165753480961,
+    "p_home_market": 0.7227941410808424,
+    "p_home_blend": 0.7308869930743812,
+    "p_pick_blend": 0.7308869930743812,
     "tier": "Strong",
-    "model_spread": 6.483422776119791,
-    "blend_spread": 6.526096830175568,
-    "expected_home": 24.013048415087784,
-    "expected_away": 17.486951584912216,
+    "model_spread": 7.483422776119791,
+    "blend_spread": 6.942648709900285,
+    "expected_home": 24.22132435495014,
+    "expected_away": 17.27867564504986,
     "display_home": 24,
     "display_away": 17,
     "total_used": 41.5,
     "total_source": "odds_api",
     "market": {
      "source": "odds_api",
-     "as_of": "2026-12-04T17:10:06Z",
-     "consensus_p_home": 0.7196032644016666,
+     "as_of": "2026-12-05T10:57:02Z",
+     "consensus_p_home": 0.7227941410808424,
      "consensus_total": 41.5,
      "consensus_home_spread": -6.0,
      "n_books": 4,
      "books": [
       {
        "key": "draftkings",
-       "home_ml": -296,
-       "away_ml": 241,
+       "home_ml": -304,
+       "away_ml": 247,
        "home_spread": -6.0,
        "total": 41.5
       },
@@ -47773,7 +48269,7 @@
        "key": "fanduel",
        "home_ml": -300,
        "away_ml": 245,
-       "home_spread": -6.5,
+       "home_spread": -5.5,
        "total": 41.5
       },
       {
@@ -47785,8 +48281,8 @@
       },
       {
        "key": "betmgm",
-       "home_ml": -285,
-       "away_ml": 230,
+       "home_ml": -295,
+       "away_ml": 240,
        "home_spread": -6.0,
        "total": 41.5
       }
@@ -47796,7 +48292,7 @@
      "draftkings": {
       "book": "draftkings",
       "side": "TB",
-      "american": -296
+      "american": -304
      },
      "fanduel": {
       "book": "fanduel",
@@ -47806,7 +48302,7 @@
      "betmgm": {
       "book": "betmgm",
       "side": "TB",
-      "american": -285
+      "american": -295
      },
      "betrivers": {
       "book": "betrivers",
@@ -47817,9 +48313,9 @@
     "best_price": {
      "book": "betmgm",
      "side": "TB",
-     "american": -285
+     "american": -295
     },
-    "estimated_ev_per_dollar": -0.028808241139722524,
+    "estimated_ev_per_dollar": -0.021354704188540435,
     "factors": {
      "team_elo_home": 1442.203136366434,
      "team_elo_away": 1353.10288366917,
@@ -47860,41 +48356,184 @@
      "form_home_3": -57.42040146748673,
      "form_away_3": -14.549953258223695,
      "frozen_adjust": 0.0,
-     "d_total": 162.08556940299476,
-     "model_market_gap_home": -0.001911729272449314,
-     "model_market_gap_pick": -0.001911729272449314
+     "d_total": 187.08556940299476,
+     "model_market_gap_home": 0.02312243426725369,
+     "model_market_gap_pick": 0.02312243426725369
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "home": {
       "available": true,
       "report_filed": true,
-      "players": [],
-      "starters_out": 0,
+      "players": [
+       {
+        "gsis_id": "00-0036411",
+        "name": "Antoine Winfield Jr.",
+        "position": "S",
+        "pos_group": "DB",
+        "status": "Out",
+        "injury": "Ankle",
+        "starter": true,
+        "covered_by_qb_term": false
+       },
+       {
+        "gsis_id": "00-0039051",
+        "name": "Josh Hayes",
+        "position": "CB",
+        "pos_group": "DB",
+        "status": "Out",
+        "injury": "Knee",
+        "starter": false,
+        "covered_by_qb_term": false
+       },
+       {
+        "gsis_id": "00-0039855",
+        "name": "Jalen McMillan",
+        "position": "WR",
+        "pos_group": "WR_TE",
+        "status": "Questionable",
+        "injury": "Knee",
+        "starter": false,
+        "covered_by_qb_term": false
+       }
+      ],
+      "starters_out": 1,
       "starters_doubtful": 0,
       "starters_questionable": 0,
-      "total_listed": 0,
+      "total_listed": 3,
       "qb_listed": null
      },
      "away": {
       "available": true,
       "report_filed": true,
-      "players": [],
-      "starters_out": 0,
+      "players": [
+       {
+        "gsis_id": "00-0038553",
+        "name": "Daiyan Henley",
+        "position": "LB",
+        "pos_group": "LB",
+        "status": "Out",
+        "injury": "Knee",
+        "starter": true,
+        "covered_by_qb_term": false
+       },
+       {
+        "gsis_id": "00-0036355",
+        "name": "Justin Herbert",
+        "position": "QB",
+        "pos_group": "QB",
+        "status": "Questionable",
+        "injury": "Concussion",
+        "starter": true,
+        "covered_by_qb_term": true
+       },
+       {
+        "gsis_id": "00-0039366",
+        "name": "Tarheeb Still",
+        "position": "CB",
+        "pos_group": "DB",
+        "status": "Questionable",
+        "injury": "Ankle",
+        "starter": true,
+        "covered_by_qb_term": false
+       },
+       {
+        "gsis_id": "00-0041058",
+        "name": "Travis Burke",
+        "position": "T",
+        "pos_group": "OL",
+        "status": "Questionable",
+        "injury": "Shoulder",
+        "starter": true,
+        "covered_by_qb_term": false
+       },
+       {
+        "gsis_id": "00-0041550",
+        "name": "Brenen Thompson",
+        "position": "WR",
+        "pos_group": "WR_TE",
+        "status": "Out",
+        "injury": "Hamstring",
+        "starter": false,
+        "covered_by_qb_term": false
+       },
+       {
+        "gsis_id": "00-0038573",
+        "name": "Derius Davis",
+        "position": "WR",
+        "pos_group": "WR_TE",
+        "status": "Out",
+        "injury": "Concussion",
+        "starter": false,
+        "covered_by_qb_term": false
+       },
+       {
+        "gsis_id": "00-0039391",
+        "name": "Kimani Vidal",
+        "position": "RB",
+        "pos_group": "RB",
+        "status": "Out",
+        "injury": "Knee",
+        "starter": false,
+        "covered_by_qb_term": false
+       },
+       {
+        "gsis_id": "00-0041105",
+        "name": "Logan Taylor",
+        "position": "G",
+        "pos_group": "OL",
+        "status": "Out",
+        "injury": "Concussion",
+        "starter": false,
+        "covered_by_qb_term": false
+       },
+       {
+        "gsis_id": "00-0032146",
+        "name": "Bud Dupree",
+        "position": "DE",
+        "pos_group": "DL_EDGE",
+        "status": "Questionable",
+        "injury": "Illness",
+        "starter": false,
+        "covered_by_qb_term": false
+       },
+       {
+        "gsis_id": "00-0033885",
+        "name": "David Njoku",
+        "position": "TE",
+        "pos_group": "WR_TE",
+        "status": "Questionable",
+        "injury": "Shoulder",
+        "starter": false,
+        "covered_by_qb_term": false
+       },
+       {
+        "gsis_id": "00-0040727",
+        "name": "Tre Harris",
+        "position": "WR",
+        "pos_group": "WR_TE",
+        "status": "Questionable",
+        "injury": "Back",
+        "starter": false,
+        "covered_by_qb_term": false
+       }
+      ],
+      "starters_out": 1,
       "starters_doubtful": 0,
-      "starters_questionable": 0,
-      "total_listed": 0,
+      "starters_questionable": 2,
+      "total_listed": 11,
       "qb_listed": null
      },
-     "elo_home": 0.0,
-     "elo_away": 0.0,
-     "elo": 0.0
+     "elo_home": -10.0,
+     "elo_away": -35.0,
+     "elo": 25.0
     },
     "rationale": [
      "rating",
      "home_field",
      "quarterback",
+     "injuries",
      "form",
      "verdict"
     ],
@@ -47902,8 +48541,9 @@
      "Tampa Bay rates 89 Elo points above Los Angeles, 21st in the league against 30th.",
      "Home field is worth about 40 points, or 1.6 points on the spread.",
      "Los Angeles's listed starter, DJ Uiagalelei, rates 25 points below their usual starter, Justin Herbert.",
+     "Tampa Bay lists 1 starter out (S); Los Angeles lists 1 starter out (LB) and 2 questionable (CB, T); worth about 25 Elo points to Tampa Bay, or 1 point on the spread.",
      "Tampa Bay has lost 57 points of rating over its last three games.",
-     "Blended, that comes to Tampa Bay at 72%: a Strong pick, predicted 24 to 17."
+     "Blended, that comes to Tampa Bay at 73%: a Strong pick, predicted 24 to 17."
     ],
     "edge": null,
     "parlay_eligible": true
@@ -47931,53 +48571,53 @@
    },
    "official": {
     "pick": "SF",
-    "p_home_model": 0.28655297338139607,
-    "p_home_market": 0.27764853899374053,
-    "p_home_blend": 0.28076509102941993,
-    "p_pick_blend": 0.7192349089705801,
+    "p_home_model": 0.2418720540181374,
+    "p_home_market": 0.2803353460831265,
+    "p_home_blend": 0.26687319386038033,
+    "p_pick_blend": 0.7331268061396197,
     "tier": "Strong",
-    "model_spread": -6.338509009587285,
-    "blend_spread": -6.536442392350794,
-    "expected_home": 19.981778803824604,
-    "expected_away": 26.518221196175396,
+    "model_spread": -7.9385090095872854,
+    "blend_spread": -7.021986339602625,
+    "expected_home": 19.614006830198687,
+    "expected_away": 26.635993169801313,
     "display_home": 20,
     "display_away": 27,
-    "total_used": 46.5,
+    "total_used": 46.25,
     "total_source": "odds_api",
     "market": {
      "source": "odds_api",
-     "as_of": "2026-12-04T17:10:06Z",
-     "consensus_p_home": 0.27764853899374053,
-     "consensus_total": 46.5,
-     "consensus_home_spread": 6.75,
+     "as_of": "2026-12-05T10:57:02Z",
+     "consensus_p_home": 0.2803353460831265,
+     "consensus_total": 46.25,
+     "consensus_home_spread": 6.5,
      "n_books": 4,
      "books": [
       {
        "key": "draftkings",
-       "home_ml": 262,
-       "away_ml": -324,
-       "home_spread": 7.0,
+       "home_ml": 246,
+       "away_ml": -302,
+       "home_spread": 6.5,
        "total": 46.5
       },
       {
        "key": "fanduel",
-       "home_ml": 250,
-       "away_ml": -310,
+       "home_ml": 240,
+       "away_ml": -295,
        "home_spread": 6.5,
-       "total": 46.5
+       "total": 45.5
       },
       {
        "key": "betrivers",
-       "home_ml": 225,
-       "away_ml": -278,
+       "home_ml": 240,
+       "away_ml": -315,
        "home_spread": 6.5,
-       "total": 46.5
+       "total": 46.0
       },
       {
        "key": "betmgm",
-       "home_ml": 250,
+       "home_ml": 240,
        "away_ml": -300,
-       "home_spread": 7.0,
+       "home_spread": 6.5,
        "total": 46.5
       }
      ]
@@ -47986,12 +48626,12 @@
      "draftkings": {
       "book": "draftkings",
       "side": "SF",
-      "american": -324
+      "american": -302
      },
      "fanduel": {
       "book": "fanduel",
       "side": "SF",
-      "american": -310
+      "american": -295
      },
      "betmgm": {
       "book": "betmgm",
@@ -48001,15 +48641,15 @@
      "betrivers": {
       "book": "betrivers",
       "side": "SF",
-      "american": -278
+      "american": -315
      }
     },
     "best_price": {
-     "book": "betrivers",
+     "book": "fanduel",
      "side": "SF",
-     "american": -278
+     "american": -295
     },
-    "estimated_ev_per_dollar": -0.022047497874535027,
+    "estimated_ev_per_dollar": -0.018355632457119436,
     "factors": {
      "team_elo_home": 1513.9117738784498,
      "team_elo_away": 1673.7347175208506,
@@ -48050,41 +48690,174 @@
      "form_home_3": 20.590200271978347,
      "form_away_3": 58.20177576055494,
      "frozen_adjust": 0.0,
-     "d_total": -158.46272523968213,
-     "model_market_gap_home": 0.008904434387655535,
-     "model_market_gap_pick": -0.008904434387655535
+     "d_total": -198.46272523968213,
+     "model_market_gap_home": -0.03846329206498908,
+     "model_market_gap_pick": 0.03846329206498908
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "home": {
       "available": true,
       "report_filed": true,
-      "players": [],
-      "starters_out": 0,
+      "players": [
+       {
+        "gsis_id": "00-0040715",
+        "name": "Cam Skattebo",
+        "position": "RB",
+        "pos_group": "RB",
+        "status": "Out",
+        "injury": "Calf",
+        "starter": true,
+        "covered_by_qb_term": false
+       },
+       {
+        "gsis_id": "00-0040677",
+        "name": "Abdul Carter",
+        "position": "LB",
+        "pos_group": "LB",
+        "status": "Questionable",
+        "injury": "Neck",
+        "starter": true,
+        "covered_by_qb_term": false
+       },
+       {
+        "gsis_id": "00-0039000",
+        "name": "Deonte Banks",
+        "position": "CB",
+        "pos_group": "DB",
+        "status": "Questionable",
+        "injury": "Hamstring",
+        "starter": true,
+        "covered_by_qb_term": false
+       },
+       {
+        "gsis_id": "00-0041505",
+        "name": "Francis Mauigoa",
+        "position": "T",
+        "pos_group": "OL",
+        "status": "Questionable",
+        "injury": "Neck",
+        "starter": true,
+        "covered_by_qb_term": false
+       },
+       {
+        "gsis_id": "00-0039337",
+        "name": "Malik Nabers",
+        "position": "WR",
+        "pos_group": "WR_TE",
+        "status": "Questionable",
+        "injury": "Heel",
+        "starter": true,
+        "covered_by_qb_term": false
+       },
+       {
+        "gsis_id": "00-0034488",
+        "name": "Tavierre Thomas",
+        "position": "S",
+        "pos_group": "DB",
+        "status": "Out",
+        "injury": "Hamstring",
+        "starter": false,
+        "covered_by_qb_term": false
+       },
+       {
+        "gsis_id": "00-0039384",
+        "name": "Tyrone Tracy Jr.",
+        "position": "RB",
+        "pos_group": "RB",
+        "status": "Doubtful",
+        "injury": "Hamstring",
+        "starter": false,
+        "covered_by_qb_term": false
+       },
+       {
+        "gsis_id": "00-0040243",
+        "name": "Korie Black",
+        "position": "CB",
+        "pos_group": "DB",
+        "status": "Questionable",
+        "injury": "Groin",
+        "starter": false,
+        "covered_by_qb_term": false
+       }
+      ],
+      "starters_out": 1,
       "starters_doubtful": 0,
-      "starters_questionable": 0,
-      "total_listed": 0,
+      "starters_questionable": 4,
+      "total_listed": 8,
       "qb_listed": null
      },
      "away": {
       "available": true,
       "report_filed": true,
-      "players": [],
+      "players": [
+       {
+        "gsis_id": "00-0032378",
+        "name": "DeForest Buckner",
+        "position": "DT",
+        "pos_group": "DL_EDGE",
+        "status": "Questionable",
+        "injury": "Stinger",
+        "starter": true,
+        "covered_by_qb_term": false
+       },
+       {
+        "gsis_id": "00-0039351",
+        "name": "Dominick Puni",
+        "position": "G",
+        "pos_group": "OL",
+        "status": "Questionable",
+        "injury": "Knee",
+        "starter": true,
+        "covered_by_qb_term": false
+       },
+       {
+        "gsis_id": "00-0031408",
+        "name": "Mike Evans",
+        "position": "WR",
+        "pos_group": "WR_TE",
+        "status": "Questionable",
+        "injury": "Achilles",
+        "starter": true,
+        "covered_by_qb_term": false
+       },
+       {
+        "gsis_id": "00-0035719",
+        "name": "Deebo Samuel Sr.",
+        "position": "WR",
+        "pos_group": "WR_TE",
+        "status": "Out",
+        "injury": "Shoulder",
+        "starter": false,
+        "covered_by_qb_term": false
+       },
+       {
+        "gsis_id": "00-0036972",
+        "name": "Mac Jones",
+        "position": "QB",
+        "pos_group": "QB",
+        "status": "Questionable",
+        "injury": "Ankle",
+        "starter": false,
+        "covered_by_qb_term": true
+       }
+      ],
       "starters_out": 0,
       "starters_doubtful": 0,
-      "starters_questionable": 0,
-      "total_listed": 0,
+      "starters_questionable": 3,
+      "total_listed": 5,
       "qb_listed": null
      },
-     "elo_home": 0.0,
-     "elo_away": 0.0,
-     "elo": 0.0
+     "elo_home": -47.5,
+     "elo_away": -7.5,
+     "elo": -40.0
     },
     "rationale": [
      "rating",
      "home_field",
      "quarterback",
+     "injuries",
      "form",
      "verdict"
     ],
@@ -48092,8 +48865,9 @@
      "San Francisco rates 160 Elo points above New York, 1st in the league against 16th.",
      "Home field is worth about 40 points, or 1.6 points on the spread.",
      "San Francisco's listed starter, Brock Purdy, rates 39 points above the other listed starter.",
+     "New York lists 1 starter out (RB) and 4 questionable (LB, CB, T and 1 more); San Francisco lists 3 starters questionable (DT, G, WR); worth about 40 Elo points to San Francisco, or 1.6 points on the spread.",
      "San Francisco has gained 58 points of rating over its last three games.",
-     "Blended, that comes to San Francisco at 72%: a Strong pick, predicted 27 to 20."
+     "Blended, that comes to San Francisco at 73%: a Strong pick, predicted 27 to 20."
     ],
     "edge": null,
     "parlay_eligible": true
@@ -48121,45 +48895,45 @@
    },
    "official": {
     "pick": "WAS",
-    "p_home_model": 0.26233562814090355,
-    "p_home_market": 0.3582920195469779,
-    "p_home_blend": 0.32470728255485193,
-    "p_pick_blend": 0.6752927174451481,
+    "p_home_model": 0.2459721150293389,
+    "p_home_market": 0.3575373540748306,
+    "p_home_blend": 0.31848952040890854,
+    "p_pick_blend": 0.6815104795910915,
     "tier": "Strong",
-    "model_spread": -7.1840245034792485,
-    "blend_spread": -5.088000593084356,
-    "expected_home": 18.83099970345782,
-    "expected_away": 23.91900029654218,
+    "model_spread": -7.784024503479248,
+    "blend_spread": -5.286038264104502,
+    "expected_home": 18.731980867947748,
+    "expected_away": 24.018019132052252,
     "display_home": 19,
     "display_away": 24,
     "total_used": 42.75,
     "total_source": "odds_api",
     "market": {
      "source": "odds_api",
-     "as_of": "2026-12-04T17:10:06Z",
-     "consensus_p_home": 0.3582920195469779,
+     "as_of": "2026-12-05T10:57:02Z",
+     "consensus_p_home": 0.3575373540748306,
      "consensus_total": 42.75,
      "consensus_home_spread": 3.5,
      "n_books": 4,
      "books": [
       {
        "key": "draftkings",
-       "home_ml": 166,
-       "away_ml": -198,
+       "home_ml": 169,
+       "away_ml": -202,
        "home_spread": 3.5,
        "total": 43.5
       },
       {
        "key": "fanduel",
-       "home_ml": 166,
-       "away_ml": -200,
+       "home_ml": 172,
+       "away_ml": -205,
        "home_spread": 3.5,
        "total": 42.5
       },
       {
        "key": "betrivers",
-       "home_ml": 165,
-       "away_ml": -210,
+       "home_ml": 160,
+       "away_ml": -200,
        "home_spread": 3.5,
        "total": 42.5
       },
@@ -48176,12 +48950,12 @@
      "draftkings": {
       "book": "draftkings",
       "side": "WAS",
-      "american": -198
+      "american": -202
      },
      "fanduel": {
       "book": "fanduel",
       "side": "WAS",
-      "american": -200
+      "american": -205
      },
      "betmgm": {
       "book": "betmgm",
@@ -48191,15 +48965,15 @@
      "betrivers": {
       "book": "betrivers",
       "side": "WAS",
-      "american": -210
+      "american": -200
      }
     },
     "best_price": {
-     "book": "draftkings",
+     "book": "betrivers",
      "side": "WAS",
-     "american": -198
+     "american": -200
     },
-    "estimated_ev_per_dollar": 0.01634964544774814,
+    "estimated_ev_per_dollar": 0.022265719386637184,
     "factors": {
      "team_elo_home": 1317.9412584745648,
      "team_elo_away": 1483.5576157167977,
@@ -48240,41 +49014,194 @@
      "form_home_3": -25.736252420630535,
      "form_away_3": 49.02426853617476,
      "frozen_adjust": 0.0,
-     "d_total": -179.6006125869812,
-     "model_market_gap_home": -0.09595639140607437,
-     "model_market_gap_pick": 0.09595639140607437
+     "d_total": -194.6006125869812,
+     "model_market_gap_home": -0.1115652390454917,
+     "model_market_gap_pick": 0.1115652390454917
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "home": {
       "available": true,
       "report_filed": true,
-      "players": [],
-      "starters_out": 0,
+      "players": [
+       {
+        "gsis_id": "00-0038536",
+        "name": "Chandler Zavala",
+        "position": "G",
+        "pos_group": "OL",
+        "status": "Out",
+        "injury": "Hamstring",
+        "starter": true,
+        "covered_by_qb_term": false
+       },
+       {
+        "gsis_id": "00-0036869",
+        "name": "Dan Moore Jr.",
+        "position": "T",
+        "pos_group": "OL",
+        "status": "Out",
+        "injury": "Biceps",
+        "starter": true,
+        "covered_by_qb_term": false
+       },
+       {
+        "gsis_id": "00-0038121",
+        "name": "Alontae Taylor",
+        "position": "CB",
+        "pos_group": "DB",
+        "status": "Questionable",
+        "injury": "Neck",
+        "starter": true,
+        "covered_by_qb_term": false
+       },
+       {
+        "gsis_id": "00-0041438",
+        "name": "Carnell Tate",
+        "position": "WR",
+        "pos_group": "WR_TE",
+        "status": "Questionable",
+        "injury": "Shoulder",
+        "starter": true,
+        "covered_by_qb_term": false
+       },
+       {
+        "gsis_id": "00-0034805",
+        "name": "John Franklin-Myers",
+        "position": "DE",
+        "pos_group": "DL_EDGE",
+        "status": "Questionable",
+        "injury": "Back",
+        "starter": true,
+        "covered_by_qb_term": false
+       },
+       {
+        "gsis_id": "00-0040705",
+        "name": "Chimere Dike",
+        "position": "WR",
+        "pos_group": "WR_TE",
+        "status": "Out",
+        "injury": "Shoulder",
+        "starter": false,
+        "covered_by_qb_term": false
+       },
+       {
+        "gsis_id": "00-0040190",
+        "name": "Jackson Slater",
+        "position": "G",
+        "pos_group": "OL",
+        "status": "Out",
+        "injury": "Foot",
+        "starter": false,
+        "covered_by_qb_term": false
+       },
+       {
+        "gsis_id": "00-0040881",
+        "name": "Fernando Carmona",
+        "position": "G",
+        "pos_group": "OL",
+        "status": "Questionable",
+        "injury": "Ankle",
+        "starter": false,
+        "covered_by_qb_term": false
+       },
+       {
+        "gsis_id": "00-0036421",
+        "name": "Terrell Burgess",
+        "position": "S",
+        "pos_group": "DB",
+        "status": "Questionable",
+        "injury": "Knee",
+        "starter": false,
+        "covered_by_qb_term": false
+       }
+      ],
+      "starters_out": 2,
       "starters_doubtful": 0,
-      "starters_questionable": 0,
-      "total_listed": 0,
+      "starters_questionable": 3,
+      "total_listed": 9,
       "qb_listed": null
      },
      "away": {
       "available": true,
       "report_filed": true,
-      "players": [],
-      "starters_out": 0,
+      "players": [
+       {
+        "gsis_id": "00-0036375",
+        "name": "Amik Robertson",
+        "position": "CB",
+        "pos_group": "DB",
+        "status": "Out",
+        "injury": "Ankle",
+        "starter": true,
+        "covered_by_qb_term": false
+       },
+       {
+        "gsis_id": "00-0033082",
+        "name": "Lucas Patrick",
+        "position": "C",
+        "pos_group": "OL",
+        "status": "Questionable",
+        "injury": "Back",
+        "starter": true,
+        "covered_by_qb_term": false
+       },
+       {
+        "gsis_id": "00-0040318",
+        "name": "Ale Kaho",
+        "position": "LB",
+        "pos_group": "LB",
+        "status": "Out",
+        "injury": "Hamstring",
+        "starter": false,
+        "covered_by_qb_term": false
+       },
+       {
+        "gsis_id": "00-0041040",
+        "name": "Antonio Williams",
+        "position": "WR",
+        "pos_group": "WR_TE",
+        "status": "Out",
+        "injury": "Knee",
+        "starter": false,
+        "covered_by_qb_term": false
+       },
+       {
+        "gsis_id": "00-0039355",
+        "name": "Luke McCaffrey",
+        "position": "WR",
+        "pos_group": "WR_TE",
+        "status": "Out",
+        "injury": "Neck",
+        "starter": false,
+        "covered_by_qb_term": false
+       },
+       {
+        "gsis_id": "00-0036626",
+        "name": "Dyami Brown",
+        "position": "WR",
+        "pos_group": "WR_TE",
+        "status": "Questionable",
+        "injury": "Calf",
+        "starter": false,
+        "covered_by_qb_term": false
+       }
+      ],
+      "starters_out": 1,
       "starters_doubtful": 0,
-      "starters_questionable": 0,
-      "total_listed": 0,
+      "starters_questionable": 1,
+      "total_listed": 6,
       "qb_listed": null
      },
-     "elo_home": 0.0,
-     "elo_away": 0.0,
-     "elo": 0.0
+     "elo_home": -27.5,
+     "elo_away": -12.5,
+     "elo": -15.0
     },
     "rationale": [
      "rating",
      "home_field",
      "quarterback",
+     "injuries",
      "form",
      "market",
      "verdict"
@@ -48283,14 +49210,15 @@
      "Washington rates 166 Elo points above Tennessee, 18th in the league against 32nd.",
      "Home field is worth about 40 points, or 1.6 points on the spread.",
      "Washington's listed starter, Jayden Daniels, rates 54 points above the other listed starter.",
+     "Tennessee lists 2 starters out (G, T) and 3 questionable (CB, WR, DE); Washington lists 1 starter out (CB) and 1 questionable (C); worth about 15 Elo points to Washington, or 0.6 points on the spread.",
      "Washington has gained 49 points of rating over its last three games.",
-     "The books have Washington at 64%, closer than the model's 74%; the gap may reflect information this model lacks.",
+     "The books have Washington at 64%, closer than the model's 75%; the gap may reflect information this model lacks.",
      "Blended, that comes to Washington at 68%: a Strong pick, predicted 24 to 19."
     ],
     "edge": {
      "flag": true,
-     "reason_key": "form_move",
-     "reason_text": "Washington's rating moved 49 points in the last three games"
+     "reason_key": "injuries",
+     "reason_text": "Washington lists 1 starter Out (CB)"
     },
     "parlay_eligible": true
    },
@@ -48317,53 +49245,53 @@
    },
    "official": {
     "pick": "DEN",
-    "p_home_model": 0.8720175241436221,
-    "p_home_market": 0.9084509992816623,
-    "p_home_blend": 0.8956992829833482,
-    "p_pick_blend": 0.8956992829833482,
+    "p_home_model": 0.8857895489376552,
+    "p_home_market": 0.9123182165507646,
+    "p_home_blend": 0.9030331828861764,
+    "p_pick_blend": 0.9030331828861764,
     "tier": "Lock-ish",
-    "model_spread": 13.333995282889386,
-    "blend_spread": 14.941998920918376,
-    "expected_home": 25.72099946045919,
-    "expected_away": 10.779000539540812,
+    "model_spread": 14.233995282889387,
+    "blend_spread": 15.505289101691988,
+    "expected_home": 26.002644550845993,
+    "expected_away": 10.497355449154007,
     "display_home": 26,
-    "display_away": 11,
+    "display_away": 10,
     "total_used": 36.5,
     "total_source": "odds_api",
     "market": {
      "source": "odds_api",
-     "as_of": "2026-12-04T17:10:06Z",
-     "consensus_p_home": 0.9084509992816623,
+     "as_of": "2026-12-05T10:57:02Z",
+     "consensus_p_home": 0.9123182165507646,
      "consensus_total": 36.5,
-     "consensus_home_spread": -16.5,
+     "consensus_home_spread": -16.75,
      "n_books": 4,
      "books": [
       {
        "key": "draftkings",
-       "home_ml": -1460,
-       "away_ml": 850,
+       "home_ml": -1560,
+       "away_ml": 890,
        "home_spread": -16.5,
        "total": 36.5
       },
       {
        "key": "fanduel",
-       "home_ml": -2200,
-       "away_ml": 1100,
+       "home_ml": -2500,
+       "away_ml": 1200,
        "home_spread": -16.5,
        "total": 36.5
       },
       {
        "key": "betrivers",
-       "home_ml": -1667,
-       "away_ml": 850,
-       "home_spread": -16.5,
+       "home_ml": -2000,
+       "away_ml": 900,
+       "home_spread": -17.0,
        "total": 36.5
       },
       {
        "key": "betmgm",
        "home_ml": -1600,
        "away_ml": 1050,
-       "home_spread": -16.5,
+       "home_spread": -17.0,
        "total": 36.0
       }
      ]
@@ -48372,12 +49300,12 @@
      "draftkings": {
       "book": "draftkings",
       "side": "DEN",
-      "american": -1460
+      "american": -1560
      },
      "fanduel": {
       "book": "fanduel",
       "side": "DEN",
-      "american": -2200
+      "american": -2500
      },
      "betmgm": {
       "book": "betmgm",
@@ -48387,15 +49315,15 @@
      "betrivers": {
       "book": "betrivers",
       "side": "DEN",
-      "american": -1667
+      "american": -2000
      }
     },
     "best_price": {
      "book": "draftkings",
      "side": "DEN",
-     "american": -1460
+     "american": -1560
     },
-    "estimated_ev_per_dollar": -0.0429514510588882,
+    "estimated_ev_per_dollar": -0.03908007462111999,
     "factors": {
      "team_elo_home": 1584.4465052053463,
      "team_elo_away": 1352.8480273961657,
@@ -48436,41 +49364,134 @@
      "form_home_3": -33.550914606816605,
      "form_away_3": -41.886739773366344,
      "frozen_adjust": 0.0,
-     "d_total": 333.34988207223466,
-     "model_market_gap_home": -0.03643347513804018,
-     "model_market_gap_pick": -0.03643347513804018
+     "d_total": 355.84988207223466,
+     "model_market_gap_home": -0.026528667613109458,
+     "model_market_gap_pick": -0.026528667613109458
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "home": {
       "available": true,
       "report_filed": true,
-      "players": [],
+      "players": [
+       {
+        "gsis_id": "00-0040240",
+        "name": "Caleb Lohner",
+        "position": "TE",
+        "pos_group": "WR_TE",
+        "status": "Out",
+        "injury": "Foot",
+        "starter": false,
+        "covered_by_qb_term": false
+       },
+       {
+        "gsis_id": "00-0040730",
+        "name": "RJ Harvey",
+        "position": "RB",
+        "pos_group": "RB",
+        "status": "Questionable",
+        "injury": "Knee",
+        "starter": false,
+        "covered_by_qb_term": false
+       }
+      ],
       "starters_out": 0,
       "starters_doubtful": 0,
       "starters_questionable": 0,
-      "total_listed": 0,
+      "total_listed": 2,
       "qb_listed": null
      },
      "away": {
       "available": true,
       "report_filed": true,
-      "players": [],
-      "starters_out": 0,
+      "players": [
+       {
+        "gsis_id": "00-0036248",
+        "name": "Austin Jackson",
+        "position": "T",
+        "pos_group": "OL",
+        "status": "Out",
+        "injury": "Elbow",
+        "starter": true,
+        "covered_by_qb_term": false
+       },
+       {
+        "gsis_id": "00-0036171",
+        "name": "Aaron Brewer",
+        "position": "C",
+        "pos_group": "OL",
+        "status": "Questionable",
+        "injury": "Shoulder",
+        "starter": true,
+        "covered_by_qb_term": false
+       },
+       {
+        "gsis_id": "00-0039156",
+        "name": "Julius Brents",
+        "position": "CB",
+        "pos_group": "DB",
+        "status": "Questionable",
+        "injury": "Neck",
+        "starter": true,
+        "covered_by_qb_term": false
+       },
+       {
+        "gsis_id": "00-0036362",
+        "name": "Willie Gay Jr.",
+        "position": "LB",
+        "pos_group": "LB",
+        "status": "Questionable",
+        "injury": "Neck",
+        "starter": true,
+        "covered_by_qb_term": false
+       },
+       {
+        "gsis_id": "00-0032065",
+        "name": "Bradley Pinion",
+        "position": "P",
+        "pos_group": "ST",
+        "status": "Out",
+        "injury": "Groin",
+        "starter": false,
+        "covered_by_qb_term": false
+       },
+       {
+        "gsis_id": "00-0038728",
+        "name": "Jared Wayne",
+        "position": "WR",
+        "pos_group": "WR_TE",
+        "status": "Out",
+        "injury": "Quadricep",
+        "starter": false,
+        "covered_by_qb_term": false
+       },
+       {
+        "gsis_id": "00-0036677",
+        "name": "Zayne Anderson",
+        "position": "S",
+        "pos_group": "DB",
+        "status": "Questionable",
+        "injury": "Neck",
+        "starter": false,
+        "covered_by_qb_term": false
+       }
+      ],
+      "starters_out": 1,
       "starters_doubtful": 0,
-      "starters_questionable": 0,
-      "total_listed": 0,
+      "starters_questionable": 3,
+      "total_listed": 7,
       "qb_listed": null
      },
      "elo_home": 0.0,
-     "elo_away": 0.0,
-     "elo": 0.0
+     "elo_away": -22.5,
+     "elo": 22.5
     },
     "rationale": [
      "rating",
      "home_field",
      "quarterback",
+     "injuries",
      "form",
      "verdict"
     ],
@@ -48478,8 +49499,9 @@
      "Denver rates 232 Elo points above Miami, 7th in the league against 31st.",
      "Home field is worth about 40 points, or 1.6 points on the spread.",
      "Miami's listed starter, Kyle McCord, rates 16 points above their usual starter, Malik Willis.",
+     "Miami lists 1 starter out (T) and 3 questionable (C, CB, LB); Denver lists none; worth about 23 Elo points to Denver, or 0.9 points on the spread.",
      "Miami has lost 42 points of rating over its last three games.",
-     "Blended, that comes to Denver at 90%: a Lock-ish pick, predicted 26 to 11."
+     "Blended, that comes to Denver at 90%: a Lock-ish pick, predicted 26 to 10."
     ],
     "edge": null,
     "parlay_eligible": true
@@ -48507,53 +49529,53 @@
    },
    "official": {
     "pick": "PHI",
-    "p_home_model": 0.5198645698986196,
-    "p_home_market": 0.34608874254655986,
-    "p_home_blend": 0.40691028211978075,
-    "p_pick_blend": 0.5930897178802192,
+    "p_home_model": 0.5733096695309411,
+    "p_home_market": 0.35724075549142076,
+    "p_home_blend": 0.43286487540525287,
+    "p_pick_blend": 0.5671351245947471,
     "tier": "Lean",
-    "model_spread": 0.5524234495769312,
-    "blend_spread": -2.6179476937785195,
-    "expected_home": 17.81602615311074,
-    "expected_away": 20.43397384688926,
+    "model_spread": 2.0524234495769313,
+    "blend_spread": -1.877347180805635,
+    "expected_home": 17.936326409597182,
+    "expected_away": 19.813673590402818,
     "display_home": 18,
     "display_away": 20,
-    "total_used": 38.25,
+    "total_used": 37.75,
     "total_source": "odds_api",
     "market": {
      "source": "odds_api",
-     "as_of": "2026-12-04T17:10:06Z",
-     "consensus_p_home": 0.34608874254655986,
-     "consensus_total": 38.25,
-     "consensus_home_spread": 4.5,
+     "as_of": "2026-12-05T10:57:02Z",
+     "consensus_p_home": 0.35724075549142076,
+     "consensus_total": 37.75,
+     "consensus_home_spread": 3.75,
      "n_books": 4,
      "books": [
       {
        "key": "draftkings",
-       "home_ml": 173,
-       "away_ml": -207,
-       "home_spread": 4.5,
-       "total": 38.5
+       "home_ml": 156,
+       "away_ml": -186,
+       "home_spread": 3.5,
+       "total": 37.5
       },
       {
        "key": "fanduel",
-       "home_ml": 184,
-       "away_ml": -220,
-       "home_spread": 4.5,
+       "home_ml": 168,
+       "away_ml": -200,
+       "home_spread": 3.5,
        "total": 38.5
       },
       {
        "key": "betrivers",
-       "home_ml": 170,
-       "away_ml": -215,
-       "home_spread": 4.0,
+       "home_ml": 185,
+       "away_ml": -235,
+       "home_spread": 4.5,
        "total": 37.5
       },
       {
        "key": "betmgm",
-       "home_ml": 180,
-       "away_ml": -220,
-       "home_spread": 4.5,
+       "home_ml": 165,
+       "away_ml": -200,
+       "home_spread": 4.0,
        "total": 38.0
       }
      ]
@@ -48562,30 +49584,30 @@
      "draftkings": {
       "book": "draftkings",
       "side": "PHI",
-      "american": -207
+      "american": -186
      },
      "fanduel": {
       "book": "fanduel",
       "side": "PHI",
-      "american": -220
+      "american": -200
      },
      "betmgm": {
       "book": "betmgm",
       "side": "PHI",
-      "american": -220
+      "american": -200
      },
      "betrivers": {
       "book": "betrivers",
       "side": "PHI",
-      "american": -215
+      "american": -235
      }
     },
     "best_price": {
      "book": "draftkings",
      "side": "PHI",
-     "american": -207
+     "american": -186
     },
-    "estimated_ev_per_dollar": -0.12039351019696953,
+    "estimated_ev_per_dollar": -0.12795351809624905,
     "factors": {
      "team_elo_home": 1388.7292026926355,
      "team_elo_away": 1407.7133828722863,
@@ -48599,8 +49621,8 @@
      "rest_diff": -3,
      "rest_elo": -6.0,
      "qb_home": {
-      "id": "00-0041561",
-      "name": "Carson Beck",
+      "id": "00-0039577",
+      "name": "Kedon Slovis",
       "q": -50.0,
       "starts": 0,
       "first_start": true,
@@ -48626,52 +49648,186 @@
      "form_home_3": -36.66098290584159,
      "form_away_3": 15.71504364393877,
      "frozen_adjust": 0.0,
-     "d_total": 13.81058623942328,
-     "model_market_gap_home": 0.17377582735205976,
-     "model_market_gap_pick": -0.17377582735205976
+     "d_total": 51.31058623942328,
+     "model_market_gap_home": 0.21606891403952033,
+     "model_market_gap_pick": -0.21606891403952033
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "home": {
       "available": true,
       "report_filed": true,
-      "players": [],
+      "players": [
+       {
+        "gsis_id": "00-0041561",
+        "name": "Carson Beck",
+        "position": "QB",
+        "pos_group": "QB",
+        "status": "Out",
+        "injury": "Back",
+        "starter": true,
+        "covered_by_qb_term": true
+       },
+       {
+        "gsis_id": "00-0036933",
+        "name": "Zaven Collins",
+        "position": "LB",
+        "pos_group": "LB",
+        "status": "Questionable",
+        "injury": "Hip",
+        "starter": true,
+        "covered_by_qb_term": false
+       },
+       {
+        "gsis_id": "00-0037157",
+        "name": "Bam Knight",
+        "position": "RB",
+        "pos_group": "RB",
+        "status": "Out",
+        "injury": "Back",
+        "starter": false,
+        "covered_by_qb_term": false
+       },
+       {
+        "gsis_id": "00-0040645",
+        "name": "Cody Simon",
+        "position": "LB",
+        "pos_group": "LB",
+        "status": "Out",
+        "injury": "Shoulder",
+        "starter": false,
+        "covered_by_qb_term": false
+       },
+       {
+        "gsis_id": "00-0041027",
+        "name": "Jeremiyah Love",
+        "position": "RB",
+        "pos_group": "RB",
+        "status": "Out",
+        "injury": "Ankle",
+        "starter": false,
+        "covered_by_qb_term": false
+       },
+       {
+        "gsis_id": "00-0038782",
+        "name": "Eku Leota",
+        "position": "LB",
+        "pos_group": "LB",
+        "status": "Questionable",
+        "injury": "Ribs",
+        "starter": false,
+        "covered_by_qb_term": false
+       },
+       {
+        "gsis_id": "00-0038571",
+        "name": "Jon Gaines II",
+        "position": "G",
+        "pos_group": "OL",
+        "status": "Questionable",
+        "injury": "Ankle",
+        "starter": false,
+        "covered_by_qb_term": false
+       },
+       {
+        "gsis_id": "00-0039807",
+        "name": "Max Melton",
+        "position": "CB",
+        "pos_group": "DB",
+        "status": "Questionable",
+        "injury": "Foot",
+        "starter": false,
+        "covered_by_qb_term": false
+       }
+      ],
       "starters_out": 0,
       "starters_doubtful": 0,
-      "starters_questionable": 0,
-      "total_listed": 0,
+      "starters_questionable": 1,
+      "total_listed": 8,
       "qb_listed": null
      },
      "away": {
       "available": true,
       "report_filed": true,
-      "players": [],
-      "starters_out": 0,
+      "players": [
+       {
+        "gsis_id": "00-0034351",
+        "name": "Dallas Goedert",
+        "position": "TE",
+        "pos_group": "WR_TE",
+        "status": "Out",
+        "injury": "Shoulder",
+        "starter": true,
+        "covered_by_qb_term": false
+       },
+       {
+        "gsis_id": "00-0032580",
+        "name": "Jonathan Jones",
+        "position": "CB",
+        "pos_group": "DB",
+        "status": "Out",
+        "injury": "Ankle",
+        "starter": true,
+        "covered_by_qb_term": false
+       },
+       {
+        "gsis_id": "00-0034993",
+        "name": "Marcus Epps",
+        "position": "S",
+        "pos_group": "DB",
+        "status": "Out",
+        "injury": "Foot",
+        "starter": true,
+        "covered_by_qb_term": false
+       },
+       {
+        "gsis_id": "00-0036912",
+        "name": "DeVonta Smith",
+        "position": "WR",
+        "pos_group": "WR_TE",
+        "status": "Questionable",
+        "injury": "Glute",
+        "starter": true,
+        "covered_by_qb_term": false
+       },
+       {
+        "gsis_id": "00-0038555",
+        "name": "Tank Bigsby",
+        "position": "RB",
+        "pos_group": "RB",
+        "status": "Doubtful",
+        "injury": "Abdomen",
+        "starter": false,
+        "covered_by_qb_term": false
+       }
+      ],
+      "starters_out": 3,
       "starters_doubtful": 0,
-      "starters_questionable": 0,
-      "total_listed": 0,
+      "starters_questionable": 1,
+      "total_listed": 5,
       "qb_listed": null
      },
-     "elo_home": 0.0,
-     "elo_away": 0.0,
-     "elo": 0.0
+     "elo_home": -7.5,
+     "elo_away": -45.0,
+     "elo": 37.5
     },
     "rationale": [
      "rating",
      "home_field",
      "quarterback",
      "rest",
+     "injuries",
      "market",
      "verdict"
     ],
     "rationale_sentences": [
      "Philadelphia rates 19 Elo points above Arizona, 26th in the league against 28th.",
      "Home field is worth about 40 points, or 1.6 points on the spread.",
-     "Arizona's listed starter, Carson Beck, is making their first start on record, rated 50 points below an average starter.",
+     "Arizona's listed starter, Kedon Slovis, is making their first start on record, rated 50 points below an average starter.",
      "Philadelphia has 10 days of rest to Arizona's 7, worth 6 Elo points to Philadelphia.",
-     "The books have Philadelphia at 65%, further than the model's 48%; the gap may reflect information this model lacks.",
-     "Blended, that comes to Philadelphia at 59%: a Lean pick, predicted 20 to 18."
+     "Philadelphia lists 3 starters out (TE, CB, S) and 1 questionable (WR); Arizona lists 1 starter questionable (LB); worth about 38 Elo points to Arizona, or 1.5 points on the spread.",
+     "The books have Philadelphia at 64%, further than the model's 43%; the gap may reflect information this model lacks.",
+     "Blended, that comes to Philadelphia at 57%: a Lean pick, predicted 20 to 18."
     ],
     "edge": {
      "flag": true,
@@ -48703,31 +49859,31 @@
    },
    "official": {
     "pick": "BUF",
-    "p_home_model": 0.24978148598207428,
-    "p_home_market": 0.1980152337785891,
-    "p_home_blend": 0.2161334220498089,
-    "p_pick_blend": 0.7838665779501911,
+    "p_home_model": 0.22630423732210192,
+    "p_home_market": 0.1971882162661734,
+    "p_home_blend": 0.2073788236357484,
+    "p_pick_blend": 0.7926211763642517,
     "tier": "Lock-ish",
-    "model_spread": -7.642040521394365,
-    "blend_spread": -8.952323486763223,
-    "expected_home": 17.39883825661839,
-    "expected_away": 26.35116174338161,
+    "model_spread": -8.542040521394364,
+    "blend_spread": -9.316820232798715,
+    "expected_home": 17.34158988360064,
+    "expected_away": 26.65841011639936,
     "display_home": 17,
-    "display_away": 26,
-    "total_used": 43.75,
+    "display_away": 27,
+    "total_used": 44.0,
     "total_source": "odds_api",
     "market": {
      "source": "odds_api",
-     "as_of": "2026-12-04T17:10:06Z",
-     "consensus_p_home": 0.1980152337785891,
-     "consensus_total": 43.75,
-     "consensus_home_spread": 9.0,
+     "as_of": "2026-12-05T10:57:02Z",
+     "consensus_p_home": 0.1971882162661734,
+     "consensus_total": 44.0,
+     "consensus_home_spread": 8.5,
      "n_books": 4,
      "books": [
       {
        "key": "draftkings",
-       "home_ml": 402,
-       "away_ml": -529,
+       "home_ml": 397,
+       "away_ml": -521,
        "home_spread": 8.5,
        "total": 44.5
       },
@@ -48742,12 +49898,12 @@
        "key": "betrivers",
        "home_ml": 410,
        "away_ml": -560,
-       "home_spread": 9.5,
-       "total": 43.5
+       "home_spread": 8.5,
+       "total": 44.0
       },
       {
        "key": "betmgm",
-       "home_ml": 360,
+       "home_ml": 375,
        "away_ml": -475,
        "home_spread": 8.5,
        "total": 44.0
@@ -48758,7 +49914,7 @@
      "draftkings": {
       "book": "draftkings",
       "side": "BUF",
-      "american": -529
+      "american": -521
      },
      "fanduel": {
       "book": "fanduel",
@@ -48781,7 +49937,7 @@
      "side": "BUF",
      "american": -475
     },
-    "estimated_ev_per_dollar": -0.0511088793234529,
+    "estimated_ev_per_dollar": -0.04051120755906379,
     "factors": {
      "team_elo_home": 1545.7186748851602,
      "team_elo_away": 1667.6263718804585,
@@ -48822,44 +49978,156 @@
      "form_home_3": -53.271378007674684,
      "form_away_3": 18.000977944961505,
      "frozen_adjust": 0.0,
-     "d_total": -191.05101303485912,
-     "model_market_gap_home": 0.051766252203485186,
-     "model_market_gap_pick": -0.051766252203485186
+     "d_total": -213.55101303485912,
+     "model_market_gap_home": 0.02911602105592853,
+     "model_market_gap_pick": -0.02911602105592853
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "home": {
       "available": true,
       "report_filed": true,
-      "players": [],
-      "starters_out": 0,
+      "players": [
+       {
+        "gsis_id": "00-0034778",
+        "name": "Carlton Davis III",
+        "position": "CB",
+        "pos_group": "DB",
+        "status": "Out",
+        "injury": "Knee",
+        "starter": true,
+        "covered_by_qb_term": false
+       },
+       {
+        "gsis_id": "00-0036981",
+        "name": "Christian Barmore",
+        "position": "DT",
+        "pos_group": "DL_EDGE",
+        "status": "Out",
+        "injury": "Knee",
+        "starter": true,
+        "covered_by_qb_term": false
+       },
+       {
+        "gsis_id": "00-0036979",
+        "name": "Alijah Vera-Tucker",
+        "position": "G",
+        "pos_group": "OL",
+        "status": "Questionable",
+        "injury": "Hamstring",
+        "starter": true,
+        "covered_by_qb_term": false
+       },
+       {
+        "gsis_id": "00-0036813",
+        "name": "Christian Elliss",
+        "position": "LB",
+        "pos_group": "LB",
+        "status": "Questionable",
+        "injury": "Foot",
+        "starter": true,
+        "covered_by_qb_term": false
+       },
+       {
+        "gsis_id": "00-0040147",
+        "name": "Jared Wilson",
+        "position": "C",
+        "pos_group": "OL",
+        "status": "Questionable",
+        "injury": "Elbow",
+        "starter": true,
+        "covered_by_qb_term": false
+       },
+       {
+        "gsis_id": "00-0040699",
+        "name": "Will Campbell",
+        "position": "T",
+        "pos_group": "OL",
+        "status": "Questionable",
+        "injury": "Ankle",
+        "starter": true,
+        "covered_by_qb_term": false
+       },
+       {
+        "gsis_id": "00-0039851",
+        "name": "Drake Maye",
+        "position": "QB",
+        "pos_group": "QB",
+        "status": "Out",
+        "injury": "Fibula",
+        "starter": false,
+        "covered_by_qb_term": true
+       },
+       {
+        "gsis_id": "00-0039770",
+        "name": "Charles Woods",
+        "position": "CB",
+        "pos_group": "DB",
+        "status": "Questionable",
+        "injury": "Ankle",
+        "starter": false,
+        "covered_by_qb_term": false
+       },
+       {
+        "gsis_id": "00-0037816",
+        "name": "Romeo Doubs",
+        "position": "WR",
+        "pos_group": "WR_TE",
+        "status": "Questionable",
+        "injury": "Shoulder",
+        "starter": false,
+        "covered_by_qb_term": false
+       }
+      ],
+      "starters_out": 2,
       "starters_doubtful": 0,
-      "starters_questionable": 0,
-      "total_listed": 0,
+      "starters_questionable": 4,
+      "total_listed": 9,
       "qb_listed": null
      },
      "away": {
       "available": true,
       "report_filed": true,
-      "players": [],
+      "players": [
+       {
+        "gsis_id": "00-0037288",
+        "name": "Christian Benford",
+        "position": "CB",
+        "pos_group": "DB",
+        "status": "Questionable",
+        "injury": "Groin",
+        "starter": true,
+        "covered_by_qb_term": false
+       },
+       {
+        "gsis_id": "00-0040724",
+        "name": "T.J. Sanders",
+        "position": "DE",
+        "pos_group": "DL_EDGE",
+        "status": "Questionable",
+        "injury": "Shoulder",
+        "starter": true,
+        "covered_by_qb_term": false
+       }
+      ],
       "starters_out": 0,
       "starters_doubtful": 0,
-      "starters_questionable": 0,
-      "total_listed": 0,
+      "starters_questionable": 2,
+      "total_listed": 2,
       "qb_listed": null
      },
-     "elo_home": 0.0,
-     "elo_away": 0.0,
-     "elo": 0.0
+     "elo_home": -25.0,
+     "elo_away": -2.5,
+     "elo": -22.5
     },
     "rationale": [
      "rating",
      "home_field",
      "quarterback",
      "rest",
+     "injuries",
      "form",
-     "market",
      "verdict"
     ],
     "rationale_sentences": [
@@ -48867,9 +50135,9 @@
      "Home field is worth about 40 points, or 1.6 points on the spread.",
      "New England's listed starter, Tommy DeVito, rates 38 points below their usual starter, Drake Maye.",
      "Buffalo has 10 days of rest to New England's 7, worth 6 Elo points to Buffalo.",
+     "New England lists 2 starters out (CB, DT) and 4 questionable (G, LB, C and 1 more); Buffalo lists 2 starters questionable (CB, DE); worth about 23 Elo points to Buffalo, or 0.9 points on the spread.",
      "New England has lost 53 points of rating over its last three games.",
-     "The books have Buffalo at 80%, further than the model's 75%; the gap may reflect information this model lacks.",
-     "Blended, that comes to Buffalo at 78%: a Lock-ish pick, predicted 26 to 17."
+     "Blended, that comes to Buffalo at 79%: a Lock-ish pick, predicted 27 to 17."
     ],
     "edge": null,
     "parlay_eligible": true
@@ -48897,46 +50165,46 @@
    },
    "official": {
     "pick": "MIN",
-    "p_home_model": 0.7326882399364912,
-    "p_home_market": 0.7305609865350182,
-    "p_home_blend": 0.7313055252255338,
-    "p_pick_blend": 0.7313055252255338,
+    "p_home_model": 0.6975399933386831,
+    "p_home_market": 0.7403109318757032,
+    "p_home_blend": 0.7253411033877462,
+    "p_pick_blend": 0.7253411033877462,
     "tier": "Strong",
-    "model_spread": 7.0064184875881255,
-    "blend_spread": 6.957441898058299,
-    "expected_home": 25.72872094902915,
-    "expected_away": 18.77127905097085,
+    "model_spread": 5.806418487588125,
+    "blend_spread": 6.747977881299613,
+    "expected_home": 25.623988940649806,
+    "expected_away": 18.876011059350194,
     "display_home": 26,
     "display_away": 19,
     "total_used": 44.5,
     "total_source": "odds_api",
     "market": {
      "source": "odds_api",
-     "as_of": "2026-12-04T17:10:06Z",
-     "consensus_p_home": 0.7305609865350182,
+     "as_of": "2026-12-05T10:57:02Z",
+     "consensus_p_home": 0.7403109318757032,
      "consensus_total": 44.5,
      "consensus_home_spread": -7.0,
      "n_books": 4,
      "books": [
       {
        "key": "draftkings",
-       "home_ml": -315,
-       "away_ml": 255,
+       "home_ml": -329,
+       "away_ml": 266,
        "home_spread": -7.0,
        "total": 44.5
       },
       {
        "key": "fanduel",
-       "home_ml": -320,
-       "away_ml": 260,
+       "home_ml": -330,
+       "away_ml": 265,
        "home_spread": -6.5,
        "total": 44.5
       },
       {
        "key": "betrivers",
-       "home_ml": -335,
-       "away_ml": 245,
-       "home_spread": -7.0,
+       "home_ml": -385,
+       "away_ml": 285,
+       "home_spread": -7.5,
        "total": 43.5
       },
       {
@@ -48952,12 +50220,12 @@
      "draftkings": {
       "book": "draftkings",
       "side": "MIN",
-      "american": -315
+      "american": -329
      },
      "fanduel": {
       "book": "fanduel",
       "side": "MIN",
-      "american": -320
+      "american": -330
      },
      "betmgm": {
       "book": "betmgm",
@@ -48967,15 +50235,15 @@
      "betrivers": {
       "book": "betrivers",
       "side": "MIN",
-      "american": -335
+      "american": -385
      }
     },
     "best_price": {
-     "book": "draftkings",
+     "book": "betmgm",
      "side": "MIN",
-     "american": -315
+     "american": -325
     },
-    "estimated_ev_per_dollar": -0.03653399057588402,
+    "estimated_ev_per_dollar": -0.051477018646793465,
     "factors": {
      "team_elo_home": 1598.1897195531155,
      "team_elo_away": 1503.2840374403497,
@@ -49016,41 +50284,134 @@
      "form_home_3": 10.817753630935385,
      "form_away_3": 61.47577490163985,
      "frozen_adjust": 0.0,
-     "d_total": 175.16046218970314,
-     "model_market_gap_home": 0.002127253401473017,
-     "model_market_gap_pick": 0.002127253401473017
+     "d_total": 145.16046218970314,
+     "model_market_gap_home": -0.042770938537020076,
+     "model_market_gap_pick": -0.042770938537020076
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "home": {
       "available": true,
       "report_filed": true,
-      "players": [],
-      "starters_out": 0,
+      "players": [
+       {
+        "gsis_id": "00-0035276",
+        "name": "Blake Cashman",
+        "position": "LB",
+        "pos_group": "LB",
+        "status": "Out",
+        "injury": "Back",
+        "starter": true,
+        "covered_by_qb_term": false
+       },
+       {
+        "gsis_id": "00-0036222",
+        "name": "Isaiah Rodgers",
+        "position": "CB",
+        "pos_group": "DB",
+        "status": "Out",
+        "injury": "Thigh",
+        "starter": true,
+        "covered_by_qb_term": false
+       },
+       {
+        "gsis_id": "00-0036616",
+        "name": "Christian Darrisaw",
+        "position": "T",
+        "pos_group": "OL",
+        "status": "Questionable",
+        "injury": "Shoulder",
+        "starter": true,
+        "covered_by_qb_term": false
+       },
+       {
+        "gsis_id": "00-0038994",
+        "name": "Jordan Addison",
+        "position": "WR",
+        "pos_group": "WR_TE",
+        "status": "Questionable",
+        "injury": "Thumb",
+        "starter": false,
+        "covered_by_qb_term": false
+       },
+       {
+        "gsis_id": "00-0040506",
+        "name": "Myles Price",
+        "position": "WR",
+        "pos_group": "WR_TE",
+        "status": "Questionable",
+        "injury": "Groin",
+        "starter": false,
+        "covered_by_qb_term": false
+       }
+      ],
+      "starters_out": 2,
       "starters_doubtful": 0,
-      "starters_questionable": 0,
-      "total_listed": 0,
+      "starters_questionable": 1,
+      "total_listed": 5,
       "qb_listed": null
      },
      "away": {
       "available": true,
       "report_filed": true,
-      "players": [],
+      "players": [
+       {
+        "gsis_id": "00-0035687",
+        "name": "Bobby Okereke",
+        "position": "LB",
+        "pos_group": "LB",
+        "status": "Questionable",
+        "injury": "Foot",
+        "starter": true,
+        "covered_by_qb_term": false
+       },
+       {
+        "gsis_id": "00-0041034",
+        "name": "Monroe Freeling",
+        "position": "T",
+        "pos_group": "OL",
+        "status": "Questionable",
+        "injury": "Knee",
+        "starter": true,
+        "covered_by_qb_term": false
+       },
+       {
+        "gsis_id": "00-0037196",
+        "name": "Rasheed Walker",
+        "position": "T",
+        "pos_group": "OL",
+        "status": "Questionable",
+        "injury": "Groin",
+        "starter": true,
+        "covered_by_qb_term": false
+       },
+       {
+        "gsis_id": "00-0036825",
+        "name": "Feleipe Franks",
+        "position": "TE",
+        "pos_group": "WR_TE",
+        "status": "Questionable",
+        "injury": "Wrist",
+        "starter": false,
+        "covered_by_qb_term": false
+       }
+      ],
       "starters_out": 0,
       "starters_doubtful": 0,
-      "starters_questionable": 0,
-      "total_listed": 0,
+      "starters_questionable": 3,
+      "total_listed": 4,
       "qb_listed": null
      },
-     "elo_home": 0.0,
-     "elo_away": 0.0,
-     "elo": 0.0
+     "elo_home": -42.5,
+     "elo_away": -12.5,
+     "elo": -30.0
     },
     "rationale": [
      "rating",
      "home_field",
      "quarterback",
+     "injuries",
      "form",
      "verdict"
     ],
@@ -49058,6 +50419,7 @@
      "Minnesota rates 95 Elo points above Carolina, 6th in the league against 17th.",
      "Home field is worth about 40 points, or 1.6 points on the spread.",
      "Minnesota's listed starter, Kirk Cousins, rates 10 points above their usual starter, Kyler Murray.",
+     "Minnesota lists 2 starters out (LB, CB) and 1 questionable (T); Carolina lists 3 starters questionable (LB, T, T); worth about 30 Elo points to Carolina, or 1.2 points on the spread.",
      "Carolina has gained 61 points of rating over its last three games.",
      "Blended, that comes to Minnesota at 73%: a Strong pick, predicted 26 to 19."
     ],
@@ -49087,54 +50449,54 @@
    },
    "official": {
     "pick": "HOU",
-    "p_home_model": 0.527706536583163,
-    "p_home_market": 0.4536831521438678,
-    "p_home_blend": 0.4795913366976211,
-    "p_pick_blend": 0.5204086633023789,
+    "p_home_model": 0.5633702231852533,
+    "p_home_market": 0.45468954876731393,
+    "p_home_blend": 0.49272778481359275,
+    "p_pick_blend": 0.5072722151864073,
     "tier": "Toss-up",
-    "model_spread": 0.770888620398961,
-    "blend_spread": -0.5675710122430052,
-    "expected_home": 18.466214493878496,
-    "expected_away": 19.033785506121504,
-    "display_home": 18,
-    "display_away": 19,
-    "total_used": 37.5,
+    "model_spread": 1.7708886203989609,
+    "blend_spread": -0.20214436201445468,
+    "expected_home": 18.52392781899277,
+    "expected_away": 18.72607218100723,
+    "display_home": 19,
+    "display_away": 20,
+    "total_used": 37.25,
     "total_source": "odds_api",
     "market": {
      "source": "odds_api",
-     "as_of": "2026-12-04T17:10:06Z",
-     "consensus_p_home": 0.4536831521438678,
-     "consensus_total": 37.5,
-     "consensus_home_spread": 2.5,
+     "as_of": "2026-12-05T10:57:02Z",
+     "consensus_p_home": 0.45468954876731393,
+     "consensus_total": 37.25,
+     "consensus_home_spread": 2.25,
      "n_books": 4,
      "books": [
       {
        "key": "draftkings",
-       "home_ml": 115,
-       "away_ml": -135,
-       "home_spread": 2.5,
+       "home_ml": 112,
+       "away_ml": -130,
+       "home_spread": 1.5,
        "total": 37.5
       },
       {
        "key": "fanduel",
-       "home_ml": 112,
-       "away_ml": -132,
+       "home_ml": 110,
+       "away_ml": -130,
        "home_spread": 2.5,
        "total": 37.5
       },
       {
        "key": "betrivers",
-       "home_ml": 107,
-       "away_ml": -130,
-       "home_spread": 2.0,
-       "total": 37.5
+       "home_ml": 112,
+       "away_ml": -137,
+       "home_spread": 2.5,
+       "total": 37.0
       },
       {
        "key": "betmgm",
        "home_ml": 110,
-       "away_ml": -135,
-       "home_spread": 2.5,
-       "total": 37.5
+       "away_ml": -130,
+       "home_spread": 2.0,
+       "total": 37.0
       }
      ]
     },
@@ -49142,30 +50504,30 @@
      "draftkings": {
       "book": "draftkings",
       "side": "HOU",
-      "american": -135
+      "american": -130
      },
      "fanduel": {
       "book": "fanduel",
       "side": "HOU",
-      "american": -132
+      "american": -130
      },
      "betmgm": {
       "book": "betmgm",
       "side": "HOU",
-      "american": -135
+      "american": -130
      },
      "betrivers": {
       "book": "betrivers",
       "side": "HOU",
-      "american": -130
+      "american": -137
      }
     },
     "best_price": {
-     "book": "betrivers",
+     "book": "draftkings",
      "side": "HOU",
      "american": -130
     },
-    "estimated_ev_per_dollar": -0.0792769803111758,
+    "estimated_ev_per_dollar": -0.1025183885163563,
     "factors": {
      "team_elo_home": 1558.8174534329844,
      "team_elo_away": 1531.9731942168391,
@@ -49206,41 +50568,164 @@
      "form_home_3": 0.8053007465655355,
      "form_away_3": 6.483815658110643,
      "frozen_adjust": 0.0,
-     "d_total": 19.272215509974025,
-     "model_market_gap_home": 0.07402338443929524,
-     "model_market_gap_pick": -0.07402338443929524
+     "d_total": 44.272215509974025,
+     "model_market_gap_home": 0.10868067441793938,
+     "model_market_gap_pick": -0.10868067441793938
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "home": {
       "available": true,
       "report_filed": true,
-      "players": [],
+      "players": [
+       {
+        "gsis_id": "00-0036894",
+        "name": "Pat Freiermuth",
+        "position": "TE",
+        "pos_group": "WR_TE",
+        "status": "Questionable",
+        "injury": "Illness",
+        "starter": true,
+        "covered_by_qb_term": false
+       },
+       {
+        "gsis_id": "00-0036504",
+        "name": "Brandin Echols",
+        "position": "CB",
+        "pos_group": "DB",
+        "status": "Out",
+        "injury": "Quadricep",
+        "starter": false,
+        "covered_by_qb_term": false
+       },
+       {
+        "gsis_id": "00-0040160",
+        "name": "Jack Sawyer",
+        "position": "LB",
+        "pos_group": "LB",
+        "status": "Out",
+        "injury": "Knee",
+        "starter": false,
+        "covered_by_qb_term": false
+       },
+       {
+        "gsis_id": "00-0041396",
+        "name": "Gennings Dunker",
+        "position": "G",
+        "pos_group": "OL",
+        "status": "Questionable",
+        "injury": "Knee",
+        "starter": false,
+        "covered_by_qb_term": false
+       },
+       {
+        "gsis_id": "00-0036252",
+        "name": "Michael Pittman",
+        "position": "WR",
+        "pos_group": "WR_TE",
+        "status": "Questionable",
+        "injury": "Foot",
+        "starter": false,
+        "covered_by_qb_term": false
+       }
+      ],
       "starters_out": 0,
       "starters_doubtful": 0,
-      "starters_questionable": 0,
-      "total_listed": 0,
+      "starters_questionable": 1,
+      "total_listed": 5,
       "qb_listed": null
      },
      "away": {
       "available": true,
       "report_filed": true,
-      "players": [],
-      "starters_out": 0,
+      "players": [
+       {
+        "gsis_id": "00-0031565",
+        "name": "Danielle Hunter",
+        "position": "DE",
+        "pos_group": "DL_EDGE",
+        "status": "Out",
+        "injury": "Hamstring",
+        "starter": true,
+        "covered_by_qb_term": false
+       },
+       {
+        "gsis_id": "00-0037457",
+        "name": "Jake Hansen",
+        "position": "LB",
+        "pos_group": "LB",
+        "status": "Out",
+        "injury": "Back",
+        "starter": true,
+        "covered_by_qb_term": false
+       },
+       {
+        "gsis_id": "00-0037633",
+        "name": "Jacob Hummel",
+        "position": "LB",
+        "pos_group": "LB",
+        "status": "Out",
+        "injury": "Abdomen",
+        "starter": false,
+        "covered_by_qb_term": false
+       },
+       {
+        "gsis_id": "00-0038608",
+        "name": "Kayshon Boutte",
+        "position": "WR",
+        "pos_group": "WR_TE",
+        "status": "Out",
+        "injury": "Hip",
+        "starter": false,
+        "covered_by_qb_term": false
+       },
+       {
+        "gsis_id": "00-0038519",
+        "name": "Nikko Remigio",
+        "position": "WR",
+        "pos_group": "WR_TE",
+        "status": "Out",
+        "injury": "Concussion",
+        "starter": false,
+        "covered_by_qb_term": false
+       },
+       {
+        "gsis_id": "00-0039849",
+        "name": "Marvin Harrison Jr.",
+        "position": "WR",
+        "pos_group": "WR_TE",
+        "status": "Questionable",
+        "injury": "Hamstring",
+        "starter": false,
+        "covered_by_qb_term": false
+       },
+       {
+        "gsis_id": "00-0038977",
+        "name": "Tank Dell",
+        "position": "WR",
+        "pos_group": "WR_TE",
+        "status": "Questionable",
+        "injury": "Shoulder",
+        "starter": false,
+        "covered_by_qb_term": false
+       }
+      ],
+      "starters_out": 2,
       "starters_doubtful": 0,
       "starters_questionable": 0,
-      "total_listed": 0,
+      "total_listed": 7,
       "qb_listed": null
      },
-     "elo_home": 0.0,
-     "elo_away": 0.0,
-     "elo": 0.0
+     "elo_home": -5.0,
+     "elo_away": -30.0,
+     "elo": 25.0
     },
     "rationale": [
      "rating",
      "home_field",
      "quarterback",
+     "injuries",
      "market",
      "verdict"
     ],
@@ -49248,10 +50733,15 @@
      "Pittsburgh rates 27 Elo points above Houston, 12th in the league against 14th.",
      "Home field is worth about 40 points, or 1.6 points on the spread.",
      "Pittsburgh's listed starter, Mason Rudolph, rates 66 points below their usual starter, Aaron Rodgers.",
-     "The books have Houston at 55%, further than the model's 47%; the gap may reflect information this model lacks.",
-     "Blended, that comes to Houston at 52%: a Toss-up pick, predicted 19 to 18."
+     "Houston lists 2 starters out (DE, LB); Pittsburgh lists 1 starter questionable (TE); worth about 25 Elo points to Pittsburgh, or 1 point on the spread.",
+     "The books have Houston at 55%, further than the model's 44%; the gap may reflect information this model lacks.",
+     "Blended, that comes to Houston at 51%: a Toss-up pick, predicted 20 to 19."
     ],
-    "edge": null,
+    "edge": {
+     "flag": true,
+     "reason_key": "starter_change",
+     "reason_text": "Pittsburgh's listed starter differs from the usual starter"
+    },
     "parlay_eligible": false
    },
    "result": null
@@ -49278,37 +50768,37 @@
    "official": {
     "pick": "SEA",
     "p_home_model": 0.798298909711286,
-    "p_home_market": 0.7280889687777248,
-    "p_home_blend": 0.7526624481044712,
-    "p_pick_blend": 0.7526624481044712,
+    "p_home_market": 0.7270248850017488,
+    "p_home_blend": 0.7519707936500868,
+    "p_pick_blend": 0.7519707936500868,
     "tier": "Strong",
     "model_spread": 9.559316645494052,
-    "blend_spread": 7.732963053085339,
-    "expected_home": 29.61648152654267,
-    "expected_away": 21.88351847345733,
+    "blend_spread": 7.707170390832123,
+    "expected_home": 29.603585195416063,
+    "expected_away": 21.896414804583937,
     "display_home": 30,
     "display_away": 22,
     "total_used": 51.5,
     "total_source": "odds_api",
     "market": {
      "source": "odds_api",
-     "as_of": "2026-12-04T17:10:06Z",
-     "consensus_p_home": 0.7280889687777248,
+     "as_of": "2026-12-05T10:57:02Z",
+     "consensus_p_home": 0.7270248850017488,
      "consensus_total": 51.5,
      "consensus_home_spread": -6.5,
      "n_books": 4,
      "books": [
       {
        "key": "draftkings",
-       "home_ml": -293,
-       "away_ml": 239,
+       "home_ml": -289,
+       "away_ml": 236,
        "home_spread": -6.5,
        "total": 51.5
       },
       {
        "key": "fanduel",
-       "home_ml": -320,
-       "away_ml": 260,
+       "home_ml": -330,
+       "away_ml": 265,
        "home_spread": -6.5,
        "total": 51.5
       },
@@ -49322,9 +50812,9 @@
       {
        "key": "betmgm",
        "home_ml": -300,
-       "away_ml": 250,
+       "away_ml": 240,
        "home_spread": -6.5,
-       "total": 52.0
+       "total": 51.5
       }
      ]
     },
@@ -49332,12 +50822,12 @@
      "draftkings": {
       "book": "draftkings",
       "side": "SEA",
-      "american": -293
+      "american": -289
      },
      "fanduel": {
       "book": "fanduel",
       "side": "SEA",
-      "american": -320
+      "american": -330
      },
      "betmgm": {
       "book": "betmgm",
@@ -49353,9 +50843,9 @@
     "best_price": {
      "book": "draftkings",
      "side": "SEA",
-     "american": -293
+     "american": -289
     },
-    "estimated_ev_per_dollar": 0.009543829710092877,
+    "estimated_ev_per_dollar": 0.012168300103403973,
     "factors": {
      "team_elo_home": 1609.6679501097656,
      "team_elo_away": 1448.630784844977,
@@ -49397,15 +50887,15 @@
      "form_away_3": -7.493741133439926,
      "frozen_adjust": 0.0,
      "d_total": 238.9829161373513,
-     "model_market_gap_home": 0.07020994093356125,
-     "model_market_gap_pick": 0.07020994093356125
+     "model_market_gap_home": 0.07127402470953725,
+     "model_market_gap_pick": 0.07127402470953725
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "home": {
       "available": true,
-      "report_filed": false,
+      "report_filed": true,
       "players": [],
       "starters_out": 0,
       "starters_doubtful": 0,
@@ -49470,32 +50960,32 @@
    "official": {
     "pick": "MIN",
     "p_home_model": 0.3980154638775058,
-    "p_home_market": 0.2956940018244852,
-    "p_home_blend": 0.3315065135430424,
-    "p_pick_blend": 0.6684934864569576,
+    "p_home_market": 0.2962996389093978,
+    "p_home_blend": 0.3319001776482356,
+    "p_pick_blend": 0.6680998223517645,
     "tier": "Strong",
     "model_spread": -2.874966229845736,
-    "blend_spread": -4.873681824685484,
-    "expected_home": 16.813159087657258,
-    "expected_away": 21.686840912342742,
+    "blend_spread": -4.861341942583224,
+    "expected_home": 16.81932902870839,
+    "expected_away": 21.68067097129161,
     "display_home": 17,
     "display_away": 22,
     "total_used": 38.5,
     "total_source": "odds_api",
     "market": {
      "source": "odds_api",
-     "as_of": "2026-12-04T17:10:06Z",
-     "consensus_p_home": 0.2956940018244852,
+     "as_of": "2026-12-05T10:57:02Z",
+     "consensus_p_home": 0.2962996389093978,
      "consensus_total": 38.5,
      "consensus_home_spread": 6.5,
      "n_books": 3,
      "books": [
       {
        "key": "draftkings",
-       "home_ml": 232,
-       "away_ml": -284,
+       "home_ml": 230,
+       "away_ml": -281,
        "home_spread": 6.0,
-       "total": 39.5
+       "total": 38.5
       },
       {
        "key": "fanduel",
@@ -49517,7 +51007,7 @@
      "draftkings": {
       "book": "draftkings",
       "side": "MIN",
-      "american": -284
+      "american": -281
      },
      "fanduel": {
       "book": "fanduel",
@@ -49536,7 +51026,7 @@
      "side": "MIN",
      "american": -275
     },
-    "estimated_ev_per_dollar": -0.08841797301323961,
+    "estimated_ev_per_dollar": -0.08895478770213935,
     "factors": {
      "team_elo_home": 1545.7186748851602,
      "team_elo_away": 1598.1897195531155,
@@ -49578,12 +51068,12 @@
      "form_away_3": 10.817753630935385,
      "frozen_adjust": 0.0,
      "d_total": -71.8741557461434,
-     "model_market_gap_home": 0.10232146205302062,
-     "model_market_gap_pick": -0.10232146205302062
+     "model_market_gap_home": 0.10171582496810799,
+     "model_market_gap_pick": -0.10171582496810799
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -49655,22 +51145,22 @@
    "official": {
     "pick": "CLE",
     "p_home_model": 0.6115471118579777,
-    "p_home_market": 0.5203387718421367,
-    "p_home_blend": 0.5522616908476811,
-    "p_pick_blend": 0.5522616908476811,
+    "p_home_market": 0.5207399572936287,
+    "p_home_blend": 0.5525224613911508,
+    "p_pick_blend": 0.5525224613911508,
     "tier": "Lean",
     "model_spread": 3.153465035336153,
-    "blend_spread": 1.4579306141531685,
-    "expected_home": 20.978965307076585,
-    "expected_away": 19.521034692923415,
+    "blend_spread": 1.4652591569809648,
+    "expected_home": 20.98262957849048,
+    "expected_away": 19.51737042150952,
     "display_home": 21,
     "display_away": 20,
     "total_used": 40.5,
     "total_source": "odds_api",
     "market": {
      "source": "odds_api",
-     "as_of": "2026-12-04T17:10:06Z",
-     "consensus_p_home": 0.5203387718421367,
+     "as_of": "2026-12-05T10:57:02Z",
+     "consensus_p_home": 0.5207399572936287,
      "consensus_total": 40.5,
      "consensus_home_spread": -1.5,
      "n_books": 3,
@@ -49678,7 +51168,7 @@
       {
        "key": "draftkings",
        "home_ml": -115,
-       "away_ml": -103,
+       "away_ml": -102,
        "home_spread": -1.5,
        "total": 40.5
       },
@@ -49721,7 +51211,7 @@
      "side": "CLE",
      "american": -115
     },
-    "estimated_ev_per_dollar": 0.03248924810653414,
+    "estimated_ev_per_dollar": 0.032976775644325385,
     "factors": {
      "team_elo_home": 1459.0149081519464,
      "team_elo_away": 1417.2065150122119,
@@ -49763,12 +51253,12 @@
      "form_away_3": -49.48649720500407,
      "frozen_adjust": 0.0,
      "d_total": 78.83662588340383,
-     "model_market_gap_home": 0.091208340015841,
-     "model_market_gap_pick": 0.091208340015841
+     "model_market_gap_home": 0.09080715456434907,
+     "model_market_gap_pick": 0.09080715456434907
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -49840,30 +51330,30 @@
    "official": {
     "pick": "CHI",
     "p_home_model": 0.12901857277871073,
-    "p_home_market": 0.09636214798029048,
-    "p_home_blend": 0.10779189665973757,
-    "p_pick_blend": 0.8922081033402625,
+    "p_home_market": 0.09596172360362522,
+    "p_home_blend": 0.10753162081490514,
+    "p_pick_blend": 0.8924683791850949,
     "tier": "Lock-ish",
     "model_spread": -13.269706573863177,
-    "blend_spread": -14.686080794961304,
-    "expected_home": 14.406959602519347,
-    "expected_away": 29.093040397480653,
+    "blend_spread": -14.704906331932426,
+    "expected_home": 14.397546834033786,
+    "expected_away": 29.102453165966214,
     "display_home": 14,
     "display_away": 29,
     "total_used": 43.5,
     "total_source": "odds_api",
     "market": {
      "source": "odds_api",
-     "as_of": "2026-12-04T17:10:06Z",
-     "consensus_p_home": 0.09636214798029048,
+     "as_of": "2026-12-05T10:57:02Z",
+     "consensus_p_home": 0.09596172360362522,
      "consensus_total": 43.5,
      "consensus_home_spread": 15.5,
      "n_books": 3,
      "books": [
       {
        "key": "draftkings",
-       "home_ml": 780,
-       "away_ml": -1280,
+       "home_ml": 790,
+       "away_ml": -1300,
        "home_spread": 15.5,
        "total": 44.5
       },
@@ -49887,7 +51377,7 @@
      "draftkings": {
       "book": "draftkings",
       "side": "CHI",
-      "american": -1280
+      "american": -1300
      },
      "fanduel": {
       "book": "fanduel",
@@ -49904,9 +51394,9 @@
     "best_price": {
      "book": "draftkings",
      "side": "CHI",
-     "american": -1280
+     "american": -1300
     },
-    "estimated_ev_per_dollar": -0.03808813858627953,
+    "estimated_ev_per_dollar": -0.03888020703143624,
     "factors": {
      "team_elo_home": 1352.8480273961657,
      "team_elo_away": 1666.0425462454787,
@@ -49948,12 +51438,12 @@
      "form_away_3": 29.932334426675425,
      "frozen_adjust": 0.0,
      "d_total": -331.74266434657943,
-     "model_market_gap_home": 0.03265642479842025,
-     "model_market_gap_pick": -0.03265642479842025
+     "model_market_gap_home": 0.033056849175085515,
+     "model_market_gap_pick": -0.033056849175085515
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -50033,7 +51523,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "odds_api",
-     "as_of": "2026-12-04T17:10:06Z",
+     "as_of": "2026-12-05T10:57:02Z",
      "consensus_p_home": 0.3941515945870209,
      "consensus_total": 42.5,
      "consensus_home_spread": 3.0,
@@ -50132,7 +51622,7 @@
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -50206,29 +51696,29 @@
    "official": {
     "pick": "HOU",
     "p_home_model": 0.4814223476382168,
-    "p_home_market": 0.4504422845871439,
-    "p_home_blend": 0.46128530665501943,
-    "p_pick_blend": 0.5387146933449806,
+    "p_home_market": 0.4500623060766294,
+    "p_home_blend": 0.46103832062318495,
+    "p_pick_blend": 0.538961679376815,
     "tier": "Toss-up",
     "model_spread": -0.516600815000594,
-    "blend_spread": -1.078227196584102,
-    "expected_home": 22.71088640170795,
-    "expected_away": 23.78911359829205,
+    "blend_spread": -1.0851338075129486,
+    "expected_home": 22.707433096243527,
+    "expected_away": 23.792566903756473,
     "display_home": 23,
     "display_away": 24,
     "total_used": 46.5,
     "total_source": "odds_api",
     "market": {
      "source": "odds_api",
-     "as_of": "2026-12-04T17:10:06Z",
-     "consensus_p_home": 0.4504422845871439,
+     "as_of": "2026-12-05T10:57:02Z",
+     "consensus_p_home": 0.4500623060766294,
      "consensus_total": 46.5,
      "consensus_home_spread": 2.5,
      "n_books": 3,
      "books": [
       {
        "key": "draftkings",
-       "home_ml": 116,
+       "home_ml": 117,
        "away_ml": -138,
        "home_spread": 2.5,
        "total": 46.5
@@ -50272,7 +51762,7 @@
      "side": "HOU",
      "american": -130
     },
-    "estimated_ev_per_dollar": -0.04688938869734205,
+    "estimated_ev_per_dollar": -0.04645241341025025,
     "factors": {
      "team_elo_home": 1483.5576157167977,
      "team_elo_away": 1531.9731942168391,
@@ -50314,12 +51804,12 @@
      "form_away_3": 6.483815658110643,
      "frozen_adjust": 0.0,
      "d_total": -12.91502037501485,
-     "model_market_gap_home": 0.03098006305107287,
-     "model_market_gap_pick": -0.03098006305107287
+     "model_market_gap_home": 0.03136004156158739,
+     "model_market_gap_pick": -0.03136004156158739
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -50397,7 +51887,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "odds_api",
-     "as_of": "2026-12-04T17:10:06Z",
+     "as_of": "2026-12-05T10:57:02Z",
      "consensus_p_home": 0.6263521386444979,
      "consensus_total": 42.5,
      "consensus_home_spread": -3.5,
@@ -50496,7 +51986,7 @@
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -50578,7 +52068,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "odds_api",
-     "as_of": "2026-12-04T17:10:06Z",
+     "as_of": "2026-12-05T10:57:02Z",
      "consensus_p_home": 0.5105693763166966,
      "consensus_total": 49.5,
      "consensus_home_spread": -1.0,
@@ -50677,7 +52167,7 @@
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -50741,37 +52231,37 @@
    "official": {
     "pick": "CAR",
     "p_home_model": 0.7405607318537674,
-    "p_home_market": 0.710556615438717,
-    "p_home_blend": 0.7210580561839846,
-    "p_pick_blend": 0.7210580561839846,
+    "p_home_market": 0.716535648208835,
+    "p_home_blend": 0.7249444274845613,
+    "p_pick_blend": 0.7249444274845613,
     "tier": "Strong",
     "model_spread": 7.288399509552639,
-    "blend_spread": 6.599302567873761,
-    "expected_home": 25.549651283936882,
-    "expected_away": 18.950348716063118,
+    "blend_spread": 6.734148285732872,
+    "expected_home": 25.617074142866436,
+    "expected_away": 18.882925857133564,
     "display_home": 26,
     "display_away": 19,
     "total_used": 44.5,
     "total_source": "odds_api",
     "market": {
      "source": "odds_api",
-     "as_of": "2026-12-04T17:10:06Z",
-     "consensus_p_home": 0.710556615438717,
+     "as_of": "2026-12-05T10:57:02Z",
+     "consensus_p_home": 0.716535648208835,
      "consensus_total": 44.5,
      "consensus_home_spread": -6.5,
      "n_books": 3,
      "books": [
       {
        "key": "draftkings",
-       "home_ml": -293,
-       "away_ml": 239,
+       "home_ml": -294,
+       "away_ml": 240,
        "home_spread": -6.5,
        "total": 44.5
       },
       {
        "key": "fanduel",
-       "home_ml": -280,
-       "away_ml": 230,
+       "home_ml": -310,
+       "away_ml": 250,
        "home_spread": -6.5,
        "total": 45.5
       },
@@ -50788,12 +52278,12 @@
      "draftkings": {
       "book": "draftkings",
       "side": "CAR",
-      "american": -293
+      "american": -294
      },
      "fanduel": {
       "book": "fanduel",
       "side": "CAR",
-      "american": -280
+      "american": -310
      },
      "betmgm": null,
      "betrivers": {
@@ -50803,11 +52293,11 @@
      }
     },
     "best_price": {
-     "book": "fanduel",
+     "book": "betrivers",
      "side": "CAR",
-     "american": -280
+     "american": -286
     },
-    "estimated_ev_per_dollar": -0.02142120946459236,
+    "estimated_ev_per_dollar": -0.02157849996838923,
     "factors": {
      "team_elo_home": 1503.2840374403497,
      "team_elo_away": 1410.8745857648212,
@@ -50849,12 +52339,12 @@
      "form_away_3": -29.65495494456036,
      "frozen_adjust": 0.0,
      "d_total": 182.20998773881598,
-     "model_market_gap_home": 0.030004116415050408,
-     "model_market_gap_pick": 0.030004116415050408
+     "model_market_gap_home": 0.024025083644932388,
+     "model_market_gap_pick": 0.024025083644932388
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -50934,7 +52424,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "odds_api",
-     "as_of": "2026-12-04T17:10:06Z",
+     "as_of": "2026-12-05T10:57:02Z",
      "consensus_p_home": 0.5512753114528568,
      "consensus_total": 43.5,
      "consensus_home_spread": -1.5,
@@ -51033,7 +52523,7 @@
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -51103,22 +52593,22 @@
    "official": {
     "pick": "DET",
     "p_home_model": 0.9077768040245585,
-    "p_home_market": 0.863013095931958,
-    "p_home_blend": 0.8786803937643681,
-    "p_pick_blend": 0.8786803937643681,
+    "p_home_market": 0.8629513607875877,
+    "p_home_blend": 0.8786402659205275,
+    "p_pick_blend": 0.8786402659205275,
     "tier": "Lock-ish",
     "model_spread": 15.890222603307198,
-    "blend_spread": 13.75839910267319,
-    "expected_home": 34.6291995513366,
-    "expected_away": 20.870800448663406,
+    "blend_spread": 13.755783773892851,
+    "expected_home": 34.62789188694643,
+    "expected_away": 20.872108113053574,
     "display_home": 35,
     "display_away": 21,
     "total_used": 55.5,
     "total_source": "odds_api",
     "market": {
      "source": "odds_api",
-     "as_of": "2026-12-04T17:10:06Z",
-     "consensus_p_home": 0.863013095931958,
+     "as_of": "2026-12-05T10:57:02Z",
+     "consensus_p_home": 0.8629513607875877,
      "consensus_total": 55.5,
      "consensus_home_spread": -11.5,
      "n_books": 3,
@@ -51126,7 +52616,7 @@
       {
        "key": "draftkings",
        "home_ml": -810,
-       "away_ml": 567,
+       "away_ml": 566,
        "home_spread": -12.5,
        "total": 55.5
       },
@@ -51169,7 +52659,7 @@
      "side": "DET",
      "american": -810
     },
-    "estimated_ev_per_dollar": -0.012840545277067905,
+    "estimated_ev_per_dollar": -0.012885627175703726,
     "factors": {
      "team_elo_home": 1579.2536600183698,
      "team_elo_away": 1317.9412584745648,
@@ -51211,12 +52701,12 @@
      "form_away_3": -25.736252420630535,
      "frozen_adjust": 0.0,
      "d_total": 397.25556508267994,
-     "model_market_gap_home": 0.04476370809260055,
-     "model_market_gap_pick": 0.04476370809260055
+     "model_market_gap_home": 0.0448254432369708,
+     "model_market_gap_pick": 0.0448254432369708
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -51280,30 +52770,30 @@
    "official": {
     "pick": "LV",
     "p_home_model": 0.6684620243232836,
-    "p_home_market": 0.6131208787377819,
-    "p_home_blend": 0.6324902796927074,
-    "p_pick_blend": 0.6324902796927074,
+    "p_home_market": 0.6115710928608994,
+    "p_home_blend": 0.6314829188727338,
+    "p_pick_blend": 0.6314829188727338,
     "tier": "Lean",
     "model_spread": 4.872695334356753,
-    "blend_spread": 3.772560403986634,
-    "expected_home": 23.636280201993316,
-    "expected_away": 19.863719798006684,
+    "blend_spread": 3.7424637613241725,
+    "expected_home": 23.621231880662087,
+    "expected_away": 19.878768119337913,
     "display_home": 24,
     "display_away": 20,
     "total_used": 43.5,
     "total_source": "odds_api",
     "market": {
      "source": "odds_api",
-     "as_of": "2026-12-04T17:10:06Z",
-     "consensus_p_home": 0.6131208787377819,
+     "as_of": "2026-12-05T10:57:02Z",
+     "consensus_p_home": 0.6115710928608994,
      "consensus_total": 43.5,
      "consensus_home_spread": -3.5,
      "n_books": 3,
      "books": [
       {
        "key": "draftkings",
-       "home_ml": -167,
-       "away_ml": 141,
+       "home_ml": -164,
+       "away_ml": 138,
        "home_spread": -3.0,
        "total": 42.5
       },
@@ -51327,7 +52817,7 @@
      "draftkings": {
       "book": "draftkings",
       "side": "LV",
-      "american": -167
+      "american": -164
      },
      "fanduel": {
       "book": "fanduel",
@@ -51344,9 +52834,9 @@
     "best_price": {
      "book": "draftkings",
      "side": "LV",
-     "american": -167
+     "american": -164
     },
-    "estimated_ev_per_dollar": 0.011226974119478317,
+    "estimated_ev_per_dollar": 0.016533479160986075,
     "factors": {
      "team_elo_home": 1416.0187567747905,
      "team_elo_away": 1353.10288366917,
@@ -51388,12 +52878,12 @@
      "form_away_3": -14.549953258223695,
      "frozen_adjust": 0.0,
      "d_total": 121.81738335891883,
-     "model_market_gap_home": 0.05534114558550174,
-     "model_market_gap_pick": 0.05534114558550174
+     "model_market_gap_home": 0.05689093146238422,
+     "model_market_gap_pick": 0.05689093146238422
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -51461,30 +52951,30 @@
    "official": {
     "pick": "SF",
     "p_home_model": 0.6743512273364616,
-    "p_home_market": 0.6515287769784173,
-    "p_home_blend": 0.6595166346037328,
-    "p_pick_blend": 0.6595166346037328,
+    "p_home_market": 0.6564885496183206,
+    "p_home_blend": 0.6627404868196699,
+    "p_pick_blend": 0.6627404868196699,
     "tier": "Strong",
     "model_spread": 5.058187305054432,
-    "blend_spread": 4.5940776805679,
-    "expected_home": 25.54703884028395,
-    "expected_away": 20.95296115971605,
+    "blend_spread": 4.694068698593002,
+    "expected_home": 25.5970343492965,
+    "expected_away": 20.9029656507035,
     "display_home": 26,
     "display_away": 21,
     "total_used": 46.5,
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-04T17:10:05Z",
-     "consensus_p_home": 0.6515287769784173,
+     "as_of": "2026-12-05T10:57:01Z",
+     "consensus_p_home": 0.6564885496183206,
      "consensus_total": 46.5,
      "consensus_home_spread": -3.5,
      "n_books": 1,
      "books": [
       {
        "key": "csv",
-       "home_ml": -210,
-       "away_ml": 176,
+       "home_ml": -215,
+       "away_ml": 180,
        "home_spread": -3.5,
        "total": 46.5
       }
@@ -51499,9 +52989,9 @@
     "best_price": {
      "book": "csv",
      "side": "SF",
-     "american": -210
+     "american": -215
     },
-    "estimated_ev_per_dollar": -0.02642782510877545,
+    "estimated_ev_per_dollar": -0.029008123961878962,
     "factors": {
      "team_elo_home": 1673.7347175208506,
      "team_elo_away": 1575.9892185098875,
@@ -51543,12 +53033,12 @@
      "form_away_3": 5.645249029098522,
      "frozen_adjust": 0.0,
      "d_total": 126.45468262636079,
-     "model_market_gap_home": 0.02282245035804431,
-     "model_market_gap_pick": 0.02282245035804431
+     "model_market_gap_home": 0.017862677718140985,
+     "model_market_gap_pick": 0.017862677718140985
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -51614,32 +53104,32 @@
    "official": {
     "pick": "SEA",
     "p_home_model": 0.7416882314900761,
-    "p_home_market": 0.73863101681897,
-    "p_home_blend": 0.7397010419538572,
-    "p_pick_blend": 0.7397010419538572,
+    "p_home_market": 0.7378891808718571,
+    "p_home_blend": 0.7392188485882337,
+    "p_pick_blend": 0.7392188485882337,
     "tier": "Strong",
     "model_spread": 7.3292351239143025,
-    "blend_spread": 7.257340812574752,
-    "expected_home": 24.378670406287377,
-    "expected_away": 17.121329593712623,
+    "blend_spread": 7.239949335603649,
+    "expected_home": 24.369974667801824,
+    "expected_away": 17.130025332198176,
     "display_home": 24,
     "display_away": 17,
     "total_used": 41.5,
     "total_source": "odds_api",
     "market": {
      "source": "odds_api",
-     "as_of": "2026-12-04T17:10:06Z",
-     "consensus_p_home": 0.73863101681897,
+     "as_of": "2026-12-05T10:57:02Z",
+     "consensus_p_home": 0.7378891808718571,
      "consensus_total": 41.5,
      "consensus_home_spread": -7.0,
      "n_books": 3,
      "books": [
       {
        "key": "draftkings",
-       "home_ml": -322,
-       "away_ml": 260,
+       "home_ml": -318,
+       "away_ml": 257,
        "home_spread": -7.0,
-       "total": 41.5
+       "total": 42.5
       },
       {
        "key": "fanduel",
@@ -51661,7 +53151,7 @@
      "draftkings": {
       "book": "draftkings",
       "side": "SEA",
-      "american": -322
+      "american": -318
      },
      "fanduel": {
       "book": "fanduel",
@@ -51678,9 +53168,9 @@
     "best_price": {
      "book": "draftkings",
      "side": "SEA",
-     "american": -322
+     "american": -318
     },
-    "estimated_ev_per_dollar": -0.03057813756357844,
+    "estimated_ev_per_dollar": -0.028322393994082734,
     "factors": {
      "team_elo_home": 1609.6679501097656,
      "team_elo_away": 1513.9117738784498,
@@ -51722,12 +53212,12 @@
      "form_away_3": 20.590200271978347,
      "frozen_adjust": 0.0,
      "d_total": 183.23087809785756,
-     "model_market_gap_home": 0.00305721467110609,
-     "model_market_gap_pick": 0.00305721467110609
+     "model_market_gap_home": 0.0037990506182190575,
+     "model_market_gap_pick": 0.0037990506182190575
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -51791,22 +53281,22 @@
    "official": {
     "pick": "BUF",
     "p_home_model": 0.27247432159182383,
-    "p_home_market": 0.4152213766789841,
-    "p_home_blend": 0.365259907398478,
-    "p_pick_blend": 0.634740092601522,
+    "p_home_market": 0.41500807974641146,
+    "p_home_blend": 0.3651212643923058,
+    "p_pick_blend": 0.6348787356076941,
     "tier": "Lean",
     "model_spread": -6.824363946205417,
-    "blend_spread": -3.8399028191773628,
-    "expected_home": 21.33004859041132,
-    "expected_away": 25.16995140958868,
+    "blend_spread": -3.8440584727113247,
+    "expected_home": 21.327970763644338,
+    "expected_away": 25.172029236355662,
     "display_home": 21,
     "display_away": 25,
     "total_used": 46.5,
     "total_source": "odds_api",
     "market": {
      "source": "odds_api",
-     "as_of": "2026-12-04T17:10:06Z",
-     "consensus_p_home": 0.4152213766789841,
+     "as_of": "2026-12-05T10:57:02Z",
+     "consensus_p_home": 0.41500807974641146,
      "consensus_total": 46.5,
      "consensus_home_spread": 3.0,
      "n_books": 3,
@@ -51814,7 +53304,7 @@
       {
        "key": "draftkings",
        "home_ml": 128,
-       "away_ml": -151,
+       "away_ml": -152,
        "home_spread": 3.0,
        "total": 46.5
       },
@@ -51838,7 +53328,7 @@
      "draftkings": {
       "book": "draftkings",
       "side": "BUF",
-      "american": -151
+      "american": -152
      },
      "fanduel": {
       "book": "fanduel",
@@ -51855,9 +53345,9 @@
     "best_price": {
      "book": "draftkings",
      "side": "BUF",
-     "american": -151
+     "american": -152
     },
-    "estimated_ev_per_dollar": 0.055097769821073006,
+    "estimated_ev_per_dollar": 0.05256211429696661,
     "factors": {
      "team_elo_home": 1521.8492349357525,
      "team_elo_away": 1667.6263718804585,
@@ -51899,12 +53389,12 @@
      "form_away_3": 18.000977944961505,
      "frozen_adjust": 0.0,
      "d_total": -170.60909865513543,
-     "model_market_gap_home": -0.1427470550871603,
-     "model_market_gap_pick": 0.1427470550871603
+     "model_market_gap_home": -0.14253375815458763,
+     "model_market_gap_pick": 0.14253375815458763
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -51974,30 +53464,30 @@
    "official": {
     "pick": "JAX",
     "p_home_model": 0.7162800401897076,
-    "p_home_market": 0.7231877566060693,
-    "p_home_blend": 0.7207700558603427,
-    "p_pick_blend": 0.7207700558603427,
+    "p_home_market": 0.7209711978550012,
+    "p_home_blend": 0.7193292926721484,
+    "p_pick_blend": 0.7193292926721484,
     "tier": "Strong",
     "model_spread": 6.435087354393627,
-    "blend_spread": 6.589355940650853,
-    "expected_home": 24.544677970325427,
-    "expected_away": 17.955322029674573,
+    "blend_spread": 6.539690511444999,
+    "expected_home": 24.5198452557225,
+    "expected_away": 17.9801547442775,
     "display_home": 25,
     "display_away": 18,
     "total_used": 42.5,
     "total_source": "odds_api",
     "market": {
      "source": "odds_api",
-     "as_of": "2026-12-04T17:10:06Z",
-     "consensus_p_home": 0.7231877566060693,
+     "as_of": "2026-12-05T10:57:02Z",
+     "consensus_p_home": 0.7209711978550012,
      "consensus_total": 42.5,
      "consensus_home_spread": -6.5,
      "n_books": 3,
      "books": [
       {
        "key": "draftkings",
-       "home_ml": -321,
-       "away_ml": 260,
+       "home_ml": -310,
+       "away_ml": 251,
        "home_spread": -7.0,
        "total": 42.5
       },
@@ -52021,7 +53511,7 @@
      "draftkings": {
       "book": "draftkings",
       "side": "JAX",
-      "american": -321
+      "american": -310
      },
      "fanduel": {
       "book": "fanduel",
@@ -52040,7 +53530,7 @@
      "side": "JAX",
      "american": -295
     },
-    "estimated_ev_per_dollar": -0.034901111644625865,
+    "estimated_ev_per_dollar": -0.036830269133903,
     "factors": {
      "team_elo_home": 1606.068379383169,
      "team_elo_away": 1558.8174534329844,
@@ -52082,12 +53572,12 @@
      "form_away_3": 0.8053007465655355,
      "frozen_adjust": 0.0,
      "d_total": 160.87718385984067,
-     "model_market_gap_home": -0.0069077164163616755,
-     "model_market_gap_pick": -0.0069077164163616755
+     "model_market_gap_home": -0.004691157665293599,
+     "model_market_gap_pick": -0.004691157665293599
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -52196,7 +53686,7 @@
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -52305,7 +53795,7 @@
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -52412,7 +53902,7 @@
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -52519,7 +54009,7 @@
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -52628,7 +54118,7 @@
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -52735,7 +54225,7 @@
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -52844,7 +54334,7 @@
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -52951,7 +54441,7 @@
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -53058,7 +54548,7 @@
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -53165,7 +54655,7 @@
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -53274,7 +54764,7 @@
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -53383,7 +54873,7 @@
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -53494,7 +54984,7 @@
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -53603,7 +55093,7 @@
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -53710,7 +55200,7 @@
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -53819,7 +55309,7 @@
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -53930,7 +55420,7 @@
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -54037,7 +55527,7 @@
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -54144,7 +55634,7 @@
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -54251,7 +55741,7 @@
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -54358,7 +55848,7 @@
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -54465,7 +55955,7 @@
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -54574,7 +56064,7 @@
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -54681,7 +56171,7 @@
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -54788,7 +56278,7 @@
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -54899,7 +56389,7 @@
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -55008,7 +56498,7 @@
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -55117,7 +56607,7 @@
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -55226,7 +56716,7 @@
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -55333,7 +56823,7 @@
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -55444,7 +56934,7 @@
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -55551,7 +57041,7 @@
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -55658,7 +57148,7 @@
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -55765,7 +57255,7 @@
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -55874,7 +57364,7 @@
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -55983,7 +57473,7 @@
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -56090,7 +57580,7 @@
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -56197,7 +57687,7 @@
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -56306,7 +57796,7 @@
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -56415,7 +57905,7 @@
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -56524,7 +58014,7 @@
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -56631,7 +58121,7 @@
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -56738,7 +58228,7 @@
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -56847,7 +58337,7 @@
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -56956,7 +58446,7 @@
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -57063,7 +58553,7 @@
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -57172,7 +58662,7 @@
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -57283,7 +58773,7 @@
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -57390,7 +58880,7 @@
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -57499,7 +58989,7 @@
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -57606,7 +59096,7 @@
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -57715,7 +59205,7 @@
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -57824,7 +59314,7 @@
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -57931,7 +59421,7 @@
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -58038,7 +59528,7 @@
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -58145,7 +59635,7 @@
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -58252,7 +59742,7 @@
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -58361,7 +59851,7 @@
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -58470,7 +59960,7 @@
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -58577,7 +60067,7 @@
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -58686,7 +60176,7 @@
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -58793,7 +60283,7 @@
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -58902,7 +60392,7 @@
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -59011,7 +60501,7 @@
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-04T17:10:05Z",
+     "as_of": "2026-12-05T10:57:01Z",
      "home": {
       "available": true,
       "report_filed": false,
