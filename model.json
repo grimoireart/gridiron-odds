@@ -1,24 +1,24 @@
 {
  "schema_version": "1.0.0",
  "build": {
-  "id": "20261207T215900Z-20db3c3",
-  "built_at": "2026-12-07T21:59:00Z",
-  "official_odds_at": "2026-12-07T21:59:00Z",
-  "league_date": "2026-12-07",
-  "next_league_date": "2026-12-07",
+  "id": "20261208T132835Z-2ac680b",
+  "built_at": "2026-12-08T13:28:35Z",
+  "official_odds_at": "2026-12-08T13:28:36Z",
+  "league_date": "2026-12-08",
+  "next_league_date": "2026-12-10",
   "odds_source": "odds_api",
   "data": {
    "source_url": "https://github.com/nflverse/nflverse-data/releases/download/schedules/games.csv",
-   "nflverse_sha256": "20db3c3ba3e9f5fdbcc4eefadad6405b8523ea14774cea04e7d095c3ac992f87",
+   "nflverse_sha256": "2ac680bb5051a5d39e7b3e43f230edea6a8fca9aec0e29f99e35788eca01c185",
    "rows": 7548,
-   "max_result_date": "2026-12-06",
+   "max_result_date": "2026-12-07",
    "fetched": true
   },
   "injuries": {
    "available": true,
    "injuries_rows": 4182,
-   "depth_chart_as_of": "2026-12-07T07:01:05Z",
-   "teams_with_report_for_next_slate": 28
+   "depth_chart_as_of": "2026-12-08T07:00:58Z",
+   "teams_with_report_for_next_slate": 0
   }
  },
  "params": {
@@ -154,7 +154,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.5996387718242023,
      "consensus_total": 44.5,
      "consensus_home_spread": -3.0,
@@ -185,7 +185,7 @@
      "team_elo_home": 1640.9658109758848,
      "team_elo_away": 1591.5096739482165,
      "elo_gap_home": 49.45613702766832,
-     "home_rank": 5,
+     "home_rank": 4,
      "away_rank": 12,
      "hfa_elo": 40.0,
      "hfa_spread_pts": 1.6,
@@ -218,7 +218,7 @@
       "source": "nflverse_listed"
      },
      "qb_elo": 37.00092025631028,
-     "form_home_3": 3.7576442109664185,
+     "form_home_3": 4.5096589887002665,
      "form_away_3": 5.482151112352767,
      "frozen_adjust": 0.0,
      "d_total": 113.9570572839786,
@@ -313,7 +313,7 @@
      "verdict"
     ],
     "rationale_sentences": [
-     "Seattle rates 49 Elo points above New England, 5th in the league against 12th.",
+     "Seattle rates 49 Elo points above New England, 4th in the league against 12th.",
      "Home field is worth about 40 points, or 1.6 points on the spread.",
      "Seattle's listed starter, Sam Darnold, rates 37 points above the other listed starter.",
      "Seattle lists 1 starter out (S) and 1 questionable (S); New England lists none; worth about 13 Elo points to New England, or 0.5 points on the spread.",
@@ -369,7 +369,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.6574752261956054,
      "consensus_total": 47.5,
      "consensus_home_spread": -3.5,
@@ -566,7 +566,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.7179705215419501,
      "consensus_total": 40.5,
      "consensus_home_spread": -6.5,
@@ -791,7 +791,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.4066302458405761,
      "consensus_total": 48.5,
      "consensus_home_spread": 3.0,
@@ -1000,7 +1000,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.4956702459300312,
      "consensus_total": 44.5,
      "consensus_home_spread": 1.5,
@@ -1190,7 +1190,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.4003612281757977,
      "consensus_total": 47.5,
      "consensus_home_spread": 3.0,
@@ -1403,7 +1403,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.7913616398243045,
      "consensus_total": 40.5,
      "consensus_home_spread": -8.5,
@@ -1598,7 +1598,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.7335423197492164,
      "consensus_total": 49.5,
      "consensus_home_spread": -7.0,
@@ -1811,7 +1811,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.5173641257162701,
      "consensus_total": 39.5,
      "consensus_home_spread": -1.5,
@@ -2024,7 +2024,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.644729178800233,
      "consensus_total": 50.5,
      "consensus_home_spread": -3.5,
@@ -2235,7 +2235,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.7867435158501441,
      "consensus_total": 47.5,
      "consensus_home_spread": -8.5,
@@ -2458,7 +2458,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.5324675324675325,
      "consensus_total": 46.5,
      "consensus_home_spread": -1.5,
@@ -2489,7 +2489,7 @@
      "team_elo_home": 1551.2054857745247,
      "team_elo_away": 1522.6425384235722,
      "elo_gap_home": 28.562947350952527,
-     "home_rank": 4,
+     "home_rank": 5,
      "away_rank": 13,
      "hfa_elo": 40.0,
      "hfa_spread_pts": 1.6,
@@ -2605,7 +2605,7 @@
      "verdict"
     ],
     "rationale_sentences": [
-     "Minnesota rates 29 Elo points above Green Bay, 4th in the league against 13th.",
+     "Minnesota rates 29 Elo points above Green Bay, 5th in the league against 13th.",
      "Home field is worth about 40 points, or 1.6 points on the spread.",
      "Minnesota's listed starter, Kyler Murray, rates 21 points below their usual starter, Kirk Cousins.",
      "The books have Minnesota at 53%, closer than the model's 61%; the gap may reflect information this model lacks.",
@@ -2660,7 +2660,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.6037569709421778,
      "consensus_total": 40.5,
      "consensus_home_spread": -3.0,
@@ -2840,7 +2840,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.6805555555555556,
      "consensus_total": 43.5,
      "consensus_home_spread": -6.0,
@@ -3024,7 +3024,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.4003612281757977,
      "consensus_total": 47.5,
      "consensus_home_spread": 3.0,
@@ -3089,7 +3089,7 @@
      },
      "qb_elo": -16.701749157821226,
      "form_home_3": 26.20091842159877,
-     "form_away_3": -7.493741133439926,
+     "form_away_3": -8.307868562106933,
      "frozen_adjust": 0.0,
      "d_total": 11.43558870020756,
      "model_market_gap_home": 0.11608996650135234,
@@ -3211,7 +3211,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.5427435387673957,
      "consensus_total": 42.5,
      "consensus_home_spread": -2.5,
@@ -3397,7 +3397,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.6750312469954812,
      "consensus_total": 54.5,
      "consensus_home_spread": -5.5,
@@ -3616,7 +3616,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.4170073589533933,
      "consensus_total": 43.5,
      "consensus_home_spread": 2.5,
@@ -3857,7 +3857,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.5720596355604638,
      "consensus_total": 45.5,
      "consensus_home_spread": -3.0,
@@ -4080,7 +4080,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.7768331562167907,
      "consensus_total": 41.5,
      "consensus_home_spread": -8.5,
@@ -4309,7 +4309,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.3775334481388264,
      "consensus_total": 44.5,
      "consensus_home_spread": 3.5,
@@ -4582,7 +4582,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.6574752261956054,
      "consensus_total": 46.5,
      "consensus_home_spread": -4.5,
@@ -4614,7 +4614,7 @@
      "team_elo_away": 1573.5253574702276,
      "elo_gap_home": -10.671729760250628,
      "home_rank": 1,
-     "away_rank": 4,
+     "away_rank": 5,
      "hfa_elo": 40.0,
      "hfa_spread_pts": 1.6,
      "rest_home": 7,
@@ -4720,7 +4720,7 @@
      "verdict"
     ],
     "rationale_sentences": [
-     "Minnesota rates 11 Elo points above Chicago, 4th in the league against 1st.",
+     "Minnesota rates 11 Elo points above Chicago, 5th in the league against 1st.",
      "Home field is worth about 40 points, or 1.6 points on the spread.",
      "Minnesota's listed starter, Carson Wentz, rates 47 points below their usual starter, Kirk Cousins.",
      "Chicago has gained 44 points of rating over its last three games.",
@@ -4780,7 +4780,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.7571884984025559,
      "consensus_total": 45.5,
      "consensus_home_spread": -8.5,
@@ -5065,7 +5065,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.26645768025078376,
      "consensus_total": 39.5,
      "consensus_home_spread": 7.0,
@@ -5278,7 +5278,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.6636481241914618,
      "consensus_total": 41.5,
      "consensus_home_spread": -4.5,
@@ -5511,7 +5511,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.5720596355604638,
      "consensus_total": 45.5,
      "consensus_home_spread": -2.5,
@@ -5693,7 +5693,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.7335423197492164,
      "consensus_total": 43.5,
      "consensus_home_spread": -6.5,
@@ -5932,7 +5932,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.863013698630137,
      "consensus_total": 44.5,
      "consensus_home_spread": -12.5,
@@ -6159,7 +6159,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.34252477380439467,
      "consensus_total": 40.5,
      "consensus_home_spread": 3.5,
@@ -6191,7 +6191,7 @@
      "team_elo_away": 1649.503857853694,
      "elo_gap_home": -180.33074430251872,
      "home_rank": 28,
-     "away_rank": 5,
+     "away_rank": 4,
      "hfa_elo": 40.0,
      "hfa_spread_pts": 1.6,
      "rest_home": 7,
@@ -6218,13 +6218,13 @@
       "first_start": false,
       "usual_starter_id": "00-0034869",
       "usual_starter_name": "Sam Darnold",
-      "usual_starter_q": 28.45937724484169,
+      "usual_starter_q": 30.857922223167606,
       "differs_from_usual": true,
       "source": "nflverse_listed"
      },
      "qb_elo": -15.252779206693326,
      "form_home_3": -14.438118907770104,
-     "form_away_3": 3.7576442109664185,
+     "form_away_3": 4.5096589887002665,
      "frozen_adjust": 0.0,
      "d_total": -148.58352350921206,
      "model_market_gap_home": -0.04420577688330135,
@@ -6378,9 +6378,9 @@
      "verdict"
     ],
     "rationale_sentences": [
-     "Seattle rates 180 Elo points above Arizona, 5th in the league against 28th.",
+     "Seattle rates 180 Elo points above Arizona, 4th in the league against 28th.",
      "Home field is worth about 40 points, or 1.6 points on the spread.",
-     "Seattle's listed starter, Drew Lock, rates 80 points below their usual starter, Sam Darnold.",
+     "Seattle's listed starter, Drew Lock, rates 82 points below their usual starter, Sam Darnold.",
      "Seattle has 11 days of rest to Arizona's 7, worth 8 Elo points to Seattle.",
      "Seattle lists 2 starters out (G, S) and 1 questionable (S); Arizona lists 4 starters questionable (G, G, CB and 1 more); worth about 15 Elo points to Arizona, or 0.6 points on the spread.",
      "Blended, that comes to Seattle at 67%: a Strong pick, predicted 23 to 18."
@@ -6434,7 +6434,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.6574752261956054,
      "consensus_total": 51.5,
      "consensus_home_spread": -3.5,
@@ -6498,7 +6498,7 @@
       "source": "nflverse_listed"
      },
      "qb_elo": 1.5206106814414575,
-     "form_home_3": -7.493741133439926,
+     "form_home_3": -8.307868562106933,
      "form_away_3": -2.8113170913181875,
      "frozen_adjust": 0.0,
      "d_total": 9.479436037964678,
@@ -6651,7 +6651,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.6957699520733487,
      "consensus_total": 46.5,
      "consensus_home_spread": -6.0,
@@ -6874,7 +6874,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.7179705215419501,
      "consensus_total": 47.5,
      "consensus_home_spread": -6.5,
@@ -7089,7 +7089,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.6690070210631895,
      "consensus_total": 43.5,
      "consensus_home_spread": -4.5,
@@ -7334,7 +7334,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.448558885283451,
      "consensus_total": 41.5,
      "consensus_home_spread": 2.5,
@@ -7581,7 +7581,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.3835616438356164,
      "consensus_total": 42.5,
      "consensus_home_spread": 3.5,
@@ -7828,7 +7828,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.4675324675324675,
      "consensus_total": 41.5,
      "consensus_home_spread": 1.5,
@@ -8079,7 +8079,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.17766497461928932,
      "consensus_total": 45.5,
      "consensus_home_spread": 10.0,
@@ -8320,7 +8320,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.7335423197492164,
      "consensus_total": 50.5,
      "consensus_home_spread": -7.0,
@@ -8633,7 +8633,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.593369754159424,
      "consensus_total": 46.5,
      "consensus_home_spread": -3.0,
@@ -8858,7 +8858,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.7335423197492164,
      "consensus_total": 49.5,
      "consensus_home_spread": -7.0,
@@ -9107,7 +9107,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.22849462365591394,
      "consensus_total": 40.5,
      "consensus_home_spread": 8.5,
@@ -9139,7 +9139,7 @@
      "team_elo_away": 1666.315839473437,
      "elo_gap_home": -223.49752486135162,
      "home_rank": 20,
-     "away_rank": 5,
+     "away_rank": 4,
      "hfa_elo": 40.0,
      "hfa_spread_pts": 1.6,
      "rest_home": 7,
@@ -9166,13 +9166,13 @@
       "first_start": false,
       "usual_starter_id": "00-0034869",
       "usual_starter_name": "Sam Darnold",
-      "usual_starter_q": 28.45937724484169,
+      "usual_starter_q": 30.857922223167606,
       "differs_from_usual": true,
       "source": "nflverse_listed"
      },
      "qb_elo": 21.512517228066073,
      "form_home_3": -2.8113170913181875,
-     "form_away_3": 3.7576442109664185,
+     "form_away_3": 4.5096589887002665,
      "frozen_adjust": 0.0,
      "d_total": -201.98500763328553,
      "model_market_gap_home": 0.009678925484991358,
@@ -9295,9 +9295,9 @@
      "verdict"
     ],
     "rationale_sentences": [
-     "Seattle rates 223 Elo points above Washington, 5th in the league against 20th.",
+     "Seattle rates 223 Elo points above Washington, 4th in the league against 20th.",
      "Home field is worth about 40 points, or 1.6 points on the spread.",
-     "Seattle's listed starter, Drew Lock, rates 77 points below their usual starter, Sam Darnold.",
+     "Seattle's listed starter, Drew Lock, rates 79 points below their usual starter, Sam Darnold.",
      "Washington lists 3 starters out (TE, LB, S); Seattle lists 2 starters out (S, S); worth about 40 Elo points to Seattle, or 1.6 points on the spread.",
      "Blended, that comes to Seattle at 77%: a Strong pick, predicted 24 to 16."
     ],
@@ -9350,7 +9350,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.5427435387673957,
      "consensus_total": 37.5,
      "consensus_home_spread": -2.5,
@@ -9567,7 +9567,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.7659021045164341,
      "consensus_total": 48.5,
      "consensus_home_spread": -7.5,
@@ -9812,7 +9812,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.4956702459300312,
      "consensus_total": 42.5,
      "consensus_home_spread": 1.5,
@@ -9844,7 +9844,7 @@
      "team_elo_away": 1596.0902347895792,
      "elo_gap_home": -163.58142502230908,
      "home_rank": 19,
-     "away_rank": 4,
+     "away_rank": 5,
      "hfa_elo": 40.0,
      "hfa_spread_pts": 1.6,
      "rest_home": 7,
@@ -9961,7 +9961,7 @@
      "verdict"
     ],
     "rationale_sentences": [
-     "Minnesota rates 164 Elo points above Tampa Bay, 4th in the league against 19th.",
+     "Minnesota rates 164 Elo points above Tampa Bay, 5th in the league against 19th.",
      "Home field is worth about 40 points, or 1.6 points on the spread.",
      "Minnesota's listed starter, Kyler Murray, rates 16 points below their usual starter, Kirk Cousins.",
      "Tampa Bay lists 2 starters out (LB, LB); Minnesota lists none; worth about 60 Elo points to Minnesota, or 2.4 points on the spread.",
@@ -10021,7 +10021,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.3962430290578221,
      "consensus_total": 53.5,
      "consensus_home_spread": 3.0,
@@ -10085,7 +10085,7 @@
       "source": "nflverse_listed"
      },
      "qb_elo": -31.47931754206921,
-     "form_home_3": -7.493741133439926,
+     "form_home_3": -8.307868562106933,
      "form_away_3": -34.77649271132759,
      "frozen_adjust": 0.0,
      "d_total": -118.33881885762058,
@@ -10244,7 +10244,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.6309403437815976,
      "consensus_total": 43.5,
      "consensus_home_spread": -3.5,
@@ -10477,7 +10477,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.5043297540699688,
      "consensus_total": 43.5,
      "consensus_home_spread": -1.5,
@@ -10694,7 +10694,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.3630958183058778,
      "consensus_total": 42.5,
      "consensus_home_spread": 3.5,
@@ -10945,7 +10945,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.42794036443953615,
      "consensus_total": 38.5,
      "consensus_home_spread": 2.5,
@@ -11178,7 +11178,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.33099297893681046,
      "consensus_total": 46.5,
      "consensus_home_spread": 4.5,
@@ -11425,7 +11425,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.448558885283451,
      "consensus_total": 44.5,
      "consensus_home_spread": 2.5,
@@ -11611,7 +11611,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.5829926410466066,
      "consensus_total": 48.5,
      "consensus_home_spread": -3.0,
@@ -11676,7 +11676,7 @@
      },
      "qb_elo": 4.350336404279748,
      "form_home_3": 9.81845291049467,
-     "form_away_3": -7.493741133439926,
+     "form_away_3": -8.307868562106933,
      "frozen_adjust": 0.0,
      "d_total": 107.67304352011553,
      "model_market_gap_home": 0.06718402712766358,
@@ -11854,7 +11854,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.4170073589533933,
      "consensus_total": 38.5,
      "consensus_home_spread": 3.0,
@@ -12149,7 +12149,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.5720596355604638,
      "consensus_total": 51.5,
      "consensus_home_spread": -2.5,
@@ -12406,7 +12406,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.3630958183058778,
      "consensus_total": 42.5,
      "consensus_home_spread": 3.5,
@@ -12679,7 +12679,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.7440690150970525,
      "consensus_total": 49.5,
      "consensus_home_spread": -7.0,
@@ -12972,7 +12972,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.6309403437815976,
      "consensus_total": 43.5,
      "consensus_home_spread": -3.5,
@@ -13273,7 +13273,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.8524590163934427,
      "consensus_total": 42.5,
      "consensus_home_spread": -11.5,
@@ -13516,7 +13516,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.8081570996978852,
      "consensus_total": 38.5,
      "consensus_home_spread": -10.0,
@@ -13547,7 +13547,7 @@
      "team_elo_home": 1608.2930703801628,
      "team_elo_away": 1413.5318702501543,
      "elo_gap_home": 194.76120013000855,
-     "home_rank": 4,
+     "home_rank": 5,
      "away_rank": 31,
      "hfa_elo": 40.0,
      "hfa_spread_pts": 1.6,
@@ -13685,7 +13685,7 @@
      "verdict"
     ],
     "rationale_sentences": [
-     "Minnesota rates 195 Elo points above Miami, 4th in the league against 31st.",
+     "Minnesota rates 195 Elo points above Miami, 5th in the league against 31st.",
      "Home field is worth about 40 points, or 1.6 points on the spread.",
      "Minnesota's listed starter, Kyler Murray, rates 14 points below their usual starter, Kirk Cousins; Miami's listed starter, Malik Willis, rates 11 points below their usual starter, Kyle McCord.",
      "Minnesota lists 1 starter out (WR); Miami lists none; worth about 20 Elo points to Miami, or 0.8 points on the spread.",
@@ -13741,7 +13741,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.5996387718242023,
      "consensus_total": 48.5,
      "consensus_home_spread": -3.0,
@@ -13984,7 +13984,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.33635187580853815,
      "consensus_total": 47.5,
      "consensus_home_spread": 4.5,
@@ -14181,7 +14181,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.7440690150970525,
      "consensus_total": 42.5,
      "consensus_home_spread": -7.0,
@@ -14212,7 +14212,7 @@
      "team_elo_home": 1649.2959556949559,
      "team_elo_away": 1431.6257882284037,
      "elo_gap_home": 217.67016746655213,
-     "home_rank": 5,
+     "home_rank": 4,
      "away_rank": 32,
      "hfa_elo": 40.0,
      "hfa_spread_pts": 1.6,
@@ -14228,7 +14228,7 @@
       "first_start": false,
       "usual_starter_id": "00-0034869",
       "usual_starter_name": "Sam Darnold",
-      "usual_starter_q": 28.45937724484169,
+      "usual_starter_q": 30.857922223167606,
       "differs_from_usual": true,
       "source": "nflverse_listed"
      },
@@ -14245,7 +14245,7 @@
       "source": "nflverse_listed"
      },
      "qb_elo": -35.29148191288297,
-     "form_home_3": 3.7576442109664185,
+     "form_home_3": 4.5096589887002665,
      "form_away_3": -48.388515510603156,
      "frozen_adjust": 0.0,
      "d_total": 252.37868555366916,
@@ -14421,9 +14421,9 @@
      "verdict"
     ],
     "rationale_sentences": [
-     "Seattle rates 218 Elo points above Los Angeles, 5th in the league against 32nd.",
+     "Seattle rates 218 Elo points above Los Angeles, 4th in the league against 32nd.",
      "Home field is worth about 40 points, or 1.6 points on the spread.",
-     "Seattle's listed starter, Drew Lock, rates 80 points below their usual starter, Sam Darnold.",
+     "Seattle's listed starter, Drew Lock, rates 82 points below their usual starter, Sam Darnold.",
      "Los Angeles lists 1 starter out (TE) and 4 questionable (S, CB, S and 1 more); Seattle lists 1 starter questionable (S); worth about 30 Elo points to Seattle, or 1.2 points on the spread.",
      "Los Angeles has lost 48 points of rating over its last three games.",
      "The books have Seattle at 74%, closer than the model's 81%; the gap may reflect information this model lacks.",
@@ -14478,7 +14478,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.33635187580853815,
      "consensus_total": 52.5,
      "consensus_home_spread": 4.5,
@@ -14721,7 +14721,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.5173641257162701,
      "consensus_total": 47.5,
      "consensus_home_spread": -1.5,
@@ -14966,7 +14966,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.8081570996978852,
      "consensus_total": 49.5,
      "consensus_home_spread": -9.5,
@@ -15030,7 +15030,7 @@
       "source": "nflverse_listed"
      },
      "qb_elo": 41.41899207193125,
-     "form_home_3": -7.493741133439926,
+     "form_home_3": -8.307868562106933,
      "form_away_3": -37.658105844636566,
      "frozen_adjust": 0.0,
      "d_total": 134.2706312384829,
@@ -15225,7 +15225,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.7600000000000001,
      "consensus_total": 41.5,
      "consensus_home_spread": -7.5,
@@ -15468,7 +15468,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.4675324675324675,
      "consensus_total": 46.5,
      "consensus_home_spread": 1.5,
@@ -15763,7 +15763,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.2522172949002217,
      "consensus_total": 44.5,
      "consensus_home_spread": 7.0,
@@ -16068,7 +16068,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.5634920634920635,
      "consensus_total": 38.5,
      "consensus_home_spread": -2.5,
@@ -16379,7 +16379,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.27424749163879597,
      "consensus_total": 37.5,
      "consensus_home_spread": 6.5,
@@ -16652,7 +16652,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.593369754159424,
      "consensus_total": 41.5,
      "consensus_home_spread": -3.0,
@@ -16935,7 +16935,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.6164383561643836,
      "consensus_total": 45.5,
      "consensus_home_spread": -3.5,
@@ -17272,7 +17272,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.43650793650793646,
      "consensus_total": 41.5,
      "consensus_home_spread": 2.5,
@@ -17304,7 +17304,7 @@
      "team_elo_away": 1612.9845477712288,
      "elo_gap_home": -183.57227399797102,
      "home_rank": 27,
-     "away_rank": 4,
+     "away_rank": 5,
      "hfa_elo": 40.0,
      "hfa_spread_pts": 1.6,
      "rest_home": 6,
@@ -17541,7 +17541,7 @@
      "verdict"
     ],
     "rationale_sentences": [
-     "Minnesota rates 184 Elo points above New Orleans, 4th in the league against 27th.",
+     "Minnesota rates 184 Elo points above New Orleans, 5th in the league against 27th.",
      "Home field is worth about 40 points, or 1.6 points on the spread.",
      "Minnesota's listed starter, Kyler Murray, rates 13 points below their usual starter, Kirk Cousins.",
      "New Orleans lists 1 starter out (LB) and 2 questionable (RB, S); Minnesota lists 1 starter out (T) and 2 questionable (T, WR); not in the frozen pick, which carried no injury term.",
@@ -17601,7 +17601,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.6164383561643836,
      "consensus_total": 41.5,
      "consensus_home_spread": -3.5,
@@ -17890,7 +17890,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.3690596562184025,
      "consensus_total": 42.5,
      "consensus_home_spread": 3.5,
@@ -18203,7 +18203,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.30423004792665137,
      "consensus_total": 55.5,
      "consensus_home_spread": 5.5,
@@ -18456,7 +18456,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.5996387718242023,
      "consensus_total": 46.5,
      "consensus_home_spread": -3.0,
@@ -18487,7 +18487,7 @@
      "team_elo_home": 1657.5122869678405,
      "team_elo_away": 1621.0825331201413,
      "elo_gap_home": 36.4297538476992,
-     "home_rank": 5,
+     "home_rank": 4,
      "away_rank": 2,
      "hfa_elo": 40.0,
      "hfa_spread_pts": 1.6,
@@ -18503,7 +18503,7 @@
       "first_start": false,
       "usual_starter_id": "00-0034869",
       "usual_starter_name": "Sam Darnold",
-      "usual_starter_q": 28.45937724484169,
+      "usual_starter_q": 30.857922223167606,
       "differs_from_usual": true,
       "source": "nflverse_listed"
      },
@@ -18520,7 +18520,7 @@
       "source": "nflverse_listed"
      },
      "qb_elo": -59.96340184970383,
-     "form_home_3": 3.7576442109664185,
+     "form_home_3": 4.5096589887002665,
      "form_away_3": 59.842315343373,
      "frozen_adjust": 0.0,
      "d_total": 16.466351997995375,
@@ -18676,9 +18676,9 @@
      "verdict"
     ],
     "rationale_sentences": [
-     "Seattle rates 36 Elo points above San Francisco, 5th in the league against 2nd.",
+     "Seattle rates 36 Elo points above San Francisco, 4th in the league against 2nd.",
      "Home field is worth about 40 points, or 1.6 points on the spread.",
-     "Seattle's listed starter, Drew Lock, rates 78 points below their usual starter, Sam Darnold.",
+     "Seattle's listed starter, Drew Lock, rates 81 points below their usual starter, Sam Darnold.",
      "San Francisco lists 3 starters out (FB, S, DE) and 1 questionable (CB); Seattle lists none; not in the frozen pick, which carried no injury term.",
      "San Francisco has gained 60 points of rating over its last three games.",
      "The books have Seattle at 60%, further than the model's 52%; the gap may reflect information this model lacks.",
@@ -18733,7 +18733,7 @@
     "total_source": "csv",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.6092362344582594,
      "consensus_total": 44.5,
      "consensus_home_spread": -3.5,
@@ -19012,7 +19012,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.6224665518611737,
      "consensus_total": 55.5,
      "consensus_home_spread": -3.5,
@@ -19239,7 +19239,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.4170073589533933,
      "consensus_total": 40.5,
      "consensus_home_spread": 2.5,
@@ -19271,7 +19271,7 @@
      "team_elo_away": 1642.8833214020876,
      "elo_gap_home": -60.78047686747209,
      "home_rank": 6,
-     "away_rank": 5,
+     "away_rank": 4,
      "hfa_elo": 40.0,
      "hfa_spread_pts": 1.6,
      "rest_home": 4,
@@ -19298,13 +19298,13 @@
       "first_start": false,
       "usual_starter_id": "00-0034869",
       "usual_starter_name": "Sam Darnold",
-      "usual_starter_q": 28.45937724484169,
+      "usual_starter_q": 30.857922223167606,
       "differs_from_usual": true,
       "source": "nflverse_listed"
      },
      "qb_elo": 51.68205830100668,
      "form_home_3": -35.03734537764194,
-     "form_away_3": 3.7576442109664185,
+     "form_away_3": 4.5096589887002665,
      "frozen_adjust": 0.0,
      "d_total": 38.40158143353459,
      "model_market_gap_home": 0.1214761298037681,
@@ -19408,9 +19408,9 @@
      "verdict"
     ],
     "rationale_sentences": [
-     "Seattle rates 61 Elo points above Denver, 5th in the league against 6th.",
+     "Seattle rates 61 Elo points above Denver, 4th in the league against 6th.",
      "Home field is worth about 40 points, or 1.6 points on the spread.",
-     "Seattle's listed starter, Drew Lock, rates 81 points below their usual starter, Sam Darnold.",
+     "Seattle's listed starter, Drew Lock, rates 84 points below their usual starter, Sam Darnold.",
      "Denver lists 2 starters out (CB, S) and 1 questionable (CB); Seattle lists 1 starter out (LB); worth about 8 Elo points to Denver, or 0.3 points on the spread.",
      "The books have Seattle at 57%, further than the model's 44%; the gap may reflect information this model lacks.",
      "Blended, that comes to Seattle at 52%: a Toss-up pick, predicted 21 to 20."
@@ -19468,7 +19468,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.5634920634920635,
      "consensus_total": 42.5,
      "consensus_home_spread": -2.5,
@@ -19715,7 +19715,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.3962430290578221,
      "consensus_total": 39.5,
      "consensus_home_spread": 3.0,
@@ -20040,7 +20040,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.4066302458405761,
      "consensus_total": 39.5,
      "consensus_home_spread": 3.0,
@@ -20391,7 +20391,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.4826358742837298,
      "consensus_total": 51.5,
      "consensus_home_spread": 1.5,
@@ -20644,7 +20644,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.5043297540699688,
      "consensus_total": 46.5,
      "consensus_home_spread": 1.5,
@@ -20943,7 +20943,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.7440690150970525,
      "consensus_total": 43.5,
      "consensus_home_spread": -7.5,
@@ -21274,7 +21274,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.43650793650793646,
      "consensus_total": 38.5,
      "consensus_home_spread": 2.5,
@@ -21601,7 +21601,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.7179705215419501,
      "consensus_total": 43.5,
      "consensus_home_spread": -6.5,
@@ -21834,7 +21834,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.84,
      "consensus_total": 51.5,
      "consensus_home_spread": -12.5,
@@ -22087,7 +22087,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.3249687530045188,
      "consensus_total": 53.5,
      "consensus_home_spread": 5.5,
@@ -22338,7 +22338,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.7867435158501441,
      "consensus_total": 41.5,
      "consensus_home_spread": -7.5,
@@ -22655,7 +22655,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.4891657638136511,
      "consensus_total": 53.5,
      "consensus_home_spread": 1.5,
@@ -22720,7 +22720,7 @@
      },
      "qb_elo": 2.45345982529302,
      "form_home_3": -33.71727370664098,
-     "form_away_3": -7.493741133439926,
+     "form_away_3": -8.307868562106933,
      "frozen_adjust": 0.0,
      "d_total": 113.70109645048338,
      "model_market_gap_home": 0.1430915742367319,
@@ -22982,7 +22982,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.7659021045164341,
      "consensus_total": 51.5,
      "consensus_home_spread": -7.5,
@@ -23379,7 +23379,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.5829926410466066,
      "consensus_total": 50.5,
      "consensus_home_spread": -3.0,
@@ -23688,7 +23688,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.4066302458405761,
      "consensus_total": 43.5,
      "consensus_home_spread": 3.0,
@@ -23909,7 +23909,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.4066302458405761,
      "consensus_total": 46.5,
      "consensus_home_spread": 3.0,
@@ -24131,7 +24131,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.4572564612326044,
      "consensus_total": 36.5,
      "consensus_home_spread": 1.5,
@@ -24406,7 +24406,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.7335423197492164,
      "consensus_total": 41.5,
      "consensus_home_spread": -6.5,
@@ -24437,7 +24437,7 @@
      "team_elo_home": 1624.6663964272723,
      "team_elo_away": 1435.2809209310808,
      "elo_gap_home": 189.38547549619148,
-     "home_rank": 4,
+     "home_rank": 5,
      "away_rank": 29,
      "hfa_elo": 40.0,
      "hfa_spread_pts": 1.6,
@@ -24586,7 +24586,7 @@
      "verdict"
     ],
     "rationale_sentences": [
-     "Minnesota rates 189 Elo points above Indianapolis, 4th in the league against 29th.",
+     "Minnesota rates 189 Elo points above Indianapolis, 5th in the league against 29th.",
      "Home field is worth about 40 points, or 1.6 points on the spread.",
      "Minnesota's listed starter, Kyler Murray, rates 11 points below their usual starter, Kirk Cousins.",
      "Minnesota has 14 days of rest to Indianapolis's 7, worth 14 Elo points to Minnesota.",
@@ -24647,7 +24647,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.6574752261956054,
      "consensus_total": 39.5,
      "consensus_home_spread": -3.5,
@@ -24914,7 +24914,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.8042929292929294,
      "consensus_total": 42.5,
      "consensus_home_spread": -10.0,
@@ -25211,7 +25211,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.4170073589533933,
      "consensus_total": 49.5,
      "consensus_home_spread": 2.5,
@@ -25612,7 +25612,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.5996387718242023,
      "consensus_total": 44.5,
      "consensus_home_spread": -3.0,
@@ -25859,7 +25859,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.33099297893681046,
      "consensus_total": 44.5,
      "consensus_home_spread": 4.5,
@@ -26160,7 +26160,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.6309403437815976,
      "consensus_total": 55.5,
      "consensus_home_spread": -3.5,
@@ -26393,7 +26393,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.3835616438356164,
      "consensus_total": 49.5,
      "consensus_home_spread": 3.5,
@@ -26626,7 +26626,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.593369754159424,
      "consensus_total": 43.5,
      "consensus_home_spread": -3.0,
@@ -26657,7 +26657,7 @@
      "team_elo_home": 1630.4251233405244,
      "team_elo_away": 1550.5796271441743,
      "elo_gap_home": 79.84549619635004,
-     "home_rank": 5,
+     "home_rank": 4,
      "away_rank": 9,
      "hfa_elo": 40.0,
      "hfa_spread_pts": 1.6,
@@ -26690,7 +26690,7 @@
       "source": "nflverse_listed"
      },
      "qb_elo": -7.224314860086253,
-     "form_home_3": 3.7576442109664185,
+     "form_home_3": 4.5096589887002665,
      "form_away_3": 25.638523928058703,
      "frozen_adjust": 0.0,
      "d_total": 103.62118133626379,
@@ -26865,7 +26865,7 @@
      "verdict"
     ],
     "rationale_sentences": [
-     "Seattle rates 80 Elo points above Kansas City, 5th in the league against 9th.",
+     "Seattle rates 80 Elo points above Kansas City, 4th in the league against 9th.",
      "Home field is worth about 40 points, or 1.6 points on the spread.",
      "Seattle has 10 days of rest to Kansas City's 7, worth 6 Elo points to Seattle.",
      "Kansas City lists 2 starters out (T, WR) and 1 questionable (CB); Seattle lists 1 starter out (LB) and 3 questionable (LB, S, LB); worth about 15 Elo points to Kansas City, or 0.6 points on the spread.",
@@ -26921,7 +26921,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.33635187580853815,
      "consensus_total": 43.5,
      "consensus_home_spread": 4.5,
@@ -26986,7 +26986,7 @@
      },
      "qb_elo": 29.022465406313174,
      "form_home_3": 25.332495357797825,
-     "form_away_3": -7.493741133439926,
+     "form_away_3": -8.307868562106933,
      "frozen_adjust": 0.0,
      "d_total": 60.83878876382987,
      "model_market_gap_home": 0.24018588021563814,
@@ -27250,7 +27250,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.6309403437815976,
      "consensus_total": 47.5,
      "consensus_home_spread": -3.5,
@@ -27531,7 +27531,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.740871613663133,
      "consensus_total": 54.5,
      "consensus_home_spread": -7.0,
@@ -27595,7 +27595,7 @@
       "source": "nflverse_listed"
      },
      "qb_elo": 64.32374621160528,
-     "form_home_3": -7.493741133439926,
+     "form_home_3": -8.307868562106933,
      "form_away_3": -14.438118907770104,
      "frozen_adjust": 0.0,
      "d_total": 134.80498648631777,
@@ -27826,7 +27826,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.5427435387673957,
      "consensus_total": 42.5,
      "consensus_home_spread": -2.5,
@@ -28109,7 +28109,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.593369754159424,
      "consensus_total": 54.5,
      "consensus_home_spread": -3.0,
@@ -28390,7 +28390,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.6369041816941223,
      "consensus_total": 38.5,
      "consensus_home_spread": -3.5,
@@ -28613,7 +28613,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.7957758771164253,
      "consensus_total": 45.5,
      "consensus_home_spread": -10.0,
@@ -28840,7 +28840,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.5324675324675325,
      "consensus_total": 46.5,
      "consensus_home_spread": -1.5,
@@ -29111,7 +29111,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.6037569709421778,
      "consensus_total": 46.5,
      "consensus_home_spread": -3.0,
@@ -29143,7 +29143,7 @@
      "team_elo_away": 1630.5763807139094,
      "elo_gap_home": -106.13523822296929,
      "home_rank": 7,
-     "away_rank": 4,
+     "away_rank": 5,
      "hfa_elo": 40.0,
      "hfa_spread_pts": 1.6,
      "rest_home": 7,
@@ -29249,7 +29249,7 @@
      "verdict"
     ],
     "rationale_sentences": [
-     "Minnesota rates 106 Elo points above Detroit, 4th in the league against 7th.",
+     "Minnesota rates 106 Elo points above Detroit, 5th in the league against 7th.",
      "Home field is worth about 40 points, or 1.6 points on the spread.",
      "Minnesota's listed starter, Kyler Murray, rates 9 points below their usual starter, Kirk Cousins.",
      "The books have Detroit at 61%, further than the model's 43%; the gap may reflect information this model lacks.",
@@ -29308,7 +29308,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.863013698630137,
      "consensus_total": 45.5,
      "consensus_home_spread": -13.5,
@@ -29563,7 +29563,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.7095435684647302,
      "consensus_total": 46.5,
      "consensus_home_spread": -6.5,
@@ -29842,7 +29842,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.5043297540699688,
      "consensus_total": 41.5,
      "consensus_home_spread": -1.5,
@@ -30111,7 +30111,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.2559309849029475,
      "consensus_total": 41.5,
      "consensus_home_spread": 7.0,
@@ -30346,7 +30346,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.705033164260632,
      "consensus_total": 40.5,
      "consensus_home_spread": -6.0,
@@ -30623,7 +30623,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.5996387718242023,
      "consensus_total": 46.5,
      "consensus_home_spread": -3.0,
@@ -30654,7 +30654,7 @@
      "team_elo_home": 1648.834322187643,
      "team_elo_away": 1593.1861955299594,
      "elo_gap_home": 55.64812665768363,
-     "home_rank": 5,
+     "home_rank": 4,
      "away_rank": 1,
      "hfa_elo": 40.0,
      "hfa_spread_pts": 1.6,
@@ -30687,7 +30687,7 @@
       "source": "nflverse_listed"
      },
      "qb_elo": 52.941266283706994,
-     "form_home_3": 3.7576442109664185,
+     "form_home_3": 4.5096589887002665,
      "form_away_3": 43.96745590738419,
      "frozen_adjust": 0.0,
      "d_total": 117.58939294139063,
@@ -30843,7 +30843,7 @@
      "verdict"
     ],
     "rationale_sentences": [
-     "Seattle rates 56 Elo points above Chicago, 5th in the league against 1st.",
+     "Seattle rates 56 Elo points above Chicago, 4th in the league against 1st.",
      "Home field is worth about 40 points, or 1.6 points on the spread.",
      "Seattle's listed starter, Sam Darnold, rates 53 points above the other listed starter.",
      "Chicago has 11 days of rest to Seattle's 8, worth 6 Elo points to Chicago.",
@@ -30900,7 +30900,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.2132564841498559,
      "consensus_total": 40.5,
      "consensus_home_spread": 8.5,
@@ -31141,7 +31141,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.3835616438356164,
      "consensus_total": 52.5,
      "consensus_home_spread": 3.0,
@@ -31398,7 +31398,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.6636481241914618,
      "consensus_total": 43.5,
      "consensus_home_spread": -4.5,
@@ -31639,7 +31639,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.34252477380439467,
      "consensus_total": 51.5,
      "consensus_home_spread": 4.5,
@@ -31704,7 +31704,7 @@
      },
      "qb_elo": -17.05323294270203,
      "form_home_3": -19.56116055253301,
-     "form_away_3": -7.493741133439926,
+     "form_away_3": -8.307868562106933,
      "frozen_adjust": 0.0,
      "d_total": -36.97842968985616,
      "model_market_gap_home": 0.11733514852009053,
@@ -31936,7 +31936,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.4170073589533933,
      "consensus_total": 44.5,
      "consensus_home_spread": 3.0,
@@ -32237,7 +32237,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.27792074112197634,
      "consensus_total": 49.5,
      "consensus_home_spread": 6.5,
@@ -32512,7 +32512,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.33635187580853815,
      "consensus_total": 48.5,
      "consensus_home_spread": 4.5,
@@ -32783,7 +32783,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.4066302458405761,
      "consensus_total": 38.5,
      "consensus_home_spread": 3.0,
@@ -33038,7 +33038,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.8042929292929294,
      "consensus_total": 47.5,
      "consensus_home_spread": -9.5,
@@ -33305,7 +33305,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.33099297893681046,
      "consensus_total": 40.5,
      "consensus_home_spread": 5.5,
@@ -33550,7 +33550,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.7867435158501441,
      "consensus_total": 39.5,
      "consensus_home_spread": -8.5,
@@ -33581,7 +33581,7 @@
      "team_elo_home": 1605.9103058987992,
      "team_elo_away": 1436.6308957123729,
      "elo_gap_home": 169.27941018642628,
-     "home_rank": 5,
+     "home_rank": 4,
      "away_rank": 28,
      "hfa_elo": 40.0,
      "hfa_spread_pts": 1.6,
@@ -33597,7 +33597,7 @@
       "first_start": false,
       "usual_starter_id": "00-0034869",
       "usual_starter_name": "Sam Darnold",
-      "usual_starter_q": 28.45937724484169,
+      "usual_starter_q": 30.857922223167606,
       "differs_from_usual": true,
       "source": "nflverse_listed"
      },
@@ -33614,7 +33614,7 @@
       "source": "nflverse_listed"
      },
      "qb_elo": 5.018123218819689,
-     "form_home_3": 3.7576442109664185,
+     "form_home_3": 4.5096589887002665,
      "form_away_3": -14.438118907770104,
      "frozen_adjust": 0.0,
      "d_total": 177.29753340524596,
@@ -33798,9 +33798,9 @@
      "verdict"
     ],
     "rationale_sentences": [
-     "Seattle rates 169 Elo points above Arizona, 5th in the league against 28th.",
+     "Seattle rates 169 Elo points above Arizona, 4th in the league against 28th.",
      "Home field is worth about 40 points, or 1.6 points on the spread.",
-     "Seattle's listed starter, Drew Lock, rates 84 points below their usual starter, Sam Darnold; Arizona's listed starter, Gardner Minshew, rates 16 points above their usual starter, Jacoby Brissett.",
+     "Seattle's listed starter, Drew Lock, rates 86 points below their usual starter, Sam Darnold; Arizona's listed starter, Gardner Minshew, rates 16 points above their usual starter, Jacoby Brissett.",
      "Seattle lists 3 starters out (T, DT, LB); Arizona lists 3 starters questionable (G, CB, DT); worth about 35 Elo points to Arizona, or 1.4 points on the spread.",
      "Blended, that comes to Seattle at 76%: a Strong pick, predicted 24 to 16."
     ],
@@ -33853,7 +33853,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.6224665518611737,
      "consensus_total": 44.5,
      "consensus_home_spread": -3.0,
@@ -34188,7 +34188,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.771505376344086,
      "consensus_total": 51.5,
      "consensus_home_spread": -8.5,
@@ -34443,7 +34443,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.7135512302607419,
      "consensus_total": 47.5,
      "consensus_home_spread": -6.5,
@@ -34658,7 +34658,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.3775334481388264,
      "consensus_total": 45.5,
      "consensus_home_spread": 3.0,
@@ -34689,7 +34689,7 @@
      "team_elo_home": 1611.7644647069187,
      "team_elo_away": 1625.2328951507584,
      "elo_gap_home": -13.46843044383968,
-     "home_rank": 4,
+     "home_rank": 5,
      "away_rank": 3,
      "hfa_elo": 40.0,
      "hfa_spread_pts": 1.6,
@@ -34876,7 +34876,7 @@
      "verdict"
     ],
     "rationale_sentences": [
-     "Buffalo rates 13 Elo points above Minnesota, 3rd in the league against 4th.",
+     "Buffalo rates 13 Elo points above Minnesota, 3rd in the league against 5th.",
      "Home field is worth about 40 points, or 1.6 points on the spread.",
      "Minnesota's listed starter, Carson Wentz, rates 42 points below their usual starter, Kirk Cousins.",
      "The books have Buffalo at 62%, further than the model's 52%; the gap may reflect information this model lacks.",
@@ -34935,7 +34935,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.5260865852617197,
      "consensus_total": 40.5,
      "consensus_home_spread": -1.5,
@@ -35130,7 +35130,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.5720596355604638,
      "consensus_total": 50.5,
      "consensus_home_spread": -2.5,
@@ -35461,7 +35461,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.2042241228835748,
      "consensus_total": 50.5,
      "consensus_home_spread": 8.5,
@@ -35772,7 +35772,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.5,
      "consensus_total": 48.5,
      "consensus_home_spread": -1.5,
@@ -36069,7 +36069,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.3630958183058778,
      "consensus_total": 40.5,
      "consensus_home_spread": 4.5,
@@ -36374,7 +36374,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.16835016835016833,
      "consensus_total": 45.5,
      "consensus_home_spread": 10.5,
@@ -36643,7 +36643,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.39076376554174075,
      "consensus_total": 47.5,
      "consensus_home_spread": 3.0,
@@ -36920,7 +36920,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.6636481241914618,
      "consensus_total": 37.5,
      "consensus_home_spread": -4.5,
@@ -37193,7 +37193,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.5720596355604638,
      "consensus_total": 42.5,
      "consensus_home_spread": -2.5,
@@ -37225,7 +37225,7 @@
      "team_elo_away": 1587.3719659221802,
      "elo_gap_home": -16.881097872684677,
      "home_rank": 13,
-     "away_rank": 4,
+     "away_rank": 5,
      "hfa_elo": 40.0,
      "hfa_spread_pts": 1.6,
      "rest_home": 7,
@@ -37501,7 +37501,7 @@
      "verdict"
     ],
     "rationale_sentences": [
-     "Minnesota rates 17 Elo points above Green Bay, 4th in the league against 13th.",
+     "Minnesota rates 17 Elo points above Green Bay, 5th in the league against 13th.",
      "Home field is worth about 40 points, or 1.6 points on the spread.",
      "Green Bay lists 2 starters out (RB, C), 1 doubtful (LB) and 4 questionable (S, LB, G and 1 more); Minnesota lists 2 starters out (LB, TE) and 1 questionable (S); worth about 25 Elo points to Minnesota, or 1 point on the spread.",
      "The books have Green Bay at 57%, further than the model's 49%; the gap may reflect information this model lacks.",
@@ -37560,7 +37560,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.18813314037626627,
      "consensus_total": 38.5,
      "consensus_home_spread": 10.0,
@@ -37883,7 +37883,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.2820294784580499,
      "consensus_total": 40.5,
      "consensus_home_spread": 6.5,
@@ -37915,7 +37915,7 @@
      "team_elo_away": 1617.151016012695,
      "elo_gap_home": -208.86394973168012,
      "home_rank": 23,
-     "away_rank": 5,
+     "away_rank": 4,
      "hfa_elo": 40.0,
      "hfa_spread_pts": 1.6,
      "rest_home": 7,
@@ -37948,7 +37948,7 @@
      },
      "qb_elo": -79.95599042542756,
      "form_home_3": 7.731690493775659,
-     "form_away_3": 3.7576442109664185,
+     "form_away_3": 4.5096589887002665,
      "frozen_adjust": 0.0,
      "d_total": -228.81994015710768,
      "model_market_gap_home": -0.07293071505986481,
@@ -38052,7 +38052,7 @@
      "verdict"
     ],
     "rationale_sentences": [
-     "Seattle rates 209 Elo points above Las Vegas, 5th in the league against 23rd.",
+     "Seattle rates 209 Elo points above Las Vegas, 4th in the league against 23rd.",
      "Home field is worth about 40 points, or 1.6 points on the spread.",
      "Las Vegas's listed starter, Fernando Mendoza, is making their first start on record, rated 50 points below an average starter.",
      "Seattle lists 3 starters out (T, DT, G); Las Vegas lists none; worth about 20 Elo points to Las Vegas, or 0.8 points on the spread.",
@@ -38108,7 +38108,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.35527082119976705,
      "consensus_total": 55.5,
      "consensus_home_spread": 3.5,
@@ -38172,7 +38172,7 @@
       "source": "nflverse_listed"
      },
      "qb_elo": -22.990167965146142,
-     "form_home_3": -7.493741133439926,
+     "form_home_3": -8.307868562106933,
      "form_away_3": 59.842315343373,
      "frozen_adjust": 0.0,
      "d_total": -169.898583747025,
@@ -38463,7 +38463,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.6574752261956054,
      "consensus_total": 49.5,
      "consensus_home_spread": -4.5,
@@ -38678,7 +38678,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.6636481241914618,
      "consensus_total": 39.5,
      "consensus_home_spread": -4.5,
@@ -38963,7 +38963,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.8481464939705226,
      "consensus_total": 44.5,
      "consensus_home_spread": -12.5,
@@ -39280,7 +39280,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.898898250162022,
      "consensus_total": 40.5,
      "consensus_home_spread": -15.5,
@@ -39525,7 +39525,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.5616508121282673,
      "consensus_total": 44.5,
      "consensus_home_spread": -2.5,
@@ -39788,7 +39788,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.9110122358175751,
      "consensus_total": 45.5,
      "consensus_home_spread": -16.5,
@@ -40083,7 +40083,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.8365041617122474,
      "consensus_total": 47.5,
      "consensus_home_spread": -11.5,
@@ -40340,7 +40340,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.36388670338316287,
      "consensus_total": 37.5,
      "consensus_home_spread": 3.5,
@@ -40605,7 +40605,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.6616208466857818,
      "consensus_total": 48.5,
      "consensus_home_spread": -3.5,
@@ -40882,7 +40882,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.7521491209123504,
      "consensus_total": 55.5,
      "consensus_home_spread": -7.5,
@@ -40946,7 +40946,7 @@
       "source": "nflverse_listed"
      },
      "qb_elo": 47.2145925200551,
-     "form_home_3": -7.493741133439926,
+     "form_home_3": -8.307868562106933,
      "form_away_3": 15.016447540706395,
      "frozen_adjust": 0.0,
      "d_total": 170.82997966955904,
@@ -41195,7 +41195,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.618786629042761,
      "consensus_total": 43.5,
      "consensus_home_spread": -3.0,
@@ -41518,7 +41518,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.30511769429066476,
      "consensus_total": 45.5,
      "consensus_home_spread": 6.0,
@@ -41724,7 +41724,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.8326266458379826,
      "consensus_total": 41.5,
      "consensus_home_spread": -11.5,
@@ -41949,7 +41949,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.6439901304194573,
      "consensus_total": 44.5,
      "consensus_home_spread": -4.5,
@@ -41981,7 +41981,7 @@
      "team_elo_away": 1619.4432385831467,
      "elo_gap_home": 7.268300640111647,
      "home_rank": 2,
-     "away_rank": 4,
+     "away_rank": 5,
      "hfa_elo": 0.0,
      "hfa_spread_pts": 0.0,
      "rest_home": 7,
@@ -42186,7 +42186,7 @@
      "verdict"
     ],
     "rationale_sentences": [
-     "San Francisco rates 7 Elo points above Minnesota, 2nd in the league against 4th.",
+     "San Francisco rates 7 Elo points above Minnesota, 2nd in the league against 5th.",
      "San Francisco has gained 60 points of rating over its last three games.",
      "The books have San Francisco at 61%, further than the model's 49%; the gap may reflect information this model lacks.",
      "Blended, that comes to San Francisco at 57%: a Lean pick, predicted 24 to 22."
@@ -42244,7 +42244,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.2842722051401056,
      "consensus_total": 54.5,
      "consensus_home_spread": 6.0,
@@ -42541,7 +42541,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.5552803422652556,
      "consensus_total": 43.5,
      "consensus_home_spread": -2.5,
@@ -42820,7 +42820,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.48338207923424614,
      "consensus_total": 56.5,
      "consensus_home_spread": 1.5,
@@ -43077,7 +43077,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.7868480199302904,
      "consensus_total": 49.5,
      "consensus_home_spread": -8.5,
@@ -43141,7 +43141,7 @@
       "source": "nflverse_listed"
      },
      "qb_elo": 37.3900130552346,
-     "form_home_3": -7.493741133439926,
+     "form_home_3": -8.307868562106933,
      "form_away_3": 25.332495357797825,
      "frozen_adjust": 0.0,
      "d_total": 116.21551634733248,
@@ -43326,7 +43326,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.5846583165682393,
      "consensus_total": 46.5,
      "consensus_home_spread": -3.0,
@@ -43593,7 +43593,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.3224824489640608,
      "consensus_total": 36.5,
      "consensus_home_spread": 4.5,
@@ -43838,7 +43838,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.7300384176098017,
      "consensus_total": 41.5,
      "consensus_home_spread": -6.5,
@@ -43869,7 +43869,7 @@
      "team_elo_home": 1587.512263988769,
      "team_elo_away": 1427.8839705765583,
      "elo_gap_home": 159.62829341221072,
-     "home_rank": 4,
+     "home_rank": 5,
      "away_rank": 24,
      "hfa_elo": 40.0,
      "hfa_spread_pts": 1.6,
@@ -44039,7 +44039,7 @@
      "verdict"
     ],
     "rationale_sentences": [
-     "Minnesota rates 160 Elo points above Atlanta, 4th in the league against 24th.",
+     "Minnesota rates 160 Elo points above Atlanta, 5th in the league against 24th.",
      "Home field is worth about 40 points, or 1.6 points on the spread.",
      "Minnesota's listed starter, Kirk Cousins, rates 37 points above the other listed starter.",
      "Atlanta has 14 days of rest to Minnesota's 7, worth 14 Elo points to Atlanta.",
@@ -44097,7 +44097,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.7221684681945097,
      "consensus_total": 47.5,
      "consensus_home_spread": -6.5,
@@ -44344,7 +44344,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.7987858945501671,
      "consensus_total": 47.5,
      "consensus_home_spread": -9.5,
@@ -44589,7 +44589,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.3288952290378824,
      "consensus_total": 41.5,
      "consensus_home_spread": 4.5,
@@ -44844,7 +44844,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.277503022310144,
      "consensus_total": 39.5,
      "consensus_home_spread": 6.5,
@@ -45093,7 +45093,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.8753825972890249,
      "consensus_total": 47.5,
      "consensus_home_spread": -13.5,
@@ -45348,7 +45348,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.38450899031811897,
      "consensus_total": 36.5,
      "consensus_home_spread": 3.0,
@@ -45701,7 +45701,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.48560673162090345,
      "consensus_total": 40.5,
      "consensus_home_spread": 1.5,
@@ -45733,7 +45733,7 @@
      "team_elo_away": 1624.7601538129802,
      "elo_gap_home": 33.882360004655766,
      "home_rank": 2,
-     "away_rank": 5,
+     "away_rank": 4,
      "hfa_elo": 40.0,
      "hfa_spread_pts": 1.6,
      "rest_home": 7,
@@ -45766,7 +45766,7 @@
      },
      "qb_elo": -86.21350966079073,
      "form_home_3": 59.842315343373,
-     "form_away_3": 3.7576442109664185,
+     "form_away_3": 4.5096589887002665,
      "frozen_adjust": 0.0,
      "d_total": -41.33114965613497,
      "model_market_gap_home": -0.038237369614031125,
@@ -45911,7 +45911,7 @@
      "verdict"
     ],
     "rationale_sentences": [
-     "San Francisco rates 34 Elo points above Seattle, 2nd in the league against 5th.",
+     "San Francisco rates 34 Elo points above Seattle, 2nd in the league against 4th.",
      "Home field is worth about 40 points, or 1.6 points on the spread.",
      "San Francisco's listed starter, Mac Jones, rates 75 points below their usual starter, Brock Purdy.",
      "Seattle has 14 days of rest to San Francisco's 7, worth 14 Elo points to Seattle.",
@@ -45968,7 +45968,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.2731148414601652,
      "consensus_total": 41.5,
      "consensus_home_spread": 6.0,
@@ -46203,7 +46203,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.7071368961147343,
      "consensus_total": 37.5,
      "consensus_home_spread": -6.5,
@@ -46478,7 +46478,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.6292034266717812,
      "consensus_total": 43.5,
      "consensus_home_spread": -3.5,
@@ -46761,7 +46761,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.5198237885462554,
      "consensus_total": 43.5,
      "consensus_home_spread": -1.5,
@@ -46998,7 +46998,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.2529292474087427,
      "consensus_total": 39.5,
      "consensus_home_spread": 7.0,
@@ -47225,7 +47225,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.2685615892678163,
      "consensus_total": 54.5,
      "consensus_home_spread": 6.5,
@@ -47540,7 +47540,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.27932960893854747,
      "consensus_total": 44.5,
      "consensus_home_spread": 6.5,
@@ -47835,7 +47835,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.6082370668006027,
      "consensus_total": 42.5,
      "consensus_home_spread": -3.0,
@@ -48136,7 +48136,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.7105993006149764,
      "consensus_total": 41.5,
      "consensus_home_spread": -6.0,
@@ -48439,7 +48439,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.2503639652358054,
      "consensus_total": 47.5,
      "consensus_home_spread": 7.0,
@@ -48734,7 +48734,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.3520198140142872,
      "consensus_total": 41.5,
      "consensus_home_spread": 3.5,
@@ -49053,7 +49053,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.9141703130259172,
      "consensus_total": 37.5,
      "consensus_home_spread": -16.5,
@@ -49306,7 +49306,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.35047523988839235,
      "consensus_total": 38.5,
      "consensus_home_spread": 3.5,
@@ -49607,7 +49607,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.2098612376585162,
      "consensus_total": 44.5,
      "consensus_home_spread": 8.5,
@@ -49882,7 +49882,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.7165054426626848,
      "consensus_total": 44.5,
      "consensus_home_spread": -6.5,
@@ -49913,7 +49913,7 @@
      "team_elo_home": 1598.1897195531155,
      "team_elo_away": 1503.2840374403497,
      "elo_gap_home": 94.90568211276582,
-     "home_rank": 4,
+     "home_rank": 5,
      "away_rank": 18,
      "hfa_elo": 40.0,
      "hfa_spread_pts": 1.6,
@@ -50080,7 +50080,7 @@
      "verdict"
     ],
     "rationale_sentences": [
-     "Minnesota rates 95 Elo points above Carolina, 4th in the league against 18th.",
+     "Minnesota rates 95 Elo points above Carolina, 5th in the league against 18th.",
      "Home field is worth about 40 points, or 1.6 points on the spread.",
      "Minnesota's listed starter, Kirk Cousins, rates 38 points above the other listed starter.",
      "Minnesota lists 2 starters out (LB, CB) and 1 questionable (T); Carolina lists 3 starters questionable (LB, T, T); worth about 30 Elo points to Carolina, or 1.2 points on the spread.",
@@ -50135,7 +50135,7 @@
     "total_source": "odds_api",
     "market": {
      "source": "csv",
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "consensus_p_home": 0.4572564612326044,
      "consensus_total": 36.5,
      "consensus_home_spread": 2.5,
@@ -50379,7 +50379,7 @@
    }
   },
   {
-   "frozen_snapshot": null,
+   "frozen_snapshot": "2026_13_DAL_SEA@20261207T215900Z-20db3c3",
    "game_id": "2026_13_DAL_SEA",
    "season": 2026,
    "game_type": "REG",
@@ -50390,7 +50390,7 @@
    "away": "DAL",
    "home": "SEA",
    "neutral": false,
-   "status": "scheduled",
+   "status": "final",
    "availability": {
     "starter_home": true,
     "starter_away": true,
@@ -50413,64 +50413,27 @@
     "total_used": 51.5,
     "total_source": "odds_api",
     "market": {
-     "source": "odds_api",
-     "as_of": "2026-12-07T21:59:00Z",
-     "consensus_p_home": 0.701240104842153,
-     "consensus_total": 51.5,
-     "consensus_home_spread": -6.0,
-     "n_books": 4,
+     "source": "csv",
+     "as_of": "2026-12-08T13:28:35Z",
+     "consensus_p_home": 0.6851459244891515,
+     "consensus_total": 50.5,
+     "consensus_home_spread": -5.5,
+     "n_books": 1,
      "books": [
       {
-       "key": "draftkings",
-       "home_ml": -272,
-       "away_ml": 223,
-       "home_spread": -6.0,
-       "total": 51.5
-      },
-      {
-       "key": "fanduel",
-       "home_ml": -260,
-       "away_ml": 215,
-       "home_spread": -6.5,
-       "total": 51.5
-      },
-      {
-       "key": "betrivers",
-       "home_ml": -286,
-       "away_ml": 225,
-       "home_spread": -6.0,
-       "total": 51.5
-      },
-      {
-       "key": "betmgm",
-       "home_ml": -275,
-       "away_ml": 220,
-       "home_spread": -6.0,
-       "total": 51.0
+       "key": "csv",
+       "home_ml": -249,
+       "away_ml": 205,
+       "home_spread": -5.5,
+       "total": 50.5
       }
      ]
     },
     "best_prices": {
-     "draftkings": {
-      "book": "draftkings",
-      "side": "SEA",
-      "american": -272
-     },
-     "fanduel": {
-      "book": "fanduel",
-      "side": "SEA",
-      "american": -260
-     },
-     "betmgm": {
-      "book": "betmgm",
-      "side": "SEA",
-      "american": -275
-     },
-     "betrivers": {
-      "book": "betrivers",
-      "side": "SEA",
-      "american": -286
-     }
+     "draftkings": null,
+     "fanduel": null,
+     "betmgm": null,
+     "betrivers": null
     },
     "best_price": {
      "book": "fanduel",
@@ -50482,7 +50445,7 @@
      "team_elo_home": 1609.6679501097656,
      "team_elo_away": 1448.630784844977,
      "elo_gap_home": 161.03716526478865,
-     "home_rank": 5,
+     "home_rank": 4,
      "away_rank": 21,
      "hfa_elo": 40.0,
      "hfa_spread_pts": 1.6,
@@ -50515,8 +50478,8 @@
       "source": "nflverse_listed"
      },
      "qb_elo": 43.945750872562655,
-     "form_home_3": 3.7576442109664185,
-     "form_away_3": -7.493741133439926,
+     "form_home_3": 4.5096589887002665,
+     "form_away_3": -8.307868562106933,
      "frozen_adjust": 0.0,
      "d_total": 251.4829161373513,
      "model_market_gap_home": 0.1083967119453918,
@@ -50524,7 +50487,7 @@
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T01:15:00Z",
      "home": {
       "available": true,
       "report_filed": true,
@@ -50671,7 +50634,7 @@
      "verdict"
     ],
     "rationale_sentences": [
-     "Seattle rates 161 Elo points above Dallas, 5th in the league against 21st.",
+     "Seattle rates 161 Elo points above Dallas, 4th in the league against 21st.",
      "Home field is worth about 40 points, or 1.6 points on the spread.",
      "Seattle's listed starter, Sam Darnold, rates 44 points above the other listed starter.",
      "Dallas has 11 days of rest to Seattle's 8, worth 6 Elo points to Dallas.",
@@ -50684,9 +50647,17 @@
      "reason_key": "injuries",
      "reason_text": "Seattle lists 2 starters Out (T, DT)"
     },
-    "parlay_eligible": true
+    "parlay_eligible": false
    },
-   "result": null
+   "result": {
+    "home_score": 36,
+    "away_score": 10,
+    "winner": "SEA",
+    "margin": 26,
+    "hit": true,
+    "pred_margin_error": -18.76148862603862,
+    "pred_total_error": 5.5
+   }
   },
   {
    "frozen_snapshot": null,
@@ -50710,30 +50681,30 @@
    "official": {
     "pick": "MIN",
     "p_home_model": 0.40629116629639694,
-    "p_home_market": 0.3266305840506243,
-    "p_home_blend": 0.3545117878366447,
-    "p_pick_blend": 0.6454882121633553,
+    "p_home_market": 0.3276735573050871,
+    "p_home_blend": 0.35518972045204555,
+    "p_pick_blend": 0.6448102795479544,
     "tier": "Lean",
     "model_spread": -2.635778094508298,
-    "blend_spread": -4.164122163090648,
-    "expected_home": 17.667938918454677,
-    "expected_away": 21.832061081545323,
+    "blend_spread": -4.143545023903525,
+    "expected_home": 17.678227488048236,
+    "expected_away": 21.821772511951764,
     "display_home": 18,
     "display_away": 22,
     "total_used": 39.5,
     "total_source": "odds_api",
     "market": {
      "source": "odds_api",
-     "as_of": "2026-12-07T21:59:00Z",
-     "consensus_p_home": 0.3266305840506243,
+     "as_of": "2026-12-08T13:28:36Z",
+     "consensus_p_home": 0.3276735573050871,
      "consensus_total": 39.5,
      "consensus_home_spread": 5.5,
      "n_books": 4,
      "books": [
       {
        "key": "draftkings",
-       "home_ml": 204,
-       "away_ml": -246,
+       "home_ml": 200,
+       "away_ml": -241,
        "home_spread": 5.5,
        "total": 39.5
       },
@@ -50755,7 +50726,7 @@
        "key": "betmgm",
        "home_ml": 195,
        "away_ml": -235,
-       "home_spread": 5.5,
+       "home_spread": 5.0,
        "total": 39.5
       }
      ]
@@ -50764,7 +50735,7 @@
      "draftkings": {
       "book": "draftkings",
       "side": "MIN",
-      "american": -246
+      "american": -241
      },
      "fanduel": {
       "book": "fanduel",
@@ -50787,13 +50758,13 @@
      "side": "MIN",
      "american": -230
     },
-    "estimated_ev_per_dollar": -0.07386473906996854,
+    "estimated_ev_per_dollar": -0.07483742499641322,
     "factors": {
      "team_elo_home": 1563.7702871946328,
      "team_elo_away": 1611.2582457097249,
      "elo_gap_home": -47.48795851509203,
      "home_rank": 12,
-     "away_rank": 4,
+     "away_rank": 5,
      "hfa_elo": 40.0,
      "hfa_spread_pts": 1.6,
      "rest_home": 4,
@@ -50829,12 +50800,12 @@
      "form_away_3": -8.184992873421834,
      "frozen_adjust": 0.0,
      "d_total": -65.89445236270744,
-     "model_market_gap_home": 0.07966058224577266,
-     "model_market_gap_pick": -0.07966058224577266
+     "model_market_gap_home": 0.07861760899130982,
+     "model_market_gap_pick": -0.07861760899130982
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -50867,11 +50838,11 @@
      "verdict"
     ],
     "rationale_sentences": [
-     "Minnesota rates 47 Elo points above New England, 4th in the league against 12th.",
+     "Minnesota rates 47 Elo points above New England, 5th in the league against 12th.",
      "Home field is worth about 40 points, or 1.6 points on the spread.",
      "New England's listed starter, Tommy DeVito, rates 35 points below their usual starter, Drake Maye.",
      "The books have Minnesota at 67%, further than the model's 59%; the gap may reflect information this model lacks.",
-     "Blended, that comes to Minnesota at 65%: a Lean pick, predicted 22 to 18."
+     "Blended, that comes to Minnesota at 64%: a Lean pick, predicted 22 to 18."
     ],
     "edge": null,
     "parlay_eligible": true
@@ -50900,37 +50871,37 @@
    "official": {
     "pick": "CLE",
     "p_home_model": 0.6954594710013792,
-    "p_home_market": 0.656284896851283,
-    "p_home_blend": 0.6699959978038167,
-    "p_pick_blend": 0.6699959978038167,
+    "p_home_market": 0.6576860104689959,
+    "p_home_blend": 0.67090672165533,
+    "p_pick_blend": 0.67090672165533,
     "tier": "Strong",
     "model_spread": 5.738027649307451,
-    "blend_spread": 4.920848024877969,
-    "expected_home": 20.710424012438985,
-    "expected_away": 15.789575987561015,
+    "blend_spread": 4.949490095553556,
+    "expected_home": 20.72474504777678,
+    "expected_away": 15.775254952223221,
     "display_home": 21,
     "display_away": 16,
     "total_used": 36.5,
     "total_source": "odds_api",
     "market": {
      "source": "odds_api",
-     "as_of": "2026-12-07T21:59:00Z",
-     "consensus_p_home": 0.656284896851283,
+     "as_of": "2026-12-08T13:28:36Z",
+     "consensus_p_home": 0.6576860104689959,
      "consensus_total": 36.5,
      "consensus_home_spread": -4.5,
      "n_books": 4,
      "books": [
       {
        "key": "draftkings",
-       "home_ml": -216,
-       "away_ml": 180,
+       "home_ml": -219,
+       "away_ml": 182,
        "home_spread": -4.5,
        "total": 36.5
       },
       {
        "key": "fanduel",
-       "home_ml": -225,
-       "away_ml": 188,
+       "home_ml": -230,
+       "away_ml": 190,
        "home_spread": -4.5,
        "total": 36.5
       },
@@ -50945,7 +50916,7 @@
        "key": "betmgm",
        "home_ml": -225,
        "away_ml": 185,
-       "home_spread": -5.0,
+       "home_spread": -4.5,
        "total": 36.5
       }
      ]
@@ -50954,12 +50925,12 @@
      "draftkings": {
       "book": "draftkings",
       "side": "CLE",
-      "american": -216
+      "american": -219
      },
      "fanduel": {
       "book": "fanduel",
       "side": "CLE",
-      "american": -225
+      "american": -230
      },
      "betmgm": {
       "book": "betmgm",
@@ -50977,7 +50948,7 @@
      "side": "CLE",
      "american": -205
     },
-    "estimated_ev_per_dollar": -0.003176686194321543,
+    "estimated_ev_per_dollar": -0.0018217068054845464,
     "factors": {
      "team_elo_home": 1502.7136595733484,
      "team_elo_away": 1407.0602119758785,
@@ -51019,12 +50990,12 @@
      "form_away_3": -41.94489815195129,
      "frozen_adjust": 0.0,
      "d_total": 143.45069123268627,
-     "model_market_gap_home": 0.039174574150096175,
-     "model_market_gap_pick": 0.039174574150096175
+     "model_market_gap_home": 0.037773460532383285,
+     "model_market_gap_pick": 0.037773460532383285
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -51090,30 +51061,30 @@
    "official": {
     "pick": "CHI",
     "p_home_model": 0.10840236259964894,
-    "p_home_market": 0.08164686835405308,
-    "p_home_blend": 0.09101129134001162,
-    "p_pick_blend": 0.9089887086599884,
+    "p_home_market": 0.0850670899422841,
+    "p_home_blend": 0.09323443537236178,
+    "p_pick_blend": 0.9067655646276382,
     "tier": "Lock-ish",
     "model_spread": -14.642082581767635,
-    "blend_spread": -15.991411391708477,
-    "expected_home": 13.629294304145763,
-    "expected_away": 29.620705695854237,
+    "blend_spread": -15.806698782390535,
+    "expected_home": 13.721650608804733,
+    "expected_away": 29.528349391195267,
     "display_home": 14,
     "display_away": 30,
     "total_used": 43.25,
     "total_source": "odds_api",
     "market": {
      "source": "odds_api",
-     "as_of": "2026-12-07T21:59:00Z",
-     "consensus_p_home": 0.08164686835405308,
+     "as_of": "2026-12-08T13:28:36Z",
+     "consensus_p_home": 0.0850670899422841,
      "consensus_total": 43.25,
-     "consensus_home_spread": 16.75,
+     "consensus_home_spread": 17.0,
      "n_books": 4,
      "books": [
       {
        "key": "draftkings",
-       "home_ml": 1100,
-       "away_ml": -2300,
+       "home_ml": 960,
+       "away_ml": -1740,
        "home_spread": 16.5,
        "total": 43.5
       },
@@ -51133,9 +51104,9 @@
       },
       {
        "key": "betmgm",
-       "home_ml": 1150,
+       "home_ml": 1100,
        "away_ml": -2000,
-       "home_spread": 16.5,
+       "home_spread": 17.0,
        "total": 43.0
       }
      ]
@@ -51144,7 +51115,7 @@
      "draftkings": {
       "book": "draftkings",
       "side": "CHI",
-      "american": -2300
+      "american": -1740
      },
      "fanduel": {
       "book": "fanduel",
@@ -51163,11 +51134,11 @@
      }
     },
     "best_price": {
-     "book": "betmgm",
+     "book": "draftkings",
      "side": "CHI",
-     "american": -2000
+     "american": -1740
     },
-    "estimated_ev_per_dollar": -0.0455618559070122,
+    "estimated_ev_per_dollar": -0.04112147188801473,
     "factors": {
      "team_elo_home": 1345.1442544415036,
      "team_elo_away": 1686.9299401221595,
@@ -51209,12 +51180,12 @@
      "form_away_3": 43.96745590738419,
      "frozen_adjust": 0.0,
      "d_total": -366.0520645441909,
-     "model_market_gap_home": 0.026755494245595868,
-     "model_market_gap_pick": -0.026755494245595868
+     "model_market_gap_home": 0.023335272657364847,
+     "model_market_gap_pick": -0.023335272657364847
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -51280,32 +51251,32 @@
    "official": {
     "pick": "DEN",
     "p_home_model": 0.25899267127390574,
-    "p_home_market": 0.3996472723829564,
-    "p_home_blend": 0.3504181619947887,
-    "p_pick_blend": 0.6495818380052113,
+    "p_home_market": 0.4012900745685908,
+    "p_home_blend": 0.35148598341545106,
+    "p_pick_blend": 0.6485140165845489,
     "tier": "Lean",
     "model_spread": -7.3045604521965295,
-    "blend_spread": -4.288756262361419,
-    "expected_home": 18.85562186881929,
-    "expected_away": 23.14437813118071,
+    "blend_spread": -4.256181699572449,
+    "expected_home": 19.121909150213774,
+    "expected_away": 23.378090849786226,
     "display_home": 19,
     "display_away": 23,
-    "total_used": 42.0,
+    "total_used": 42.5,
     "total_source": "odds_api",
     "market": {
      "source": "odds_api",
-     "as_of": "2026-12-07T21:59:00Z",
-     "consensus_p_home": 0.3996472723829564,
-     "consensus_total": 42.0,
+     "as_of": "2026-12-08T13:28:36Z",
+     "consensus_p_home": 0.4012900745685908,
+     "consensus_total": 42.5,
      "consensus_home_spread": 3.0,
      "n_books": 4,
      "books": [
       {
        "key": "draftkings",
-       "home_ml": 147,
-       "away_ml": -174,
+       "home_ml": 149,
+       "away_ml": -177,
        "home_spread": 3.0,
-       "total": 41.5
+       "total": 42.5
       },
       {
        "key": "fanduel",
@@ -51316,17 +51287,17 @@
       },
       {
        "key": "betrivers",
-       "home_ml": 135,
+       "home_ml": 133,
        "away_ml": -167,
-       "home_spread": 3.5,
-       "total": 41.5
+       "home_spread": 3.0,
+       "total": 42.5
       },
       {
        "key": "betmgm",
-       "home_ml": 140,
-       "away_ml": -165,
+       "home_ml": 135,
+       "away_ml": -160,
        "home_spread": 3.0,
-       "total": 42.5
+       "total": 43.0
       }
      ]
     },
@@ -51334,7 +51305,7 @@
      "draftkings": {
       "book": "draftkings",
       "side": "DEN",
-      "american": -174
+      "american": -177
      },
      "fanduel": {
       "book": "fanduel",
@@ -51344,7 +51315,7 @@
      "betmgm": {
       "book": "betmgm",
       "side": "DEN",
-      "american": -165
+      "american": -160
      },
      "betrivers": {
       "book": "betrivers",
@@ -51353,11 +51324,11 @@
      }
     },
     "best_price": {
-     "book": "fanduel",
+     "book": "betmgm",
      "side": "DEN",
-     "american": -164
+     "american": -160
     },
-    "estimated_ev_per_dollar": 0.04566832459375475,
+    "estimated_ev_per_dollar": 0.05383527694989193,
     "factors": {
      "team_elo_home": 1400.8217973164728,
      "team_elo_away": 1592.1502781600084,
@@ -51399,12 +51370,12 @@
      "form_away_3": -35.03734537764194,
      "frozen_adjust": 0.0,
      "d_total": -182.61401130491325,
-     "model_market_gap_home": -0.14065460110905065,
-     "model_market_gap_pick": 0.14065460110905065
+     "model_market_gap_home": -0.14229740329468504,
+     "model_market_gap_pick": 0.14229740329468504
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -51478,52 +51449,52 @@
    "official": {
     "pick": "HOU",
     "p_home_model": 0.44634894348399823,
-    "p_home_market": 0.4051495351729799,
-    "p_home_blend": 0.41956932808183633,
-    "p_pick_blend": 0.5804306719181637,
+    "p_home_market": 0.4321503580737291,
+    "p_home_blend": 0.4371198629673233,
+    "p_pick_blend": 0.5628801370326767,
     "tier": "Lean",
     "model_spread": -1.4969859500043663,
-    "blend_spread": -2.255145946468184,
-    "expected_home": 21.24742702676591,
-    "expected_away": 23.50257297323409,
+    "blend_spread": -1.757046111799979,
+    "expected_home": 21.49647694410001,
+    "expected_away": 23.25352305589999,
     "display_home": 21,
-    "display_away": 24,
+    "display_away": 23,
     "total_used": 44.75,
     "total_source": "odds_api",
     "market": {
      "source": "odds_api",
-     "as_of": "2026-12-07T21:59:00Z",
-     "consensus_p_home": 0.4051495351729799,
+     "as_of": "2026-12-08T13:28:36Z",
+     "consensus_p_home": 0.4321503580737291,
      "consensus_total": 44.75,
-     "consensus_home_spread": 3.0,
+     "consensus_home_spread": 2.5,
      "n_books": 4,
      "books": [
       {
        "key": "draftkings",
-       "home_ml": 136,
-       "away_ml": -161,
-       "home_spread": 3.0,
+       "home_ml": 122,
+       "away_ml": -145,
+       "home_spread": 2.5,
        "total": 44.5
       },
       {
        "key": "fanduel",
-       "home_ml": 132,
-       "away_ml": -156,
-       "home_spread": 3.0,
+       "home_ml": 120,
+       "away_ml": -142,
+       "home_spread": 2.5,
        "total": 45.5
       },
       {
        "key": "betrivers",
-       "home_ml": 143,
-       "away_ml": -180,
-       "home_spread": 3.5,
+       "home_ml": 120,
+       "away_ml": -150,
+       "home_spread": 2.5,
        "total": 44.5
       },
       {
        "key": "betmgm",
-       "home_ml": 135,
-       "away_ml": -160,
-       "home_spread": 3.0,
+       "home_ml": 125,
+       "away_ml": -145,
+       "home_spread": 2.5,
        "total": 45.0
       }
      ]
@@ -51532,30 +51503,30 @@
      "draftkings": {
       "book": "draftkings",
       "side": "HOU",
-      "american": -161
+      "american": -145
      },
      "fanduel": {
       "book": "fanduel",
       "side": "HOU",
-      "american": -156
+      "american": -142
      },
      "betmgm": {
       "book": "betmgm",
       "side": "HOU",
-      "american": -160
+      "american": -145
      },
      "betrivers": {
       "book": "betrivers",
       "side": "HOU",
-      "american": -180
+      "american": -150
      }
     },
     "best_price": {
      "book": "fanduel",
      "side": "HOU",
-     "american": -156
+     "american": -142
     },
-    "estimated_ev_per_dollar": -0.04749838454455191,
+    "estimated_ev_per_dollar": -0.04072540026825522,
     "factors": {
      "team_elo_home": 1450.151885284706,
      "team_elo_away": 1518.992154097326,
@@ -51597,12 +51568,12 @@
      "form_away_3": 9.81845291049467,
      "frozen_adjust": 0.0,
      "d_total": -37.42464875010916,
-     "model_market_gap_home": 0.041199408311018315,
-     "model_market_gap_pick": -0.041199408311018315
+     "model_market_gap_home": 0.014198585410269138,
+     "model_market_gap_pick": -0.014198585410269138
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -51635,7 +51606,7 @@
     "rationale_sentences": [
      "Houston rates 69 Elo points above Washington, 15th in the league against 20th.",
      "Home field is worth about 40 points, or 1.6 points on the spread.",
-     "Blended, that comes to Houston at 58%: a Lean pick, predicted 24 to 21."
+     "Blended, that comes to Houston at 56%: a Lean pick, predicted 23 to 21."
     ],
     "edge": null,
     "parlay_eligible": true
@@ -51664,53 +51635,53 @@
    "official": {
     "pick": "PHI",
     "p_home_model": 0.5645871828651107,
-    "p_home_market": 0.600475424374857,
-    "p_home_blend": 0.5879145398464458,
-    "p_pick_blend": 0.5879145398464458,
+    "p_home_market": 0.5938318362294419,
+    "p_home_blend": 0.583596207551926,
+    "p_pick_blend": 0.583596207551926,
     "tier": "Lean",
     "model_spread": 1.8052768889019213,
-    "blend_spread": 2.469230553941263,
-    "expected_home": 21.984615276970633,
-    "expected_away": 19.515384723029367,
+    "blend_spread": 2.345564556164659,
+    "expected_home": 21.92278227808233,
+    "expected_away": 19.57721772191767,
     "display_home": 22,
     "display_away": 20,
     "total_used": 41.5,
     "total_source": "odds_api",
     "market": {
      "source": "odds_api",
-     "as_of": "2026-12-07T21:59:00Z",
-     "consensus_p_home": 0.600475424374857,
+     "as_of": "2026-12-08T13:28:36Z",
+     "consensus_p_home": 0.5938318362294419,
      "consensus_total": 41.5,
      "consensus_home_spread": -3.0,
      "n_books": 4,
      "books": [
       {
        "key": "draftkings",
-       "home_ml": -161,
-       "away_ml": 136,
+       "home_ml": -157,
+       "away_ml": 132,
        "home_spread": -3.0,
        "total": 41.5
       },
       {
        "key": "fanduel",
-       "home_ml": -174,
-       "away_ml": 146,
+       "home_ml": -168,
+       "away_ml": 142,
        "home_spread": -3.0,
        "total": 41.5
       },
       {
        "key": "betrivers",
-       "home_ml": -175,
-       "away_ml": 138,
-       "home_spread": -3.5,
+       "home_ml": -167,
+       "away_ml": 135,
+       "home_spread": -3.0,
        "total": 41.5
       },
       {
        "key": "betmgm",
-       "home_ml": -165,
-       "away_ml": 138,
+       "home_ml": -160,
+       "away_ml": 135,
        "home_spread": -3.0,
-       "total": 41.5
+       "total": 41.0
       }
      ]
     },
@@ -51718,30 +51689,30 @@
      "draftkings": {
       "book": "draftkings",
       "side": "PHI",
-      "american": -161
+      "american": -157
      },
      "fanduel": {
       "book": "fanduel",
       "side": "PHI",
-      "american": -174
+      "american": -168
      },
      "betmgm": {
       "book": "betmgm",
       "side": "PHI",
-      "american": -165
+      "american": -160
      },
      "betrivers": {
       "book": "betrivers",
       "side": "PHI",
-      "american": -175
+      "american": -167
      }
     },
     "best_price": {
      "book": "draftkings",
      "side": "PHI",
-     "american": -161
+     "american": -157
     },
-    "estimated_ev_per_dollar": -0.04692114968992328,
+    "estimated_ev_per_dollar": -0.04468646279716576,
     "factors": {
      "team_elo_home": 1401.0988156838666,
      "team_elo_away": 1381.8934442057323,
@@ -51783,12 +51754,12 @@
      "form_away_3": -19.56116055253301,
      "frozen_adjust": 0.0,
      "d_total": 45.131922222548035,
-     "model_market_gap_home": -0.035888241509746344,
-     "model_market_gap_pick": -0.035888241509746344
+     "model_market_gap_home": -0.02924465336433124,
+     "model_market_gap_pick": -0.02924465336433124
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -51825,7 +51796,7 @@
      "Home field is worth about 40 points, or 1.6 points on the spread.",
      "Indianapolis's listed starter, Anthony Richardson, rates 11 points below their usual starter, Daniel Jones.",
      "Indianapolis has 14 days of rest to Philadelphia's 7, worth 14 Elo points to Indianapolis.",
-     "Blended, that comes to Philadelphia at 59%: a Lean pick, predicted 22 to 20."
+     "Blended, that comes to Philadelphia at 58%: a Lean pick, predicted 22 to 20."
     ],
     "edge": null,
     "parlay_eligible": true
@@ -51854,23 +51825,23 @@
    "official": {
     "pick": "KC",
     "p_home_model": 0.4590438410296302,
-    "p_home_market": 0.43403296404418146,
-    "p_home_blend": 0.44278677098908853,
-    "p_pick_blend": 0.5572132290109115,
+    "p_home_market": 0.4317596024707255,
+    "p_home_blend": 0.4413090859663421,
+    "p_pick_blend": 0.5586909140336579,
     "tier": "Lean",
     "model_spread": -1.1409264782537678,
-    "blend_spread": -1.597228504213362,
-    "expected_home": 22.95138574789332,
-    "expected_away": 24.54861425210668,
+    "blend_spread": -1.6388598307337534,
+    "expected_home": 23.055570084633125,
+    "expected_away": 24.694429915366875,
     "display_home": 23,
     "display_away": 25,
-    "total_used": 47.5,
+    "total_used": 47.75,
     "total_source": "odds_api",
     "market": {
      "source": "odds_api",
-     "as_of": "2026-12-07T21:59:00Z",
-     "consensus_p_home": 0.43403296404418146,
-     "consensus_total": 47.5,
+     "as_of": "2026-12-08T13:28:36Z",
+     "consensus_p_home": 0.4317596024707255,
+     "consensus_total": 47.75,
      "consensus_home_spread": 2.5,
      "n_books": 4,
      "books": [
@@ -51878,13 +51849,13 @@
        "key": "draftkings",
        "home_ml": 120,
        "away_ml": -142,
-       "home_spread": 2.5,
+       "home_spread": 3.0,
        "total": 47.5
       },
       {
        "key": "fanduel",
-       "home_ml": 122,
-       "away_ml": -144,
+       "home_ml": 124,
+       "away_ml": -146,
        "home_spread": 2.5,
        "total": 47.5
       },
@@ -51893,14 +51864,14 @@
        "home_ml": 120,
        "away_ml": -148,
        "home_spread": 2.5,
-       "total": 47.5
+       "total": 48.0
       },
       {
        "key": "betmgm",
-       "home_ml": 120,
+       "home_ml": 125,
        "away_ml": -145,
        "home_spread": 2.5,
-       "total": 47.5
+       "total": 48.0
       }
      ]
     },
@@ -51913,7 +51884,7 @@
      "fanduel": {
       "book": "fanduel",
       "side": "KC",
-      "american": -144
+      "american": -146
      },
      "betmgm": {
       "book": "betmgm",
@@ -51931,7 +51902,7 @@
      "side": "KC",
      "american": -142
     },
-    "estimated_ev_per_dollar": -0.050383088587038105,
+    "estimated_ev_per_dollar": -0.04786478030883656,
     "factors": {
      "team_elo_home": 1534.566148492994,
      "team_elo_away": 1576.346522659082,
@@ -51973,12 +51944,12 @@
      "form_away_3": 25.638523928058703,
      "frozen_adjust": 0.0,
      "d_total": -28.523161956344193,
-     "model_market_gap_home": 0.025010876985448738,
-     "model_market_gap_pick": -0.025010876985448738
+     "model_market_gap_home": 0.027284238558904716,
+     "model_market_gap_pick": -0.027284238558904716
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -52044,30 +52015,30 @@
    "official": {
     "pick": "CAR",
     "p_home_model": 0.743016170546572,
-    "p_home_market": 0.6832536915251493,
-    "p_home_blend": 0.7041705591826473,
-    "p_pick_blend": 0.7041705591826473,
+    "p_home_market": 0.6827986775845709,
+    "p_home_blend": 0.7038748001212713,
+    "p_pick_blend": 0.7038748001212713,
     "tier": "Strong",
     "model_spread": 7.377479505576287,
-    "blend_spread": 6.026183535891621,
-    "expected_home": 25.88809176794581,
-    "expected_away": 19.86190823205419,
+    "blend_spread": 6.016320802426094,
+    "expected_home": 25.883160401213047,
+    "expected_away": 19.866839598786953,
     "display_home": 26,
     "display_away": 20,
     "total_used": 45.75,
     "total_source": "odds_api",
     "market": {
      "source": "odds_api",
-     "as_of": "2026-12-07T21:59:00Z",
-     "consensus_p_home": 0.6832536915251493,
+     "as_of": "2026-12-08T13:28:36Z",
+     "consensus_p_home": 0.6827986775845709,
      "consensus_total": 45.75,
      "consensus_home_spread": -5.5,
      "n_books": 4,
      "books": [
       {
        "key": "draftkings",
-       "home_ml": -258,
-       "away_ml": 213,
+       "home_ml": -250,
+       "away_ml": 206,
        "home_spread": -5.5,
        "total": 45.5
       },
@@ -52080,8 +52051,8 @@
       },
       {
        "key": "betrivers",
-       "home_ml": -245,
-       "away_ml": 195,
+       "home_ml": -250,
+       "away_ml": 200,
        "home_spread": -5.5,
        "total": 45.5
       },
@@ -52098,7 +52069,7 @@
      "draftkings": {
       "book": "draftkings",
       "side": "CAR",
-      "american": -258
+      "american": -250
      },
      "fanduel": {
       "book": "fanduel",
@@ -52113,7 +52084,7 @@
      "betrivers": {
       "book": "betrivers",
       "side": "CAR",
-      "american": -245
+      "american": -250
      }
     },
     "best_price": {
@@ -52121,7 +52092,7 @@
      "side": "CAR",
      "american": -235
     },
-    "estimated_ev_per_dollar": 0.0038176056433482097,
+    "estimated_ev_per_dollar": 0.0033959916622378628,
     "factors": {
      "team_elo_home": 1490.2155112837404,
      "team_elo_away": 1395.9502263577192,
@@ -52163,12 +52134,12 @@
      "form_away_3": -28.453999249394883,
      "frozen_adjust": 0.0,
      "d_total": 184.43698763940716,
-     "model_market_gap_home": 0.05976247902142273,
-     "model_market_gap_pick": 0.05976247902142273
+     "model_market_gap_home": 0.060217492962001073,
+     "model_market_gap_pick": 0.060217492962001073
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -52234,30 +52205,30 @@
    "official": {
     "pick": "BAL",
     "p_home_model": 0.4525803033497647,
-    "p_home_market": 0.5461185511303197,
-    "p_home_blend": 0.5133801644071254,
-    "p_pick_blend": 0.5133801644071254,
+    "p_home_market": 0.5453345180654942,
+    "p_home_blend": 0.5128705429149888,
+    "p_pick_blend": 0.5128705429149888,
     "tier": "Toss-up",
     "model_spread": -1.3219963274562554,
-    "blend_spread": 0.3719884329008373,
-    "expected_home": 21.935994216450418,
-    "expected_away": 21.564005783549582,
+    "blend_spread": 0.3578138126234471,
+    "expected_home": 21.928906906311724,
+    "expected_away": 21.571093093688276,
     "display_home": 23,
     "display_away": 22,
     "total_used": 43.5,
     "total_source": "odds_api",
     "market": {
      "source": "odds_api",
-     "as_of": "2026-12-07T21:59:00Z",
-     "consensus_p_home": 0.5461185511303197,
+     "as_of": "2026-12-08T13:28:36Z",
+     "consensus_p_home": 0.5453345180654942,
      "consensus_total": 43.5,
      "consensus_home_spread": -2.5,
      "n_books": 4,
      "books": [
       {
        "key": "draftkings",
-       "home_ml": -135,
-       "away_ml": 114,
+       "home_ml": -133,
+       "away_ml": 112,
        "home_spread": -2.5,
        "total": 43.5
       },
@@ -52270,17 +52241,17 @@
       },
       {
        "key": "betrivers",
-       "home_ml": -136,
+       "home_ml": -137,
        "away_ml": 110,
-       "home_spread": -2.5,
+       "home_spread": -2.0,
        "total": 43.5
       },
       {
        "key": "betmgm",
        "home_ml": -130,
        "away_ml": 110,
-       "home_spread": -2.0,
-       "total": 43.5
+       "home_spread": -2.5,
+       "total": 43.0
       }
      ]
     },
@@ -52288,7 +52259,7 @@
      "draftkings": {
       "book": "draftkings",
       "side": "BAL",
-      "american": -135
+      "american": -133
      },
      "fanduel": {
       "book": "fanduel",
@@ -52303,7 +52274,7 @@
      "betrivers": {
       "book": "betrivers",
       "side": "BAL",
-      "american": -136
+      "american": -137
      }
     },
     "best_price": {
@@ -52311,7 +52282,7 @@
      "side": "BAL",
      "american": -130
     },
-    "estimated_ev_per_dollar": -0.09171201681816271,
+    "estimated_ev_per_dollar": -0.09261365484271211,
     "factors": {
      "team_elo_home": 1428.2588409515388,
      "team_elo_away": 1455.113159593312,
@@ -52353,12 +52324,12 @@
      "form_away_3": -37.658105844636566,
      "frozen_adjust": 0.0,
      "d_total": -33.049908186406384,
-     "model_market_gap_home": -0.09353824778055503,
-     "model_market_gap_pick": -0.09353824778055503
+     "model_market_gap_home": -0.09275421471572948,
+     "model_market_gap_pick": -0.09275421471572948
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -52430,30 +52401,30 @@
    "official": {
     "pick": "DET",
     "p_home_model": 0.8934157630905027,
-    "p_home_market": 0.7932134799845217,
-    "p_home_blend": 0.8282842790716152,
-    "p_pick_blend": 0.8282842790716152,
+    "p_home_market": 0.7959816187981785,
+    "p_home_blend": 0.830083569300492,
+    "p_pick_blend": 0.830083569300492,
     "tier": "Lock-ish",
     "model_spread": 14.773770088310794,
-    "blend_spread": 10.93390977508256,
-    "expected_home": 32.84195488754128,
-    "expected_away": 21.90804511245872,
+    "blend_spread": 11.022183054272611,
+    "expected_home": 33.13609152713631,
+    "expected_away": 22.113908472863695,
     "display_home": 33,
     "display_away": 22,
-    "total_used": 54.75,
+    "total_used": 55.25,
     "total_source": "odds_api",
     "market": {
      "source": "odds_api",
-     "as_of": "2026-12-07T21:59:00Z",
-     "consensus_p_home": 0.7932134799845217,
-     "consensus_total": 54.75,
+     "as_of": "2026-12-08T13:28:36Z",
+     "consensus_p_home": 0.7959816187981785,
+     "consensus_total": 55.25,
      "consensus_home_spread": -8.5,
      "n_books": 4,
      "books": [
       {
        "key": "draftkings",
-       "home_ml": -462,
-       "away_ml": 358,
+       "home_ml": -481,
+       "away_ml": 371,
        "home_spread": -8.5,
        "total": 54.5
       },
@@ -52466,15 +52437,15 @@
       },
       {
        "key": "betrivers",
-       "home_ml": -530,
-       "away_ml": 360,
-       "home_spread": -9.5,
-       "total": 54.5
+       "home_ml": -500,
+       "away_ml": 350,
+       "home_spread": -8.0,
+       "total": 55.5
       },
       {
        "key": "betmgm",
-       "home_ml": -450,
-       "away_ml": 350,
+       "home_ml": -475,
+       "away_ml": 375,
        "home_spread": -8.5,
        "total": 55.0
       }
@@ -52484,7 +52455,7 @@
      "draftkings": {
       "book": "draftkings",
       "side": "DET",
-      "american": -462
+      "american": -481
      },
      "fanduel": {
       "book": "fanduel",
@@ -52494,20 +52465,20 @@
      "betmgm": {
       "book": "betmgm",
       "side": "DET",
-      "american": -450
+      "american": -475
      },
      "betrivers": {
       "book": "betrivers",
       "side": "DET",
-      "american": -530
+      "american": -500
      }
     },
     "best_price": {
      "book": "betmgm",
      "side": "DET",
-     "american": -450
+     "american": -475
     },
-    "estimated_ev_per_dollar": 0.012347452198640751,
+    "estimated_ev_per_dollar": 0.004838004942700813,
     "factors": {
      "team_elo_home": 1589.3999630547032,
      "team_elo_away": 1351.3469889066566,
@@ -52549,12 +52520,12 @@
      "form_away_3": 15.016447540706395,
      "frozen_adjust": 0.0,
      "d_total": 369.34425220776984,
-     "model_market_gap_home": 0.100202283105981,
-     "model_market_gap_pick": 0.100202283105981
+     "model_market_gap_home": 0.09743414429232422,
+     "model_market_gap_pick": 0.09743414429232422
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -52590,7 +52561,7 @@
      "Detroit rates 238 Elo points above Tennessee, 7th in the league against 30th.",
      "Home field is worth about 40 points, or 1.6 points on the spread.",
      "Detroit's listed starter, Jared Goff, rates 91 points above the other listed starter.",
-     "The books have Detroit at 79%, closer than the model's 89%; the gap may reflect information this model lacks.",
+     "The books have Detroit at 80%, closer than the model's 89%; the gap may reflect information this model lacks.",
      "Blended, that comes to Detroit at 83%: a Lock-ish pick, predicted 33 to 22."
     ],
     "edge": {
@@ -52624,32 +52595,32 @@
    "official": {
     "pick": "LV",
     "p_home_model": 0.6564781620286118,
-    "p_home_market": 0.6145228215448135,
-    "p_home_blend": 0.6292071907141429,
-    "p_pick_blend": 0.6292071907141429,
+    "p_home_market": 0.6158030063138324,
+    "p_home_blend": 0.6300393108140052,
+    "p_pick_blend": 0.6300393108140052,
     "tier": "Lean",
     "model_spread": 4.50025492756993,
-    "blend_spread": 3.674597981208366,
-    "expected_home": 23.962298990604182,
-    "expected_away": 20.287701009395818,
+    "blend_spread": 3.6993930873654013,
+    "expected_home": 23.7246965436827,
+    "expected_away": 20.0253034563173,
     "display_home": 24,
     "display_away": 20,
-    "total_used": 44.25,
+    "total_used": 43.75,
     "total_source": "odds_api",
     "market": {
      "source": "odds_api",
-     "as_of": "2026-12-07T21:59:00Z",
-     "consensus_p_home": 0.6145228215448135,
-     "consensus_total": 44.25,
+     "as_of": "2026-12-08T13:28:36Z",
+     "consensus_p_home": 0.6158030063138324,
+     "consensus_total": 43.75,
      "consensus_home_spread": -3.5,
      "n_books": 4,
      "books": [
       {
        "key": "draftkings",
-       "home_ml": -179,
-       "away_ml": 150,
+       "home_ml": -180,
+       "away_ml": 151,
        "home_spread": -3.5,
-       "total": 44.5
+       "total": 43.5
       },
       {
        "key": "fanduel",
@@ -52660,8 +52631,8 @@
       },
       {
        "key": "betrivers",
-       "home_ml": -182,
-       "away_ml": 148,
+       "home_ml": -186,
+       "away_ml": 150,
        "home_spread": -3.5,
        "total": 43.5
       },
@@ -52678,7 +52649,7 @@
      "draftkings": {
       "book": "draftkings",
       "side": "LV",
-      "american": -179
+      "american": -180
      },
      "fanduel": {
       "book": "fanduel",
@@ -52693,7 +52664,7 @@
      "betrivers": {
       "book": "betrivers",
       "side": "LV",
-      "american": -182
+      "american": -186
      }
     },
     "best_price": {
@@ -52701,7 +52672,7 @@
      "side": "LV",
      "american": -175
     },
-    "estimated_ev_per_dollar": -0.011245843163489755,
+    "estimated_ev_per_dollar": -0.00993822586370613,
     "factors": {
      "team_elo_home": 1416.0187567747905,
      "team_elo_away": 1340.192860442292,
@@ -52743,12 +52714,12 @@
      "form_away_3": -48.388515510603156,
      "frozen_adjust": 0.0,
      "d_total": 112.50637318924827,
-     "model_market_gap_home": 0.04195534048379823,
-     "model_market_gap_pick": 0.04195534048379823
+     "model_market_gap_home": 0.04067515571477931,
+     "model_market_gap_pick": 0.04067515571477931
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -52816,53 +52787,53 @@
    "official": {
     "pick": "SF",
     "p_home_model": 0.693489296573219,
-    "p_home_market": 0.7050945722572464,
-    "p_home_blend": 0.7010327257678368,
-    "p_pick_blend": 0.7010327257678368,
+    "p_home_market": 0.6994468262114697,
+    "p_home_blend": 0.697361690838082,
+    "p_pick_blend": 0.697361690838082,
     "tier": "Strong",
     "model_spread": 5.673505883251907,
-    "blend_spread": 5.9218342463579665,
-    "expected_home": 26.210917123178984,
-    "expected_away": 20.289082876821016,
+    "blend_spread": 5.800546945396788,
+    "expected_home": 26.150273472698395,
+    "expected_away": 20.349726527301605,
     "display_home": 26,
     "display_away": 20,
     "total_used": 46.5,
     "total_source": "odds_api",
     "market": {
      "source": "odds_api",
-     "as_of": "2026-12-07T21:59:00Z",
-     "consensus_p_home": 0.7050945722572464,
+     "as_of": "2026-12-08T13:28:36Z",
+     "consensus_p_home": 0.6994468262114697,
      "consensus_total": 46.5,
-     "consensus_home_spread": -6.0,
+     "consensus_home_spread": -6.25,
      "n_books": 4,
      "books": [
       {
        "key": "draftkings",
-       "home_ml": -269,
-       "away_ml": 221,
-       "home_spread": -6.0,
+       "home_ml": -254,
+       "away_ml": 210,
+       "home_spread": -5.5,
        "total": 46.5
       },
       {
        "key": "fanduel",
-       "home_ml": -295,
-       "away_ml": 240,
+       "home_ml": -270,
+       "away_ml": 220,
        "home_spread": -6.5,
        "total": 46.5
       },
       {
        "key": "betrivers",
-       "home_ml": -275,
-       "away_ml": 215,
+       "home_ml": -286,
+       "away_ml": 225,
        "home_spread": -6.0,
        "total": 46.5
       },
       {
        "key": "betmgm",
        "home_ml": -275,
-       "away_ml": 225,
-       "home_spread": -6.0,
-       "total": 47.0
+       "away_ml": 220,
+       "home_spread": -6.5,
+       "total": 46.5
       }
      ]
     },
@@ -52870,12 +52841,12 @@
      "draftkings": {
       "book": "draftkings",
       "side": "SF",
-      "american": -269
+      "american": -254
      },
      "fanduel": {
       "book": "fanduel",
       "side": "SF",
-      "american": -295
+      "american": -270
      },
      "betmgm": {
       "book": "betmgm",
@@ -52885,15 +52856,15 @@
      "betrivers": {
       "book": "betrivers",
       "side": "SF",
-      "american": -275
+      "american": -286
      }
     },
     "best_price": {
      "book": "draftkings",
      "side": "SF",
-     "american": -269
+     "american": -254
     },
-    "estimated_ev_per_dollar": -0.03836031298017928,
+    "estimated_ev_per_dollar": -0.02808646237527157,
     "factors": {
      "team_elo_home": 1686.5538545666313,
      "team_elo_away": 1575.9892185098875,
@@ -52935,12 +52906,12 @@
      "form_away_3": 5.645249029098522,
      "frozen_adjust": 0.0,
      "d_total": 141.83764708129766,
-     "model_market_gap_home": -0.01160527568402736,
-     "model_market_gap_pick": -0.01160527568402736
+     "model_market_gap_home": -0.0059575296382506915,
+     "model_market_gap_pick": -0.0059575296382506915
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -53005,53 +52976,53 @@
    },
    "official": {
     "pick": "SEA",
-    "p_home_model": 0.7582874239095476,
-    "p_home_market": 0.7210631880859824,
-    "p_home_blend": 0.7340916706242302,
-    "p_pick_blend": 0.7340916706242302,
+    "p_home_model": 0.7731450748052187,
+    "p_home_market": 0.7319657086650189,
+    "p_home_blend": 0.7463784868140888,
+    "p_pick_blend": 0.7463784868140888,
     "tier": "Strong",
-    "model_spread": 7.944553702111778,
-    "blend_spread": 7.056293678176334,
-    "expected_home": 23.778146839088166,
-    "expected_away": 16.721853160911834,
+    "model_spread": 8.52020449691,
+    "blend_spread": 7.5003683792848275,
+    "expected_home": 24.000184189642415,
+    "expected_away": 16.499815810357585,
     "display_home": 24,
-    "display_away": 17,
+    "display_away": 16,
     "total_used": 40.5,
     "total_source": "odds_api",
     "market": {
      "source": "odds_api",
-     "as_of": "2026-12-07T21:59:00Z",
-     "consensus_p_home": 0.7210631880859824,
+     "as_of": "2026-12-08T13:28:36Z",
+     "consensus_p_home": 0.7319657086650189,
      "consensus_total": 40.5,
-     "consensus_home_spread": -6.5,
+     "consensus_home_spread": -7.0,
      "n_books": 4,
      "books": [
       {
        "key": "draftkings",
-       "home_ml": -287,
-       "away_ml": 234,
-       "home_spread": -6.5,
+       "home_ml": -343,
+       "away_ml": 276,
+       "home_spread": -7.0,
        "total": 40.5
       },
       {
        "key": "fanduel",
-       "home_ml": -320,
-       "away_ml": 260,
-       "home_spread": -6.5,
+       "home_ml": -330,
+       "away_ml": 265,
+       "home_spread": -7.0,
        "total": 40.5
       },
       {
        "key": "betrivers",
-       "home_ml": -315,
-       "away_ml": 240,
+       "home_ml": -305,
+       "away_ml": 230,
        "home_spread": -6.5,
        "total": 40.5
       },
       {
        "key": "betmgm",
-       "home_ml": -300,
-       "away_ml": 240,
-       "home_spread": -6.5,
+       "home_ml": -325,
+       "away_ml": 260,
+       "home_spread": -7.0,
        "total": 40.5
       }
      ]
@@ -53060,35 +53031,35 @@
      "draftkings": {
       "book": "draftkings",
       "side": "SEA",
-      "american": -287
+      "american": -343
      },
      "fanduel": {
       "book": "fanduel",
       "side": "SEA",
-      "american": -320
+      "american": -330
      },
      "betmgm": {
       "book": "betmgm",
       "side": "SEA",
-      "american": -300
+      "american": -325
      },
      "betrivers": {
       "book": "betrivers",
       "side": "SEA",
-      "american": -315
+      "american": -305
      }
     },
     "best_price": {
-     "book": "draftkings",
+     "book": "betrivers",
      "side": "SEA",
-     "american": -287
+     "american": -305
     },
-    "estimated_ev_per_dollar": -0.010127259471856831,
+    "estimated_ev_per_dollar": -0.008907255214078813,
     "factors": {
-     "team_elo_home": 1609.6679501097656,
+     "team_elo_home": 1621.6606750013952,
      "team_elo_away": 1501.092636832669,
-     "elo_gap_home": 108.57531327709648,
-     "home_rank": 5,
+     "elo_gap_home": 120.56803816872616,
+     "home_rank": 4,
      "away_rank": 17,
      "hfa_elo": 40.0,
      "hfa_spread_pts": 1.6,
@@ -53099,12 +53070,12 @@
      "qb_home": {
       "id": "00-0034869",
       "name": "Sam Darnold",
-      "q": 28.45937724484169,
-      "starts": 100,
+      "q": 30.857922223167606,
+      "starts": 101,
       "first_start": false,
       "usual_starter_id": "00-0034869",
       "usual_starter_name": "Sam Darnold",
-      "usual_starter_q": 28.45937724484169,
+      "usual_starter_q": 30.857922223167606,
       "differs_from_usual": false,
       "source": "nflverse_listed"
      },
@@ -53120,17 +53091,17 @@
       "differs_from_usual": false,
       "source": "nflverse_listed"
      },
-     "qb_elo": 52.038529275697954,
-     "form_home_3": 3.7576442109664185,
+     "qb_elo": 54.43707425402387,
+     "form_home_3": 4.5096589887002665,
      "form_away_3": 26.20091842159877,
      "frozen_adjust": 0.0,
-     "d_total": 198.61384255279444,
-     "model_market_gap_home": 0.037224235823565266,
-     "model_market_gap_pick": 0.037224235823565266
+     "d_total": 213.00511242275002,
+     "model_market_gap_home": 0.04117936614019979,
+     "model_market_gap_pick": 0.04117936614019979
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -53162,10 +53133,10 @@
      "verdict"
     ],
     "rationale_sentences": [
-     "Seattle rates 109 Elo points above New York, 5th in the league against 17th.",
+     "Seattle rates 121 Elo points above New York, 4th in the league against 17th.",
      "Home field is worth about 40 points, or 1.6 points on the spread.",
-     "Seattle's listed starter, Sam Darnold, rates 52 points above the other listed starter.",
-     "Blended, that comes to Seattle at 73%: a Strong pick, predicted 24 to 17."
+     "Seattle's listed starter, Sam Darnold, rates 54 points above the other listed starter.",
+     "Blended, that comes to Seattle at 75%: a Strong pick, predicted 24 to 16."
     ],
     "edge": null,
     "parlay_eligible": true
@@ -53194,37 +53165,37 @@
    "official": {
     "pick": "BUF",
     "p_home_model": 0.3198818170803371,
-    "p_home_market": 0.43628103508285443,
-    "p_home_blend": 0.39554130878197336,
-    "p_pick_blend": 0.6044586912180266,
+    "p_home_market": 0.4338235049682335,
+    "p_home_blend": 0.39394391420746977,
+    "p_pick_blend": 0.6060560857925302,
     "tier": "Lean",
     "model_spread": -5.241517303809838,
-    "blend_spread": -2.946796484137026,
-    "expected_home": 23.276601757931488,
-    "expected_away": 26.223398242068512,
+    "blend_spread": -2.993254734235225,
+    "expected_home": 23.25337263288239,
+    "expected_away": 26.24662736711761,
     "display_home": 23,
     "display_away": 26,
     "total_used": 49.5,
     "total_source": "odds_api",
     "market": {
      "source": "odds_api",
-     "as_of": "2026-12-07T21:59:00Z",
-     "consensus_p_home": 0.43628103508285443,
+     "as_of": "2026-12-08T13:28:36Z",
+     "consensus_p_home": 0.4338235049682335,
      "consensus_total": 49.5,
      "consensus_home_spread": 2.5,
      "n_books": 4,
      "books": [
       {
        "key": "draftkings",
-       "home_ml": 126,
-       "away_ml": -149,
+       "home_ml": 125,
+       "away_ml": -148,
        "home_spread": 2.5,
        "total": 49.5
       },
       {
        "key": "fanduel",
-       "home_ml": 112,
-       "away_ml": -132,
+       "home_ml": 118,
+       "away_ml": -138,
        "home_spread": 2.5,
        "total": 49.5
       },
@@ -53248,12 +53219,12 @@
      "draftkings": {
       "book": "draftkings",
       "side": "BUF",
-      "american": -149
+      "american": -148
      },
      "fanduel": {
       "book": "fanduel",
       "side": "BUF",
-      "american": -132
+      "american": -138
      },
      "betmgm": {
       "book": "betmgm",
@@ -53269,9 +53240,9 @@
     "best_price": {
      "book": "fanduel",
      "side": "BUF",
-     "american": -132
+     "american": -138
     },
-    "estimated_ev_per_dollar": 0.06238194214077408,
+    "estimated_ev_per_dollar": 0.045227162453784,
     "factors": {
      "team_elo_home": 1536.7735943428545,
      "team_elo_away": 1649.5747595709859,
@@ -53313,12 +53284,12 @@
      "form_away_3": -6.157056451202379,
      "frozen_adjust": 0.0,
      "d_total": -131.03793259524593,
-     "model_market_gap_home": -0.11639921800251735,
-     "model_market_gap_pick": 0.11639921800251735
+     "model_market_gap_home": -0.11394168788789644,
+     "model_market_gap_pick": 0.11394168788789644
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -53354,8 +53325,8 @@
      "Buffalo rates 113 Elo points above Green Bay, 3rd in the league against 13th.",
      "Home field is worth about 40 points, or 1.6 points on the spread.",
      "Buffalo's listed starter, Josh Allen, rates 58 points above the other listed starter.",
-     "The books have Buffalo at 56%, closer than the model's 68%; the gap may reflect information this model lacks.",
-     "Blended, that comes to Buffalo at 60%: a Lean pick, predicted 26 to 23."
+     "The books have Buffalo at 57%, closer than the model's 68%; the gap may reflect information this model lacks.",
+     "Blended, that comes to Buffalo at 61%: a Lean pick, predicted 26 to 23."
     ],
     "edge": {
      "flag": true,
@@ -53388,37 +53359,37 @@
    "official": {
     "pick": "JAX",
     "p_home_model": 0.6664402902821276,
-    "p_home_market": 0.704408934833758,
-    "p_home_blend": 0.6911199092406873,
-    "p_pick_blend": 0.6911199092406873,
+    "p_home_market": 0.7099328309780668,
+    "p_home_blend": 0.694710441734488,
+    "p_pick_blend": 0.694710441734488,
     "tier": "Strong",
     "model_spread": 4.809402522576315,
-    "blend_spread": 5.596215803807403,
-    "expected_home": 23.298107901903702,
-    "expected_away": 17.701892098096298,
+    "blend_spread": 5.7134700163032255,
+    "expected_home": 23.231735008151613,
+    "expected_away": 17.518264991848387,
     "display_home": 23,
     "display_away": 18,
-    "total_used": 41.0,
+    "total_used": 40.75,
     "total_source": "odds_api",
     "market": {
      "source": "odds_api",
-     "as_of": "2026-12-07T21:59:00Z",
-     "consensus_p_home": 0.704408934833758,
-     "consensus_total": 41.0,
+     "as_of": "2026-12-08T13:28:36Z",
+     "consensus_p_home": 0.7099328309780668,
+     "consensus_total": 40.75,
      "consensus_home_spread": -6.5,
      "n_books": 4,
      "books": [
       {
        "key": "draftkings",
-       "home_ml": -271,
-       "away_ml": 222,
+       "home_ml": -276,
+       "away_ml": 226,
        "home_spread": -6.5,
-       "total": 41.5
+       "total": 40.5
       },
       {
        "key": "fanduel",
-       "home_ml": -270,
-       "away_ml": 220,
+       "home_ml": -290,
+       "away_ml": 235,
        "home_spread": -6.5,
        "total": 40.5
       },
@@ -53431,8 +53402,8 @@
       },
       {
        "key": "betmgm",
-       "home_ml": -275,
-       "away_ml": 225,
+       "home_ml": -285,
+       "away_ml": 230,
        "home_spread": -6.5,
        "total": 41.0
       }
@@ -53442,17 +53413,17 @@
      "draftkings": {
       "book": "draftkings",
       "side": "JAX",
-      "american": -271
+      "american": -276
      },
      "fanduel": {
       "book": "fanduel",
       "side": "JAX",
-      "american": -270
+      "american": -290
      },
      "betmgm": {
       "book": "betmgm",
       "side": "JAX",
-      "american": -275
+      "american": -285
      },
      "betrivers": {
       "book": "betrivers",
@@ -53461,11 +53432,11 @@
      }
     },
     "best_price": {
-     "book": "fanduel",
+     "book": "draftkings",
      "side": "JAX",
-     "american": -270
+     "american": -276
     },
-    "estimated_ev_per_dollar": -0.05290975400350256,
+    "estimated_ev_per_dollar": -0.05358287647765397,
     "factors": {
      "team_elo_home": 1585.1809855064882,
      "team_elo_away": 1571.7984935524976,
@@ -53507,12 +53478,12 @@
      "form_away_3": 39.78682480941393,
      "frozen_adjust": 0.0,
      "d_total": 120.23506306440788,
-     "model_market_gap_home": -0.037968644551630404,
-     "model_market_gap_pick": -0.037968644551630404
+     "model_market_gap_home": -0.04349254069593922,
+     "model_market_gap_pick": -0.04349254069593922
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -53623,7 +53594,7 @@
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -53686,17 +53657,17 @@
    },
    "official": {
     "pick": "SEA",
-    "p_home_model": 0.2748083657353843,
+    "p_home_model": 0.26126624140955307,
     "p_home_market": null,
-    "p_home_blend": 0.2748083657353843,
-    "p_pick_blend": 0.7251916342646156,
+    "p_home_blend": 0.26126624140955307,
+    "p_pick_blend": 0.738733758590447,
     "tier": "Strong",
-    "model_spread": -6.7427653770359575,
-    "blend_spread": -6.7427653770359575,
-    "expected_home": 19.641484958540843,
-    "expected_away": 26.3842503355768,
-    "display_home": 20,
-    "display_away": 26,
+    "model_spread": -7.222474372701145,
+    "blend_spread": -7.222474372701145,
+    "expected_home": 19.40163046070825,
+    "expected_away": 26.624104833409394,
+    "display_home": 19,
+    "display_away": 27,
     "total_used": 46.025735294117645,
     "total_source": "league_average",
     "market": null,
@@ -53710,10 +53681,10 @@
     "estimated_ev_per_dollar": null,
     "factors": {
      "team_elo_home": 1401.0988156838666,
-     "team_elo_away": 1609.6679501097656,
-     "elo_gap_home": -208.56913442589894,
+     "team_elo_away": 1621.6606750013952,
+     "elo_gap_home": -220.56185931752862,
      "home_rank": 25,
-     "away_rank": 5,
+     "away_rank": 4,
      "hfa_elo": 40.0,
      "hfa_spread_pts": 1.6,
      "rest_home": 6,
@@ -53724,15 +53695,15 @@
      "qb_away": null,
      "qb_elo": 0.0,
      "form_home_3": 25.332495357797825,
-     "form_away_3": 3.7576442109664185,
+     "form_away_3": 4.5096589887002665,
      "frozen_adjust": 0.0,
-     "d_total": -168.56913442589894,
+     "d_total": -180.56185931752862,
      "model_market_gap_home": null,
      "model_market_gap_pick": null
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -53763,9 +53734,9 @@
      "verdict"
     ],
     "rationale_sentences": [
-     "Seattle rates 209 Elo points above Philadelphia, 5th in the league against 25th.",
+     "Seattle rates 221 Elo points above Philadelphia, 4th in the league against 25th.",
      "Home field is worth about 40 points, or 1.6 points on the spread.",
-     "No market line yet, so this is the model alone: Seattle at 73%, a Strong pick, predicted 26 to 20."
+     "No market line yet, so this is the model alone: Seattle at 74%, a Strong pick, predicted 27 to 19."
     ],
     "edge": null,
     "parlay_eligible": false
@@ -53839,7 +53810,7 @@
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -53948,7 +53919,7 @@
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -54057,7 +54028,7 @@
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -54164,7 +54135,7 @@
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -54273,7 +54244,7 @@
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -54380,7 +54351,7 @@
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -54487,7 +54458,7 @@
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -54596,7 +54567,7 @@
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -54705,7 +54676,7 @@
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -54812,7 +54783,7 @@
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -54877,15 +54848,15 @@
    },
    "official": {
     "pick": "LA",
-    "p_home_model": 0.7097798407201169,
+    "p_home_model": 0.7237921707794998,
     "p_home_market": null,
-    "p_home_blend": 0.7097798407201169,
-    "p_pick_blend": 0.7097798407201169,
+    "p_home_blend": 0.7237921707794998,
+    "p_pick_blend": 0.7237921707794998,
     "tier": "Strong",
-    "model_spread": 6.214337346596421,
-    "blend_spread": 6.214337346596421,
-    "expected_home": 26.120036320357034,
-    "expected_away": 19.90569897376061,
+    "model_spread": 6.6940463422616086,
+    "blend_spread": 6.694046342261613,
+    "expected_home": 26.35989081818963,
+    "expected_away": 19.665844475928015,
     "display_home": 26,
     "display_away": 20,
     "total_used": 46.025735294117645,
@@ -54901,8 +54872,8 @@
     "estimated_ev_per_dollar": null,
     "factors": {
      "team_elo_home": 1575.9892185098875,
-     "team_elo_away": 1448.630784844977,
-     "elo_gap_home": 127.35843366491054,
+     "team_elo_away": 1436.6380599533472,
+     "elo_gap_home": 139.3511585565402,
      "home_rank": 10,
      "away_rank": 21,
      "hfa_elo": 40.0,
@@ -54915,15 +54886,15 @@
      "qb_away": null,
      "qb_elo": 0.0,
      "form_home_3": 5.645249029098522,
-     "form_away_3": -7.493741133439926,
+     "form_away_3": -8.307868562106933,
      "frozen_adjust": 0.0,
-     "d_total": 155.35843366491054,
+     "d_total": 167.3511585565402,
      "model_market_gap_home": null,
      "model_market_gap_pick": null
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -54955,10 +54926,10 @@
      "verdict"
     ],
     "rationale_sentences": [
-     "Los Angeles rates 127 Elo points above Dallas, 10th in the league against 21st.",
+     "Los Angeles rates 139 Elo points above Dallas, 10th in the league against 21st.",
      "Home field is worth about 40 points, or 1.6 points on the spread.",
      "Dallas has 13 days of rest to Los Angeles's 7, worth 12 Elo points to Dallas.",
-     "No market line yet, so this is the model alone: Los Angeles at 71%, a Strong pick, predicted 26 to 20."
+     "No market line yet, so this is the model alone: Los Angeles at 72%, a Strong pick, predicted 26 to 20."
     ],
     "edge": null,
     "parlay_eligible": false
@@ -55032,7 +55003,7 @@
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -55119,7 +55090,7 @@
      "team_elo_home": 1611.2582457097249,
      "team_elo_away": 1589.3999630547032,
      "elo_gap_home": 21.85828265502164,
-     "home_rank": 4,
+     "home_rank": 5,
      "away_rank": 7,
      "hfa_elo": 40.0,
      "hfa_spread_pts": 1.6,
@@ -55139,7 +55110,7 @@
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -55171,7 +55142,7 @@
      "verdict"
     ],
     "rationale_sentences": [
-     "Minnesota rates 22 Elo points above Detroit, 4th in the league against 7th.",
+     "Minnesota rates 22 Elo points above Detroit, 5th in the league against 7th.",
      "Home field is worth about 40 points, or 1.6 points on the spread.",
      "Minnesota has 10 days of rest to Detroit's 7, worth 6 Elo points to Minnesota.",
      "No market line yet, so this is the model alone: Minnesota at 60%, a Lean pick, predicted 24 to 22."
@@ -55248,7 +55219,7 @@
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -55357,7 +55328,7 @@
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -55464,7 +55435,7 @@
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -55573,7 +55544,7 @@
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -55634,15 +55605,15 @@
    },
    "official": {
     "pick": "SEA",
-    "p_home_model": 0.6072200699217316,
+    "p_home_model": 0.62355792320806,
     "p_home_market": null,
-    "p_home_blend": 0.6072200699217316,
-    "p_pick_blend": 0.6072200699217316,
+    "p_home_blend": 0.62355792320806,
+    "p_pick_blend": 0.62355792320806,
     "tier": "Lean",
-    "model_spread": 3.027149263995125,
-    "blend_spread": 3.027149263995126,
-    "expected_home": 24.526442279056386,
-    "expected_away": 21.49929301506126,
+    "model_spread": 3.5068582596603117,
+    "blend_spread": 3.5068582596603104,
+    "expected_home": 24.76629677688898,
+    "expected_away": 21.259438517228666,
     "display_home": 25,
     "display_away": 21,
     "total_used": 46.025735294117645,
@@ -55657,10 +55628,10 @@
     "best_price": null,
     "estimated_ev_per_dollar": null,
     "factors": {
-     "team_elo_home": 1609.6679501097656,
+     "team_elo_home": 1621.6606750013952,
      "team_elo_away": 1575.9892185098875,
-     "elo_gap_home": 33.67873159987812,
-     "home_rank": 5,
+     "elo_gap_home": 45.6714564915078,
+     "home_rank": 4,
      "away_rank": 10,
      "hfa_elo": 40.0,
      "hfa_spread_pts": 1.6,
@@ -55671,16 +55642,16 @@
      "qb_home": null,
      "qb_away": null,
      "qb_elo": 0.0,
-     "form_home_3": 3.7576442109664185,
+     "form_home_3": 4.5096589887002665,
      "form_away_3": 5.645249029098522,
      "frozen_adjust": 0.0,
-     "d_total": 75.67873159987812,
+     "d_total": 87.6714564915078,
      "model_market_gap_home": null,
      "model_market_gap_pick": null
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -55711,9 +55682,9 @@
      "verdict"
     ],
     "rationale_sentences": [
-     "Seattle rates 34 Elo points above Los Angeles, 5th in the league against 10th.",
+     "Seattle rates 46 Elo points above Los Angeles, 4th in the league against 10th.",
      "Home field is worth about 40 points, or 1.6 points on the spread.",
-     "No market line yet, so this is the model alone: Seattle at 61%, a Lean pick, predicted 25 to 21."
+     "No market line yet, so this is the model alone: Seattle at 62%, a Lean pick, predicted 25 to 21."
     ],
     "edge": null,
     "parlay_eligible": false
@@ -55787,7 +55758,7 @@
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -55894,7 +55865,7 @@
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -56001,7 +55972,7 @@
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -56110,7 +56081,7 @@
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -56217,7 +56188,7 @@
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -56328,7 +56299,7 @@
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -56437,7 +56408,7 @@
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -56526,7 +56497,7 @@
      "team_elo_home": 1611.2582457097249,
      "team_elo_away": 1450.151885284706,
      "elo_gap_home": 161.10636042501892,
-     "home_rank": 4,
+     "home_rank": 5,
      "away_rank": 20,
      "hfa_elo": 40.0,
      "hfa_spread_pts": 1.6,
@@ -56546,7 +56517,7 @@
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -56577,7 +56548,7 @@
      "verdict"
     ],
     "rationale_sentences": [
-     "Minnesota rates 161 Elo points above Washington, 4th in the league against 20th.",
+     "Minnesota rates 161 Elo points above Washington, 5th in the league against 20th.",
      "Home field is worth about 40 points, or 1.6 points on the spread.",
      "No market line yet, so this is the model alone: Minnesota at 76%, a Strong pick, predicted 27 to 19."
     ],
@@ -56653,7 +56624,7 @@
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -56760,7 +56731,7 @@
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -56825,15 +56796,15 @@
    },
    "official": {
     "pick": "JAX",
-    "p_home_model": 0.36452267951382045,
+    "p_home_model": 0.3486852621892096,
     "p_home_market": null,
-    "p_home_blend": 0.36452267951382045,
-    "p_pick_blend": 0.6354773204861796,
-    "tier": "Lean",
-    "model_spread": -3.862008026460453,
-    "blend_spread": -3.8620080264604555,
-    "expected_home": 21.081863633828593,
-    "expected_away": 24.94387166028905,
+    "p_home_blend": 0.3486852621892096,
+    "p_pick_blend": 0.6513147378107904,
+    "tier": "Strong",
+    "model_spread": -4.34171702212564,
+    "blend_spread": -4.341717022125639,
+    "expected_home": 20.842009135996,
+    "expected_away": 25.183726158121644,
     "display_home": 21,
     "display_away": 25,
     "total_used": 46.025735294117645,
@@ -56848,9 +56819,9 @@
     "best_price": null,
     "estimated_ev_per_dollar": null,
     "factors": {
-     "team_elo_home": 1448.630784844977,
+     "team_elo_home": 1436.6380599533472,
      "team_elo_away": 1585.1809855064882,
-     "elo_gap_home": -136.55020066151133,
+     "elo_gap_home": -148.542925553141,
      "home_rank": 21,
      "away_rank": 8,
      "hfa_elo": 40.0,
@@ -56862,16 +56833,16 @@
      "qb_home": null,
      "qb_away": null,
      "qb_elo": 0.0,
-     "form_home_3": -7.493741133439926,
+     "form_home_3": -8.307868562106933,
      "form_away_3": -43.722968001855634,
      "frozen_adjust": 0.0,
-     "d_total": -96.55020066151133,
+     "d_total": -108.542925553141,
      "model_market_gap_home": null,
      "model_market_gap_pick": null
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -56903,10 +56874,10 @@
      "verdict"
     ],
     "rationale_sentences": [
-     "Jacksonville rates 137 Elo points above Dallas, 8th in the league against 21st.",
+     "Jacksonville rates 149 Elo points above Dallas, 8th in the league against 21st.",
      "Home field is worth about 40 points, or 1.6 points on the spread.",
      "Jacksonville has lost 44 points of rating over its last three games.",
-     "No market line yet, so this is the model alone: Jacksonville at 64%, a Lean pick, predicted 25 to 21."
+     "No market line yet, so this is the model alone: Jacksonville at 65%, a Strong pick, predicted 25 to 21."
     ],
     "edge": null,
     "parlay_eligible": false
@@ -56980,7 +56951,7 @@
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -57087,7 +57058,7 @@
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -57196,7 +57167,7 @@
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -57305,7 +57276,7 @@
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -57412,7 +57383,7 @@
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -57519,7 +57490,7 @@
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -57628,7 +57599,7 @@
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -57716,7 +57687,7 @@
      "team_elo_away": 1611.2582457097249,
      "elo_gap_home": -210.43644839325202,
      "home_rank": 26,
-     "away_rank": 4,
+     "away_rank": 5,
      "hfa_elo": 40.0,
      "hfa_spread_pts": 1.6,
      "rest_home": 7,
@@ -57735,7 +57706,7 @@
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -57767,7 +57738,7 @@
      "verdict"
     ],
     "rationale_sentences": [
-     "Minnesota rates 210 Elo points above New York, 4th in the league against 26th.",
+     "Minnesota rates 210 Elo points above New York, 5th in the league against 26th.",
      "Home field is worth about 40 points, or 1.6 points on the spread.",
      "New York has gained 41 points of rating over its last three games.",
      "No market line yet, so this is the model alone: Minnesota at 73%, a Strong pick, predicted 26 to 20."
@@ -57844,7 +57815,7 @@
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -57907,15 +57878,15 @@
    },
    "official": {
     "pick": "NYG",
-    "p_home_model": 0.4849487335011542,
+    "p_home_model": 0.46773018374603065,
     "p_home_market": null,
-    "p_home_blend": 0.4849487335011542,
-    "p_pick_blend": 0.5150512664988458,
+    "p_home_blend": 0.46773018374603065,
+    "p_pick_blend": 0.5322698162539694,
     "tier": "Toss-up",
-    "model_spread": -0.41847407950768684,
-    "blend_spread": -0.41847407950768856,
-    "expected_home": 22.803630607304978,
-    "expected_away": 23.222104686812667,
+    "model_spread": -0.898183075172874,
+    "blend_spread": -0.8981830751728758,
+    "expected_home": 22.563776109472386,
+    "expected_away": 23.46195918464526,
     "display_home": 23,
     "display_away": 24,
     "total_used": 46.025735294117645,
@@ -57930,9 +57901,9 @@
     "best_price": null,
     "estimated_ev_per_dollar": null,
     "factors": {
-     "team_elo_home": 1448.630784844977,
+     "team_elo_home": 1436.6380599533472,
      "team_elo_away": 1501.092636832669,
-     "elo_gap_home": -52.46185198769217,
+     "elo_gap_home": -64.45457687932185,
      "home_rank": 21,
      "away_rank": 17,
      "hfa_elo": 40.0,
@@ -57944,16 +57915,16 @@
      "qb_home": null,
      "qb_away": null,
      "qb_elo": 0.0,
-     "form_home_3": -7.493741133439926,
+     "form_home_3": -8.307868562106933,
      "form_away_3": 26.20091842159877,
      "frozen_adjust": 0.0,
-     "d_total": -10.461851987692171,
+     "d_total": -22.45457687932185,
      "model_market_gap_home": null,
      "model_market_gap_pick": null
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -57984,9 +57955,9 @@
      "verdict"
     ],
     "rationale_sentences": [
-     "New York rates 52 Elo points above Dallas, 17th in the league against 21st.",
+     "New York rates 64 Elo points above Dallas, 17th in the league against 21st.",
      "Home field is worth about 40 points, or 1.6 points on the spread.",
-     "No market line yet, so this is the model alone: New York at 52%, a Toss-up pick, predicted 24 to 23."
+     "No market line yet, so this is the model alone: New York at 53%, a Toss-up pick, predicted 24 to 23."
     ],
     "edge": null,
     "parlay_eligible": false
@@ -58060,7 +58031,7 @@
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -58121,15 +58092,15 @@
    },
    "official": {
     "pick": "SEA",
-    "p_home_model": 0.38215983499011086,
+    "p_home_model": 0.3659974691228188,
     "p_home_market": null,
-    "p_home_blend": 0.38215983499011086,
-    "p_pick_blend": 0.6178401650098891,
+    "p_home_blend": 0.3659974691228188,
+    "p_pick_blend": 0.6340025308771813,
     "tier": "Lean",
-    "model_spread": -3.338097553041007,
-    "blend_spread": -3.338097553041007,
-    "expected_home": 21.343818870538318,
-    "expected_away": 24.681916423579327,
+    "model_spread": -3.817806548706194,
+    "blend_spread": -3.817806548706195,
+    "expected_home": 21.103964372705725,
+    "expected_away": 24.92177092141192,
     "display_home": 21,
     "display_away": 25,
     "total_used": 46.025735294117645,
@@ -58145,10 +58116,10 @@
     "estimated_ev_per_dollar": null,
     "factors": {
      "team_elo_home": 1490.2155112837404,
-     "team_elo_away": 1609.6679501097656,
-     "elo_gap_home": -119.45243882602517,
+     "team_elo_away": 1621.6606750013952,
+     "elo_gap_home": -131.44516371765485,
      "home_rank": 18,
-     "away_rank": 5,
+     "away_rank": 4,
      "hfa_elo": 40.0,
      "hfa_spread_pts": 1.6,
      "rest_home": 7,
@@ -58159,15 +58130,15 @@
      "qb_away": null,
      "qb_elo": 0.0,
      "form_home_3": 32.28193364276308,
-     "form_away_3": 3.7576442109664185,
+     "form_away_3": 4.5096589887002665,
      "frozen_adjust": 0.0,
-     "d_total": -83.45243882602517,
+     "d_total": -95.44516371765485,
      "model_market_gap_home": null,
      "model_market_gap_pick": null
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -58198,9 +58169,9 @@
      "verdict"
     ],
     "rationale_sentences": [
-     "Seattle rates 119 Elo points above Carolina, 5th in the league against 18th.",
+     "Seattle rates 131 Elo points above Carolina, 4th in the league against 18th.",
      "Home field is worth about 40 points, or 1.6 points on the spread.",
-     "No market line yet, so this is the model alone: Seattle at 62%, a Lean pick, predicted 25 to 21."
+     "No market line yet, so this is the model alone: Seattle at 63%, a Lean pick, predicted 25 to 21."
     ],
     "edge": null,
     "parlay_eligible": false
@@ -58274,7 +58245,7 @@
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -58383,7 +58354,7 @@
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -58490,7 +58461,7 @@
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -58601,7 +58572,7 @@
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -58712,7 +58683,7 @@
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -58819,7 +58790,7 @@
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -58908,7 +58879,7 @@
      "team_elo_home": 1611.2582457097249,
      "team_elo_away": 1686.9299401221595,
      "elo_gap_home": -75.67169441243459,
-     "home_rank": 4,
+     "home_rank": 5,
      "away_rank": 1,
      "hfa_elo": 40.0,
      "hfa_spread_pts": 1.6,
@@ -58928,7 +58899,7 @@
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -58960,7 +58931,7 @@
      "verdict"
     ],
     "rationale_sentences": [
-     "Chicago rates 76 Elo points above Minnesota, 1st in the league against 4th.",
+     "Chicago rates 76 Elo points above Minnesota, 1st in the league against 5th.",
      "Home field is worth about 40 points, or 1.6 points on the spread.",
      "Chicago has gained 44 points of rating over its last three games.",
      "No market line yet, so this is the model alone: Chicago at 55%, a Lean pick, predicted 24 to 22."
@@ -59037,7 +59008,7 @@
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -59102,15 +59073,15 @@
    },
    "official": {
     "pick": "WAS",
-    "p_home_model": 0.559470815242735,
+    "p_home_model": 0.5764093003371316,
     "p_home_market": null,
-    "p_home_blend": 0.559470815242735,
-    "p_pick_blend": 0.559470815242735,
+    "p_home_blend": 0.5764093003371316,
+    "p_pick_blend": 0.5764093003371316,
     "tier": "Lean",
-    "model_spread": 1.660844017589161,
-    "blend_spread": 1.6608440175891612,
-    "expected_home": 23.843289655853404,
-    "expected_away": 22.18244563826424,
+    "model_spread": 2.140553013254348,
+    "blend_spread": 2.1405530132543493,
+    "expected_home": 24.083144153685996,
+    "expected_away": 21.94259114043165,
     "display_home": 24,
     "display_away": 22,
     "total_used": 46.025735294117645,
@@ -59126,8 +59097,8 @@
     "estimated_ev_per_dollar": null,
     "factors": {
      "team_elo_home": 1450.151885284706,
-     "team_elo_away": 1448.630784844977,
-     "elo_gap_home": 1.5211004397290253,
+     "team_elo_away": 1436.6380599533472,
+     "elo_gap_home": 13.513825331358703,
      "home_rank": 20,
      "away_rank": 21,
      "hfa_elo": 40.0,
@@ -59140,15 +59111,15 @@
      "qb_away": null,
      "qb_elo": 0.0,
      "form_home_3": -2.8113170913181875,
-     "form_away_3": -7.493741133439926,
+     "form_away_3": -8.307868562106933,
      "frozen_adjust": 0.0,
-     "d_total": 41.521100439729025,
+     "d_total": 53.5138253313587,
      "model_market_gap_home": null,
      "model_market_gap_pick": null
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -59179,9 +59150,9 @@
      "verdict"
     ],
     "rationale_sentences": [
-     "Washington rates 2 Elo points above Dallas, 20th in the league against 21st.",
+     "Washington rates 14 Elo points above Dallas, 20th in the league against 21st.",
      "Home field is worth about 40 points, or 1.6 points on the spread.",
-     "No market line yet, so this is the model alone: Washington at 56%, a Lean pick, predicted 24 to 22."
+     "No market line yet, so this is the model alone: Washington at 58%, a Lean pick, predicted 24 to 22."
     ],
     "edge": null,
     "parlay_eligible": false
@@ -59255,7 +59226,7 @@
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -59362,7 +59333,7 @@
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -59471,7 +59442,7 @@
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -59580,7 +59551,7 @@
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -59687,7 +59658,7 @@
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -59796,7 +59767,7 @@
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -59905,7 +59876,7 @@
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -60012,7 +59983,7 @@
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -60074,18 +60045,18 @@
     "csv_lines": false
    },
    "official": {
-    "pick": "LA",
-    "p_home_model": 0.5090960328447063,
+    "pick": "SEA",
+    "p_home_model": 0.49183884289236507,
     "p_home_market": null,
-    "p_home_blend": 0.5090960328447063,
-    "p_pick_blend": 0.5090960328447063,
+    "p_home_blend": 0.49183884289236507,
+    "p_pick_blend": 0.508161157107635,
     "tier": "Toss-up",
-    "model_spread": 0.25285073600487523,
-    "blend_spread": 0.25285073600487684,
-    "expected_home": 23.13929301506126,
-    "expected_away": 22.886442279056386,
-    "display_home": 24,
-    "display_away": 23,
+    "model_spread": -0.2268582596603119,
+    "blend_spread": -0.2268582596603137,
+    "expected_home": 22.899438517228667,
+    "expected_away": 23.126296776888978,
+    "display_home": 23,
+    "display_away": 24,
     "total_used": 46.025735294117645,
     "total_source": "league_average",
     "market": null,
@@ -60099,10 +60070,10 @@
     "estimated_ev_per_dollar": null,
     "factors": {
      "team_elo_home": 1575.9892185098875,
-     "team_elo_away": 1609.6679501097656,
-     "elo_gap_home": -33.67873159987812,
+     "team_elo_away": 1621.6606750013952,
+     "elo_gap_home": -45.6714564915078,
      "home_rank": 10,
-     "away_rank": 5,
+     "away_rank": 4,
      "hfa_elo": 40.0,
      "hfa_spread_pts": 1.6,
      "rest_home": 7,
@@ -60113,15 +60084,15 @@
      "qb_away": null,
      "qb_elo": 0.0,
      "form_home_3": 5.645249029098522,
-     "form_away_3": 3.7576442109664185,
+     "form_away_3": 4.5096589887002665,
      "frozen_adjust": 0.0,
-     "d_total": 6.32126840012188,
+     "d_total": -5.671456491507797,
      "model_market_gap_home": null,
      "model_market_gap_pick": null
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -60152,9 +60123,9 @@
      "verdict"
     ],
     "rationale_sentences": [
-     "Seattle rates 34 Elo points above Los Angeles, 5th in the league against 10th.",
+     "Seattle rates 46 Elo points above Los Angeles, 4th in the league against 10th.",
      "Home field is worth about 40 points, or 1.6 points on the spread.",
-     "No market line yet, so this is the model alone: Los Angeles at 51%, a Toss-up pick, predicted 24 to 23."
+     "No market line yet, so this is the model alone: Seattle at 51%, a Toss-up pick, predicted 24 to 23."
     ],
     "edge": null,
     "parlay_eligible": false
@@ -60228,7 +60199,7 @@
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -60337,7 +60308,7 @@
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -60444,7 +60415,7 @@
     },
     "injuries": {
      "enabled": true,
-     "as_of": "2026-12-07T21:59:00Z",
+     "as_of": "2026-12-08T13:28:35Z",
      "home": {
       "available": true,
       "report_filed": false,
@@ -60562,7 +60533,7 @@
    },
    "simulation": {
     "runs": 10000,
-    "projected_wins": 5.7215,
+    "projected_wins": 5.7341,
     "playoffs": 0.0,
     "division": 0.0,
     "seed1": 0.0,
@@ -60641,9 +60612,9 @@
    },
    "simulation": {
     "runs": 10000,
-    "projected_wins": 5.0891,
-    "playoffs": 0.0072,
-    "division": 0.0072,
+    "projected_wins": 5.093500000000001,
+    "playoffs": 0.0057,
+    "division": 0.0057,
     "seed1": 0.0,
     "super_bowl": 0.0
    }
@@ -60720,7 +60691,7 @@
    },
    "simulation": {
     "runs": 10000,
-    "projected_wins": 5.894,
+    "projected_wins": 5.9367,
     "playoffs": 0.0002,
     "division": 0.0,
     "seed1": 0.0,
@@ -60799,11 +60770,11 @@
    },
    "simulation": {
     "runs": 10000,
-    "projected_wins": 13.2924,
-    "playoffs": 1.0,
-    "division": 0.9974,
-    "seed1": 0.7653,
-    "super_bowl": 0.1974
+    "projected_wins": 13.2915,
+    "playoffs": 0.9999,
+    "division": 0.9965,
+    "seed1": 0.7633,
+    "super_bowl": 0.1963
    }
   },
   {
@@ -60878,11 +60849,11 @@
    },
    "simulation": {
     "runs": 10000,
-    "projected_wins": 8.5509,
-    "playoffs": 0.9373,
-    "division": 0.9373,
+    "projected_wins": 8.532399999999999,
+    "playoffs": 0.9397,
+    "division": 0.9397,
     "seed1": 0.0,
-    "super_bowl": 0.0075
+    "super_bowl": 0.0096
    }
   },
   {
@@ -60957,11 +60928,11 @@
    },
    "simulation": {
     "runs": 10000,
-    "projected_wins": 13.345600000000001,
-    "playoffs": 0.9989,
-    "division": 0.8074,
-    "seed1": 0.2263,
-    "super_bowl": 0.1877
+    "projected_wins": 13.3386,
+    "playoffs": 0.9995,
+    "division": 0.8068,
+    "seed1": 0.2254,
+    "super_bowl": 0.1804
    }
   },
   {
@@ -61036,11 +61007,11 @@
    },
    "simulation": {
     "runs": 10000,
-    "projected_wins": 10.9728,
-    "playoffs": 0.8857,
-    "division": 0.2946,
-    "seed1": 0.0047,
-    "super_bowl": 0.015
+    "projected_wins": 10.9675,
+    "playoffs": 0.8867,
+    "division": 0.307,
+    "seed1": 0.0067,
+    "super_bowl": 0.0175
    }
   },
   {
@@ -61115,9 +61086,9 @@
    },
    "simulation": {
     "runs": 10000,
-    "projected_wins": 9.789,
-    "playoffs": 0.4113,
-    "division": 0.0478,
+    "projected_wins": 9.7556,
+    "playoffs": 0.3987,
+    "division": 0.0433,
     "seed1": 0.0,
     "super_bowl": 0.0043
    }
@@ -61130,11 +61101,11 @@
    "division": "NFC East",
    "full_name": "Dallas Cowboys",
    "aliases": [],
-   "elo": 1448.630784844977,
+   "elo": 1436.6380599533472,
    "rank": 21,
    "record": {
     "w": 5,
-    "l": 7,
+    "l": 8,
     "t": 0
    },
    "trend": [
@@ -61185,20 +61156,24 @@
     [
      12,
      1448.630784844977
+    ],
+    [
+     13,
+     1436.6380599533472
     ]
    ],
    "qb": {
     "id": "00-0033077",
     "name": "Dak Prescott",
-    "q": -15.486373627720967
+    "q": -17.88491860604688
    },
    "simulation": {
     "runs": 10000,
-    "projected_wins": 6.8164,
-    "playoffs": 0.0275,
-    "division": 0.0271,
+    "projected_wins": 6.5103,
+    "playoffs": 0.0109,
+    "division": 0.0109,
     "seed1": 0.0,
-    "super_bowl": 0.0002
+    "super_bowl": 0.0
    }
   },
   {
@@ -61273,11 +61248,11 @@
    },
    "simulation": {
     "runs": 10000,
-    "projected_wins": 12.176,
-    "playoffs": 0.9964,
-    "division": 0.6821,
-    "seed1": 0.1538,
-    "super_bowl": 0.065
+    "projected_wins": 12.1579,
+    "playoffs": 0.9958,
+    "division": 0.6675,
+    "seed1": 0.1481,
+    "super_bowl": 0.0682
    }
   },
   {
@@ -61352,11 +61327,11 @@
    },
    "simulation": {
     "runs": 10000,
-    "projected_wins": 11.7294,
-    "playoffs": 0.9619,
-    "division": 0.0604,
-    "seed1": 0.0026,
-    "super_bowl": 0.037
+    "projected_wins": 11.7407,
+    "playoffs": 0.9567,
+    "division": 0.0617,
+    "seed1": 0.0017,
+    "super_bowl": 0.0333
    }
   },
   {
@@ -61431,11 +61406,11 @@
    },
    "simulation": {
     "runs": 10000,
-    "projected_wins": 9.5007,
-    "playoffs": 0.1553,
+    "projected_wins": 9.4914,
+    "playoffs": 0.1214,
     "division": 0.0001,
     "seed1": 0.0,
-    "super_bowl": 0.0022
+    "super_bowl": 0.0018
    }
   },
   {
@@ -61510,9 +61485,9 @@
    },
    "simulation": {
     "runs": 10000,
-    "projected_wins": 7.7933,
-    "playoffs": 0.0263,
-    "division": 0.0061,
+    "projected_wins": 7.806900000000001,
+    "playoffs": 0.0298,
+    "division": 0.006,
     "seed1": 0.0,
     "super_bowl": 0.0004
    }
@@ -61589,7 +61564,7 @@
    },
    "simulation": {
     "runs": 10000,
-    "projected_wins": 4.8519000000000005,
+    "projected_wins": 4.8357,
     "playoffs": 0.0,
     "division": 0.0,
     "seed1": 0.0,
@@ -61668,11 +61643,11 @@
    },
    "simulation": {
     "runs": 10000,
-    "projected_wins": 11.1824,
-    "playoffs": 0.9947,
-    "division": 0.9939,
-    "seed1": 0.0112,
-    "super_bowl": 0.0503
+    "projected_wins": 11.222100000000001,
+    "playoffs": 0.9944,
+    "division": 0.994,
+    "seed1": 0.0116,
+    "super_bowl": 0.0486
    }
   },
   {
@@ -61747,11 +61722,11 @@
    },
    "simulation": {
     "runs": 10000,
-    "projected_wins": 11.9902,
+    "projected_wins": 12.0,
     "playoffs": 0.9916,
-    "division": 0.3179,
-    "seed1": 0.0573,
-    "super_bowl": 0.0427
+    "division": 0.3325,
+    "seed1": 0.0614,
+    "super_bowl": 0.0425
    }
   },
   {
@@ -61829,11 +61804,11 @@
    },
    "simulation": {
     "runs": 10000,
-    "projected_wins": 9.533,
-    "playoffs": 0.29,
+    "projected_wins": 9.524000000000001,
+    "playoffs": 0.2455,
     "division": 0.0,
     "seed1": 0.0,
-    "super_bowl": 0.0058
+    "super_bowl": 0.0055
    }
   },
   {
@@ -61910,7 +61885,7 @@
    },
    "simulation": {
     "runs": 10000,
-    "projected_wins": 2.3189,
+    "projected_wins": 2.3161,
     "playoffs": 0.0,
     "division": 0.0,
     "seed1": 0.0,
@@ -61991,8 +61966,8 @@
    },
    "simulation": {
     "runs": 10000,
-    "projected_wins": 7.3576999999999995,
-    "playoffs": 0.0042,
+    "projected_wins": 7.3551,
+    "playoffs": 0.004,
     "division": 0.0,
     "seed1": 0.0,
     "super_bowl": 0.0
@@ -62070,7 +62045,7 @@
    },
    "simulation": {
     "runs": 10000,
-    "projected_wins": 2.2925,
+    "projected_wins": 2.2763999999999998,
     "playoffs": 0.0,
     "division": 0.0,
     "seed1": 0.0,
@@ -62086,7 +62061,7 @@
    "full_name": "Minnesota Vikings",
    "aliases": [],
    "elo": 1611.2582457097249,
-   "rank": 4,
+   "rank": 5,
    "record": {
     "w": 9,
     "l": 3,
@@ -62149,11 +62124,11 @@
    },
    "simulation": {
     "runs": 10000,
-    "projected_wins": 12.0533,
-    "playoffs": 0.9884,
-    "division": 0.1321,
-    "seed1": 0.007,
-    "super_bowl": 0.0534
+    "projected_wins": 12.0441,
+    "playoffs": 0.9769,
+    "division": 0.1314,
+    "seed1": 0.0051,
+    "super_bowl": 0.0517
    }
   },
   {
@@ -62228,11 +62203,11 @@
    },
    "simulation": {
     "runs": 10000,
-    "projected_wins": 9.9086,
-    "playoffs": 0.7201,
-    "division": 0.0026,
+    "projected_wins": 9.9339,
+    "playoffs": 0.7294,
+    "division": 0.0035,
     "seed1": 0.0001,
-    "super_bowl": 0.0188
+    "super_bowl": 0.0169
    }
   },
   {
@@ -62307,9 +62282,9 @@
    },
    "simulation": {
     "runs": 10000,
-    "projected_wins": 5.1434,
-    "playoffs": 0.0086,
-    "division": 0.0086,
+    "projected_wins": 5.134399999999999,
+    "playoffs": 0.0096,
+    "division": 0.0096,
     "seed1": 0.0,
     "super_bowl": 0.0
    }
@@ -62386,11 +62361,11 @@
    },
    "simulation": {
     "runs": 10000,
-    "projected_wins": 9.3942,
-    "playoffs": 0.943,
-    "division": 0.9421,
+    "projected_wins": 9.3891,
+    "playoffs": 0.9557,
+    "division": 0.9556,
     "seed1": 0.0,
-    "super_bowl": 0.009
+    "super_bowl": 0.0131
    }
   },
   {
@@ -62465,7 +62440,7 @@
    },
    "simulation": {
     "runs": 10000,
-    "projected_wins": 5.4967,
+    "projected_wins": 5.5082,
     "playoffs": 0.0001,
     "division": 0.0,
     "seed1": 0.0,
@@ -62544,9 +62519,9 @@
    },
    "simulation": {
     "runs": 10000,
-    "projected_wins": 5.6752,
-    "playoffs": 0.0019,
-    "division": 0.0019,
+    "projected_wins": 5.6735,
+    "playoffs": 0.0021,
+    "division": 0.0021,
     "seed1": 0.0,
     "super_bowl": 0.0
    }
@@ -62623,11 +62598,11 @@
    },
    "simulation": {
     "runs": 10000,
-    "projected_wins": 11.2175,
+    "projected_wins": 11.2044,
     "playoffs": 0.9694,
-    "division": 0.6576,
-    "seed1": 0.0076,
-    "super_bowl": 0.0386
+    "division": 0.6497,
+    "seed1": 0.0088,
+    "super_bowl": 0.0362
    }
   },
   {
@@ -62638,10 +62613,10 @@
    "division": "NFC West",
    "full_name": "Seattle Seahawks",
    "aliases": [],
-   "elo": 1609.6679501097656,
-   "rank": 5,
+   "elo": 1621.6606750013952,
+   "rank": 4,
    "record": {
-    "w": 6,
+    "w": 7,
     "l": 5,
     "t": 0
    },
@@ -62689,20 +62664,24 @@
     [
      12,
      1609.6679501097656
+    ],
+    [
+     13,
+     1621.6606750013952
     ]
    ],
    "qb": {
     "id": "00-0034869",
     "name": "Sam Darnold",
-    "q": 28.45937724484169
+    "q": 30.857922223167606
    },
    "simulation": {
     "runs": 10000,
-    "projected_wins": 9.8969,
-    "playoffs": 0.5958,
+    "projected_wins": 10.2147,
+    "playoffs": 0.694,
     "division": 0.0,
     "seed1": 0.0,
-    "super_bowl": 0.0211
+    "super_bowl": 0.0271
    }
   },
   {
@@ -62777,11 +62756,11 @@
    },
    "simulation": {
     "runs": 10000,
-    "projected_wins": 14.8341,
+    "projected_wins": 14.8274,
     "playoffs": 1.0,
     "division": 1.0,
-    "seed1": 0.7641,
-    "super_bowl": 0.243
+    "seed1": 0.7678,
+    "super_bowl": 0.246
    }
   },
   {
@@ -62856,11 +62835,11 @@
    },
    "simulation": {
     "runs": 10000,
-    "projected_wins": 6.5122,
-    "playoffs": 0.0469,
-    "division": 0.0469,
+    "projected_wins": 6.509399999999999,
+    "playoffs": 0.045,
+    "division": 0.045,
     "seed1": 0.0,
-    "super_bowl": 0.0001
+    "super_bowl": 0.0002
    }
   },
   {
@@ -62935,7 +62914,7 @@
    },
    "simulation": {
     "runs": 10000,
-    "projected_wins": 3.5297,
+    "projected_wins": 3.5093,
     "playoffs": 0.0,
     "division": 0.0,
     "seed1": 0.0,
@@ -63017,26 +62996,26 @@
    },
    "simulation": {
     "runs": 10000,
-    "projected_wins": 7.140499999999999,
+    "projected_wins": 7.1651,
     "playoffs": 0.0373,
-    "division": 0.0289,
+    "division": 0.0314,
     "seed1": 0.0,
-    "super_bowl": 0.0005
+    "super_bowl": 0.0004
    }
   }
  ],
  "scorecard": {
-  "league_date": "2026-12-07",
+  "league_date": "2026-12-10",
   "games_on_slate": 1,
   "season": {
    "season": 2026,
-   "n": 127,
-   "hits": 86,
+   "n": 128,
+   "hits": 87,
    "losses": 40,
    "pushes": 1,
-   "accuracy": 0.6825396825396826,
-   "market_n": 126,
-   "market_accuracy": 0.7063492063492064
+   "accuracy": 0.6850393700787402,
+   "market_n": 127,
+   "market_accuracy": 0.7086614173228346
   },
   "holdout": {
    "season": 2025,
@@ -63049,14 +63028,14 @@
  },
  "track_record": {
   "overall": {
-   "n": 127,
-   "hits": 86,
+   "n": 128,
+   "hits": 87,
    "losses": 40,
    "pushes": 1,
-   "accuracy": 0.6825396825396826,
-   "market_n": 126,
-   "market_hits": 89,
-   "market_accuracy": 0.7063492063492064
+   "accuracy": 0.6850393700787402,
+   "market_n": 127,
+   "market_hits": 90,
+   "market_accuracy": 0.7086614173228346
   },
   "by_tier": [
    {
@@ -63083,14 +63062,14 @@
    },
    {
     "tier": "Strong",
-    "n": 46,
-    "hits": 34,
+    "n": 47,
+    "hits": 35,
     "losses": 12,
     "pushes": 0,
-    "accuracy": 0.7391304347826086,
-    "market_n": 46,
-    "market_hits": 34,
-    "market_accuracy": 0.7391304347826086
+    "accuracy": 0.7446808510638298,
+    "market_n": 47,
+    "market_hits": 35,
+    "market_accuracy": 0.7446808510638298
    },
    {
     "tier": "Lock-ish",
@@ -63236,22 +63215,22 @@
    {
     "season": 2026,
     "week": 13,
-    "n": 13,
-    "hits": 7,
+    "n": 14,
+    "hits": 8,
     "losses": 6,
     "pushes": 0,
-    "cum_n": 127,
-    "cum_hits": 86,
-    "cum_accuracy": 0.6825396825396826,
-    "market_n": 13,
-    "market_hits": 8,
-    "market_cum_n": 126,
-    "market_cum_hits": 89,
-    "market_cum_accuracy": 0.7063492063492064
+    "cum_n": 128,
+    "cum_hits": 87,
+    "cum_accuracy": 0.6850393700787402,
+    "market_n": 14,
+    "market_hits": 9,
+    "market_cum_n": 127,
+    "market_cum_hits": 90,
+    "market_cum_accuracy": 0.7086614173228346
    }
   ],
   "calibration": {
-   "n": 126,
+   "n": 127,
    "bins": [
     {
      "lo": 0.0,
@@ -63312,9 +63291,9 @@
     {
      "lo": 0.7,
      "hi": 0.8,
-     "n": 18,
-     "mean_p": 0.7528867267988594,
-     "hit_rate": 0.7777777777777778,
+     "n": 19,
+     "mean_p": 0.7521652650738163,
+     "hit_rate": 0.7894736842105263,
      "low_sample": false
     },
     {
@@ -63334,54 +63313,54 @@
      "low_sample": true
     }
    ],
-   "error": 0.04524428438286609,
-   "error_n": 122
+   "error": 0.04699694098119204,
+   "error_n": 123
   },
   "score_error": {
-   "n": 127,
-   "margin_mae": 9.086614173228346,
-   "total_mae": 10.488188976377952,
-   "market_n": 127,
-   "market_margin_mae": 9.015748031496063,
-   "market_total_mae": 10.460629921259843
+   "n": 128,
+   "margin_mae": 9.1640625,
+   "total_mae": 10.4453125,
+   "market_n": 128,
+   "market_margin_mae": 9.10546875,
+   "market_total_mae": 10.4140625
   },
   "clv": {
-   "n": 127,
-   "mean_pp": 0.05027425930949775,
-   "share_toward_pick": 0.49606299212598426
+   "n": 128,
+   "mean_pp": 0.037307913257859725,
+   "share_toward_pick": 0.4921875
   },
   "units": {
    "all": {
-    "n": 127,
-    "hits": 86,
+    "n": 128,
+    "hits": 87,
     "losses": 40,
     "pushes": 1,
-    "units": -2.086290441427474,
-    "roi": -0.016427483790767514,
-    "mean_break_even": 0.6881449445081881
+    "units": -1.7016750568120895,
+    "roi": -0.01329433638134445,
+    "mean_break_even": 0.6884111732403291
    },
    "ev_positive": {
-    "n": 40,
-    "hits": 25,
+    "n": 41,
+    "hits": 26,
     "losses": 15,
     "pushes": 0,
-    "units": -0.4726737744338384,
-    "roi": -0.01181684436084596,
-    "mean_break_even": 0.6193266581690334
+    "units": -0.08805838981845376,
+    "roi": -0.0021477656053281407,
+    "mean_break_even": 0.6218363060727697
    },
    "break_even_minus_110": 0.5238095238095238
   },
   "by_injury_load": [
    {
     "load": "starter_out",
-    "n": 64,
-    "hits": 39,
+    "n": 65,
+    "hits": 40,
     "losses": 25,
     "pushes": 0,
-    "accuracy": 0.609375,
-    "market_n": 64,
-    "market_hits": 39,
-    "market_accuracy": 0.609375
+    "accuracy": 0.6153846153846154,
+    "market_n": 65,
+    "market_hits": 40,
+    "market_accuracy": 0.6153846153846154
    },
    {
     "load": "no_starter_out",
